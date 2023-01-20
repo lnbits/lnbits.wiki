@@ -1,4 +1,4 @@
-Various guides, built by LNbits community, to help new users through their new LNbits journey.
+Various guides and tutorials, built by LNbits community, to help new users through their new LNbits journey.
 
 - [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-languages)
 - [LNBits for small merchants, use case](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
@@ -9,3 +9,4 @@ Various guides, built by LNbits community, to help new users through their new L
 - [In depth video presentation of all LNbits extensions](https://youtu.be/ZTjFalYeOlA) | Youtube demo
 - [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube demo
 - [How To Make A NFC Card & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial
+- [MakerBits YouTube](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) - Ben Arc Video Tutorials Gadgets based on LNbits

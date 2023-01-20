@@ -11,17 +11,17 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [Bitcoin Conference Amsterdam](https://twitter.com/fulmolightning/status/1580156140742410241), The Netherlands
 
 ### LNURL NFC Cards & Rings & Vouchers:
-- [PlebTag](https://plebtag.com/) - Customized NFC cards and badges, powered by LNbits
-- [Satoshi's Place](https://twitter.com/blackcoffeebtc/status/1571171856123559936?s=19), UK
-- [BitKassa merchants](https://twitter.com/BitKassaNL/status/1578822489442222081), Belgium
-- [BTC Conference Amsterdam](https://twitter.com/einzie/status/1580140879800852480), The Netherlands
-- [Praia Bitcoin](https://nitter.it/BitcoinBeachBR/status/1588256248369057792), Brazil
+- [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
+- [Satoshi's Place - UK](https://twitter.com/blackcoffeebtc/status/1571171856123559936?s=19) - real use case paying
+- [BitKassa merchants - Belgium](https://twitter.com/BitKassaNL/status/1578822489442222081) - real use case paying
+- [BTC Conference Amsterdam - The Netherlands](https://twitter.com/einzie/status/1580140879800852480) - real use case paying
+- [Praia Bitcoin - Brazil](https://nitter.it/BitcoinBeachBR/status/1588256248369057792) - real use case paying
 - [Promo Bolt Ring](https://twitter.com/bitcoin_ring/status/1581966568631988224)
-- [Pay food with Bolt Ring](https://nitter.it/BTCGandalf/status/1587071445435383817), UK
+- [Using Bolt Ring - UK](https://nitter.it/BTCGandalf/status/1587071445435383817) - real use case paying for food
 - [NFC Brrr Machine](https://nfc-brrr.com/) - A website that help you to print multiple NFC cards with LNURL
 - [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate lighting voucher cards w/ and onchain paper wallets in bulk
 
-### LNURL Offline POS:
+### LNURL Offline POS - real use cases:
 - [Mery Burger Station](https://twitter.com/friecast/status/1578457793035898882), Germany
 - [BurgerTruck](https://twitter.com/friecast/status/1555983298240856068), Germany
 - [Barbershop](https://twitter.com/DrShift3/status/1585019957607542784), Germany

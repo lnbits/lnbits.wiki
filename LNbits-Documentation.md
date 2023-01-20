@@ -1,8 +1,9 @@
 ## Install options
 ### Basic installation procedures
-You can choose between four package managers, `poetry`, `nix` and `venv`.
+<p>You can choose between four package managers, `poetry`, `nix` and `venv`.</p>
+<p>By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).</p>
+<p>If you have problems installing LNbits using these instructions, please have a look at the <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/_edit#troubleshooting">Troubleshooting</a> section.</p>
 
-By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 <details><summary>Option 1: poetry (recommended)</summary>
 
 ```sh
@@ -37,16 +38,6 @@ poetry run lnbits
 # To change port/host pass 'poetry run lnbits --port 9000 --host 0.0.0.0'
 # adding --debug in the start-up command above to help your troubleshooting and generate a more verbose output
 # Note that you have to add the line DEBUG=true in your .env file, too. 
-```
-**Updating the server**
-
-```
-cd lnbits
-# Stop LNbits with `ctrl + x`
-git pull
-# Keep your poetry install up to date, this can be done with `poetry self update`
-poetry install --only main
-# Start LNbits with `poetry run lnbits`
 ```
 
 </details>
@@ -189,6 +180,21 @@ You're ready to deploy! Run `fly deploy` and follow the steps to finish deployme
 You can use `fly logs` to view the application logs, or `fly ssh console` to get a ssh shell in the running container.
 
 </details>
+
+<details><summary>Update LNbits</summary>
+
+```
+cd lnbits
+# Stop LNbits with `ctrl + x`
+git pull
+# Keep your poetry install up to date, this can be done with `poetry self update`
+poetry install --only main
+# Start LNbits with `poetry run lnbits`
+```
+
+</details>
+
+***
 
 ### Funding sources
 

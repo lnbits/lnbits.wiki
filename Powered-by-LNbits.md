@@ -18,8 +18,8 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [Praia Bitcoin](https://nitter.it/BitcoinBeachBR/status/1588256248369057792), Brazil
 - [Promo Bolt Ring](https://twitter.com/bitcoin_ring/status/1581966568631988224)
 - [Pay food with Bolt Ring](https://nitter.it/BTCGandalf/status/1587071445435383817), UK
-- [NFC Brrr Machine](https://nfc-brrr.com/) - A website that help you to print multiple NFC cards with LNURL, powered by LNBits.
-- [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate lighting voucher cards w/ and onchain paper wallets in bulk, powered by LNBits.
+- [NFC Brrr Machine](https://nfc-brrr.com/) - A website that help you to print multiple NFC cards with LNURL
+- [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate lighting voucher cards w/ and onchain paper wallets in bulk
 
 ### LNURL Offline POS:
 - [Mery Burger Station](https://twitter.com/friecast/status/1578457793035898882), Germany
@@ -38,10 +38,10 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [LNURL PoS app](https://twitter.com/bitrequest/status/1566779663518662661) - LNURL point of sale app by [Bitrequest.io](https://bitrequest.io)
 - [Tatacoa](https://www.tatacoabitcoin.com/) - Custodial Bitcoin Lightning services in Colombia
 - [Lightning Checkout](https://lightningcheckout.eu) - A custodial Bitcoin Lightning payment processor which uses LNBits as their backend.
-- [BTC Map](https://btcmap.org/) - Map with places where you can spend bitcoin, powered by LNBits.
+- [BTC Map](https://btcmap.org/) - Map with places where you can spend bitcoin
 - [LED powered by Lightning](https://www.rebelmoney.art/day-1) - pay some sats to turn on a song and lights by Rebel Money
-- [Lightsats](https://lightsats.com/) - Onboarding newbies to bitcoin using tips, powered by LNbits
-- [Lightning Cats](https://lightningcats.org/) - Send sats to switch on things for cats, powered by LNbits
+- [Lightsats](https://lightsats.com/) - Onboarding newbies to bitcoin using tips
+- [Lightning Cats](https://lightningcats.org/) - Send sats to switch on things for cats
 
 ### Wordpress
 - [LNbits – Bitcoin Onchain and Lightning Payment Gateway](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/) - Official LNbits Woocommerce plugin

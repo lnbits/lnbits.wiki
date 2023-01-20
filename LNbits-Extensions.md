@@ -8,6 +8,7 @@ Here is a list of all LNbits extensions, with each quick reference guide:
 - [Discord Bot](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/discordbot) - Provide LNbits wallets for all your Discord users
 - [Events](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/events) - Sell and register event tickets
 - [Gerty](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/gerty) - Use this extension for your Gerty gadgets
+- [Hivemind](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/hivemind) - Peer-to-Peer Oracle Protocol which absorbs accurate data into a blockchain so that Bitcoin-users can speculate in on-chain Prediction Markets.
 - [Invoices](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/invoices) - Create invoices that you can send to your client to pay online over Lightning
 - [Jukebox](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/jukebox) - Easily create a jukebox using Spotify/LNbits
 - [Livestream](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/livestream) - DJs receive tips live and split with a producer
@@ -25,6 +26,7 @@ Here is a list of all LNbits extensions, with each quick reference guide:
 - [Satsdice](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/satsdice) - Create static LNURL powered satsdices
 - [SatsPay Server](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/satspay) - Create onchain and LN charges. Includes webhooks
 - [Scrub](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/scrub) - Automatically forward funds that get paid to a wallet/LNURL
+- [SMTP](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/smtp) - allows you to setup a smtp, to offer sending emails with it for a small fee
 - [Split Payments](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/splitpayments) - Split Payments extension allows for distributing payments across multiple wallets.
 - [Streamer Copilot](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/copilot) - Tip for video streamers, triggers animations
 - [Stream Alerts](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/streamalerts) - Integrate Bitcoin Donations into your livestream alerts

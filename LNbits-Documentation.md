@@ -29,9 +29,11 @@ poetry install --only main
 
 mkdir data
 cp .env.example .env
-# set funding source amongst other options
+# set funding source among other options
 nano .env 
 ```
+
+Go to [Funding sources](#funding-sources) to see which parameters you will have to set in the .env file.
 
 **Running the server**
 
@@ -245,59 +247,96 @@ LNbits can run on top of many lightning-network funding sources. Currently there
 
 It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can then flow happily in both directions.
 
-A backend wallet can be configured using the following LNbits environment variables:
+A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file:
+<ul>
+<details><summary>CoreLightning</summary>
+CLN
 
-* CoreLightning
+- `LNBITS_BACKEND_WALLET_CLASS`: **CoreLightningWallet**
+- `CORELIGHTNING_RPC`: /file/path/lightning-rpc
 
-1. `LNBITS_BACKEND_WALLET_CLASS`: **CoreLightningWallet**
-1. `CORELIGHTNING_RPC`: /file/path/lightning-rpc
+Spark (c-lightning)
 
-* Spark (c-lightning)
+- `LNBITS_BACKEND_WALLET_CLASS`: **SparkWallet**
+- `SPARK_URL`: http://10.147.17.230:9737/rpc
+- `SPARK_TOKEN`: secret_access_key
 
-1. `LNBITS_BACKEND_WALLET_CLASS`: **SparkWallet**
-1. `SPARK_URL`: http://10.147.17.230:9737/rpc
-1. `SPARK_TOKEN`: secret_access_key
+</details>
 
-* LND (REST)
+<details><summary>Lightning Network Daemon</summary>
 
-1. `LNBITS_BACKEND_WALLET_CLASS`: **LndRestWallet**
-1. `LND_REST_ENDPOINT`: http://10.147.17.230:8080/
-1. `LND_REST_CERT`: /file/path/tls.cert
-1. `LND_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+LND (REST)
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LndRestWallet**
+- `LND_REST_ENDPOINT`: http://10.147.17.230:8080/
+- `LND_REST_CERT`: /file/path/tls.cert
+- `LND_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
 
 or
 
-`LND_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+- `LND_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
 
-* LND (gRPC)
+LND (gRPC)
 
-1. `LNBITS_BACKEND_WALLET_CLASS`: **LndWallet**
-1. `LND_GRPC_ENDPOINT`: ip_address
-1. `LND_GRPC_PORT`: port
-1. `LND_GRPC_CERT`: /file/path/tls.cert
-1. `LND_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+- `LNBITS_BACKEND_WALLET_CLASS`: **LndWallet**
+- `LND_GRPC_ENDPOINT`: ip_address
+- `LND_GRPC_PORT`: port
+- `LND_GRPC_CERT`: /file/path/tls.cert
+- `LND_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
 
 You can also use an AES-encrypted macaroon (more info) instead by using
 
-`LND_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+- `LND_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
 
 To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroon.py`.
 
-* LNbits
+</details>
 
-1. `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
-1. `LNBITS_ENDPOINT`: e.g. https://lnbits.com
-1. `LNBITS_KEY`: lnbitsAdminKey
+<details><summary>LNbits (another LNbits instance)</summary>
 
-* LNPay
+LNbits Legend Demo (do NOT use this one for production / commercial purposes, only for testing)
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
+- `LNBITS_ENDPOINT`: https://lnbits.com
+- `LNBITS_KEY`: legend-lnbits-AdminKey
+
+Any other LNbits instance hosted on a cloud server or your own home server
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
+- `LNBITS_ENDPOINT`: https://lnbits.mydomain.com
+- `LNBITS_KEY`: my-lnbits-AdminKey
+
+</details>
+
+<details><summary>LNPay</summary>
 
 For the invoice listener to work you have a publicly accessible URL in your LNbits and must set up [LNPay webhooks](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret. For example, `https://mylnbits/wallet/webhook` will be the Endpoint Url that gets notified about the payment. 
 
-1. `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
-1. `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
-1. `LNPAY_API_KEY`: sak_apiKey
-1. `LNPAY_WALLET_KEY`: waka_apiKey
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
+- `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
+- `LNPAY_API_KEY`: sak_apiKey
+- `LNPAY_WALLET_KEY`: waka_apiKey
 
+</details>
+
+<details><summary>OpenNode</summary>
+
+For the invoice to work you must have a publicly accessible URL in your LNbits. No manual webhook setting is necessary.
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **OpenNodeWallet**
+- `OPENNODE_API_ENDPOINT`: https://api.opennode.com/
+- `OPENNODE_KEY`: opennodeAdminApiKey
+
+</details>
+
+<details><summary>Cliche Wallet</summary>
+
+Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](https://github.com/nbd-wtf/cliche)
+
+- `CLICHE_ENDPOINT`: ws://127.0.0.1:12000
+
+</details>
+</ul>
 </details>
 
 <details><summary>Funding source only available via tor (e.g. Umbrel)</summary>

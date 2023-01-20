@@ -1,8 +1,10 @@
 ## Install options
 ### Basic installation procedures
-<p>You can choose between four package managers, `poetry`, `nix` and `venv`.</p>
-<p>By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).</p>
-<p>If you have problems installing LNbits using these instructions, please have a look at the <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/_edit#troubleshooting">Troubleshooting</a> section.</p>
+You can choose between four package managers, `poetry`, `nix` and `venv`.
+
+By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
+
+If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.
 
 <details><summary>Option 1: poetry (recommended)</summary>
 
@@ -194,45 +196,122 @@ poetry install --only main
 
 </details>
 
+<details><summary>Optional: Install with PostgreSQL database</summary>
+If you want to use LNbits at scale, we recommend using PostgreSQL as the backend database. Install Postgres and setup a database for LNbits:
+
+```sh
+# on debian/ubuntu 'sudo apt-get -y install postgresql'
+# or follow instructions at https://www.postgresql.org/download/linux/
+
+# Postgres doesn't have a default password, so we'll create one.
+sudo -i -u postgres
+psql
+# on psql
+ALTER USER postgres PASSWORD 'myPassword'; # choose whatever password you want
+\q
+# on postgres user
+createdb lnbits
+exit
+```
+
+You need to edit the `.env` file.
+
+```sh
+# add the database connection string to .env 'nano .env' LNBITS_DATABASE_URL=
+# postgres://<user>:<myPassword>@<host>:<port>/<lnbits> - alter line bellow with your user, password and db name
+LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
+# save and exit
+```
+
+</details>
+
 ***
 
 ### Funding sources
 
-<p>LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.</p>
+LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
+Now you can visit your LNbits at http://localhost:5000/.
 
-<details><summary>Funding my LNbits wallet from my node it doesn't work.</summary>
-<p>If you want to send sats from the same node that is the funding source of your LNbits, you will need to edit the lnd.conf file. The parameters to be included are:</p>
+Now modify the `.env` file with any settings you prefer and add a proper funding source by modifying the value of `LNBITS_BACKEND_WALLET_CLASS` and providing the extra information and credentials related to the chosen funding source.
 
-```
-allow-circular-route=1
-allow-self-payment=1
-```
+Then you can restart it and it will be using the new settings.
+
+You might also need to install additional packages or perform additional setup steps, selecting the desired funding source.
+
+Take a look at <a href="https://lightningpolar.com/">Polar</a> for an excellent way of spinning up a Lightning Network dev environment.
+
+<details><summary>Which funding sources can I use for LNbits?</summary>
+LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
+
+It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can then flow happily in both directions.
+
+A backend wallet can be configured using the following LNbits environment variables:
+
+* CoreLightning
+
+1. `LNBITS_BACKEND_WALLET_CLASS`: **CoreLightningWallet**
+1. `CORELIGHTNING_RPC`: /file/path/lightning-rpc
+
+* Spark (c-lightning)
+
+1. `LNBITS_BACKEND_WALLET_CLASS`: **SparkWallet**
+1. `SPARK_URL`: http://10.147.17.230:9737/rpc
+1. `SPARK_TOKEN`: secret_access_key
+
+* LND (REST)
+
+1. `LNBITS_BACKEND_WALLET_CLASS`: **LndRestWallet**
+1. `LND_REST_ENDPOINT`: http://10.147.17.230:8080/
+1. `LND_REST_CERT`: /file/path/tls.cert
+1. `LND_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+
+or
+
+`LND_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+
+* LND (gRPC)
+
+1. `LNBITS_BACKEND_WALLET_CLASS`: **LndWallet**
+1. `LND_GRPC_ENDPOINT`: ip_address
+1. `LND_GRPC_PORT`: port
+1. `LND_GRPC_CERT`: /file/path/tls.cert
+1. `LND_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+
+You can also use an AES-encrypted macaroon (more info) instead by using
+
+`LND_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+
+To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroon.py`.
+
+* LNbits
+
+1. `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
+1. `LNBITS_ENDPOINT`: e.g. https://lnbits.com
+1. `LNBITS_KEY`: lnbitsAdminKey
+
+* LNPay
+
+For the invoice listener to work you have a publicly accessible URL in your LNbits and must set up [LNPay webhooks](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret. For example, `https://mylnbits/wallet/webhook` will be the Endpoint Url that gets notified about the payment. 
+
+1. `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
+1. `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
+1. `LNPAY_API_KEY`: sak_apiKey
+1. `LNPAY_WALLET_KEY`: waka_apiKey
 
 </details>
-  
+
 <details><summary>Funding source only available via tor (e.g. Umbrel)</summary>
-  <p>If you want your setup to stay behind tor then only apps, pos and wallets that have tor activated can communicate with your wallets. Most likely you will have trouble when people try to redeem your voucher through onion or when importing your lnbits wallets into a wallet-app that doesnt support tor. If you plan to let LNbits wallets interact with plain internet shops and services you should consider <a href="https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS">setting up hybrid mode for your node</a>.</p>
+If you want your setup to stay behind tor then only apps, pos and wallets that have tor activated can communicate with your wallets. Most likely you will have trouble when people try to redeem your voucher through onion or when importing your lnbits wallets into a wallet-app that doesnt support tor. If you plan to let LNbits wallets interact with plain internet shops and services you should consider <a href="https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS">setting up hybrid mode for your node</a>.
 </details>
     
 <details><summary>Funding source is in a cloud</summary>
-  <p>This means that you might not have access to some files which would allow certain administrative functions. E.g. on <a href="https://voltage.cloud/">Voltage</a> lnd.conf can not be edited. Payments from your node to LNbits wallets can therefore not be configurated in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.</p>
+This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
 </details>
     
 <details><summary>LNbits via clearnet domain</summary>
-  <p><a href="https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS">Step by step guide how to convert your Tor only node</a> into a clearnet node to make apps like LNbits accessible via https.</p>
+[Step by step guide how to convert your Tor only node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS) into a clearnet node to make apps like LNbits accessible via https.
 </details>
     
-<details><summary>Which funding sources can I use for LNbits?</summary>
-  <p>There are several ways to run a LNbits instance funded from different sources. It is importan to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users´ payments can then flow happily in both directions. If you would like to fund your LNbits wallet via btc please see section Troubleshooting.</p>
-  <p>The <a href="http://docs.lnbits.org/guide/wallets.html">LNbits manual</a> shows you which sources can be used and how to configure each: CLN, LND, LNPay, Cliche, OpenNode as well as bots.</p>
-</details>
-    
-<!--Later to be added
-<details><summary>Advanced setup options</summary>
-  <p>more text coming soon...</p>
-</details>
--->
-
 <details><summary>Can I prevent others from generating wallets on my node?</summary>
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
   <ul>
@@ -244,7 +323,42 @@ allow-self-payment=1
   </ul>
 
 ## Troubleshooting
-<ul><details><summary>Message "https error" or network error" when scanning a LNbits QR</summary>
+
+<details><summary>Problems installing? These commands have helped us install LNbits.</summary>
+
+```sh
+sudo apt install pkg-config libffi-dev libpq-dev
+
+# build essentials for debian/ubuntu
+sudo apt install python3.9-dev gcc build-essential
+
+# if the secp256k1 build fails:
+# if you used poetry
+poetry add setuptools wheel
+
+# if you used venv
+./venv/bin/pip install setuptools wheel
+```
+
+</details>
+
+<details><summary>I got an error message regarding poetry install</summary>
+
+If your Poetry version is older than 1.2, for `poetry install`, ignore the `--only main` flag.
+
+</details>
+
+<details><summary>Funding my LNbits wallet from my node it doesn't work.</summary>
+If you want to send sats from the same node that is the funding source of your LNbits, you will need to edit the lnd.conf file. The parameters to be included are:
+
+```
+allow-circular-route=1
+allow-self-payment=1
+```
+
+</details>
+
+<details><summary>Message "https error" or network error" when scanning a LNbits QR</summary>
 <p>Bad news, this is a routing error that might have quite a lot of reasons. Let´s try a few of the most possible problems and their solutions. First choose your setup</p>
   <ul>
     <li>
@@ -352,11 +466,10 @@ allow-self-payment=1
   <p>You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a lndhub account.</p>
   <p>Keep in mind: if your LNbits instance is Tor only, you must use also theose apps behind Tor and open the LNbits page through your Tor .onion address.</p>
 </details>
-</ul>
-  </ul>
 
 ## Building hardware tools
-<ul>  <p>LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it ! Come to the <a href="https://t.me/makerbits">Makerbits Telegram Group</a> if you are interested in building or if you need help with a project - we got you!</p>
+
+<p>LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it ! Come to the <a href="https://t.me/makerbits">Makerbits Telegram Group</a> if you are interested in building or if you need help with a project - we got you!</p>
 
 <details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
   <p>This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zero), a coin acceptor, a display, a 3D printed case, and a Bitcoin Lightning wallet as a funding source. It exchanges fiat coins for valuable Bitcoin Lightning ⚡ Satoshis. The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works based on BTCPayer server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from <a href="https://www.Fulmo.org">Fulmo</a> who also made a <a href="https://blog.fulmo.org/the-lightningatm-pocket-edition/">guide</a> on it. The shop offers payments in Bitcoin and Lightning ⚡. The code can be found on <a href="https://github.com/21isenough/LightningATM">the ATM github project page></a>.</p>
@@ -403,24 +516,24 @@ allow-self-payment=1
   <li><a href="https://github.com/cryptoteun/awesome-lnbits#hardware-projects-utilizing-lnbits">Collection of hardware projects using LNbits</a></li>
   </ul>
 </details>
-  </ul>
 
 ## Use cases of LNbits
-<ul><details><summary>Merchant</summary>
-  <p>LNbits is a powerful solution for merchants, due to the easy setup with various extensions, that can be used for many scenarios.</p>
-  <p><a href="https://darthcoin.substack.com/p/lnbits-for-small-merchants">Here is an overview of the LNbits tools available for a small restaurant as well as a hotel</a></p>
+
+<details><summary>Merchant</summary>
+<p>LNbits is a powerful solution for merchants, due to the easy setup with various extensions, that can be used for many scenarios.</p>
+<p><a href="https://darthcoin.substack.com/p/lnbits-for-small-merchants">Here is an overview of the LNbits tools available for a small restaurant as well as a hotel</a></p>
 </details>
 
 <details><summary>Swapping ⚡️LN BTC to a BTC address</summary>
-  <p>LNbits has two swap extensions integrated: <a href="https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/boltz">Boltz</a> and <a href="https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/deezy">Deezy</a>.</p>
-  <p>For a merchant that uses LNbits to receive BTC payments through LN, this is very handy to move the received sats from LN channels into onchain wallets. It not only helps you HODLing but is also freeing up "space in your channels" so you are ready to receive more sats.</p>
-  <p>Boltz has an option to setup an automated swap triggered by a certain amount received.</p>
+<p>LNbits has two swap extensions integrated: <a href="https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/boltz">Boltz</a> and <a href="https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/deezy">Deezy</a>.</p>
+<p>For a merchant that uses LNbits to receive BTC payments through LN, this is very handy to move the received sats from LN channels into onchain wallets. It not only helps you HODLing but is also freeing up "space in your channels" so you are ready to receive more sats.</p>
+<p>Boltz has an option to setup an automated swap triggered by a certain amount received.</p>
 </details>
 
 <details><summary>Voucher</summary>
-  <p>Printed voucher links or tippingcards</p>
-  <p>To generate voucher you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.</p>
-  <p>LNURLw are strings that represent a faucet-link to a wallet. By scanning it, everyone will be able to withdraw sats from it. A LNURLw can be either a QR that leads to a static link or to one that responds with new invoices every time it is scanned (click "no assmilking"). You can create these QR by adding the LNURLw extension and generate the vouchertype you need.</p>
+<p>Printed voucher links or tippingcards</p>
+<p>To generate voucher you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.</p>
+<p>LNURLw are strings that represent a faucet-link to a wallet. By scanning it, everyone will be able to withdraw sats from it. A LNURLw can be either a QR that leads to a static link or to one that responds with new invoices every time it is scanned (click "no assmilking"). You can create these QR by adding the LNURLw extension and generate the vouchertype you need.</p>
   <ul>
     <li>Voucher can as well be printed directly from LNbits. After you created it, click the "eye" next to the link. By pressing the printer-button you print the plain QR but you could as well integrate it into a nice tippincard or voucher template by choosing "Advanced voucher" -> "Use custom voucher design". We collected some designs as well as templates to make your own ones under <a href="https://youtu.be/c5EV9UNgVqk">this LNbits voucher video-guide.</a>. You will be able to create and print as much voucher as you like with it. Happy orangepilling!</li>
     <li> Note that your LNbits needs to be reachable in clearnet to offer vouchers to others.</li>
@@ -428,14 +541,16 @@ allow-self-payment=1
 </details>
 
 <details><summary>NFC Cards, Badges, Rings etc.</summary>
-  <p>Creating a NFC card for a wallet</p>
-  <p>To generate links for your cards you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.</p>
+
+**Creating a NFC card for a wallet**
+<p>To generate links for your cards you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.</p>
   <ul>
     <li>On top to just printing voucher for your wallet you can also <a href="https://youtu.be/CQz1ILcK0PY">write these LNURLw to a simple NFC card fromon NTAG216</a> by not clicking the printer but the NFC symbol on android/chrome and tapping your card against the device. This will enable the cardholder to directly spend those sats at a tpos, pos or wallet-app another one uses that can handle lightning payments via NFC. </li>
     <li>If you run an event and want to hand out bigger amounts of cards with simple voucher links on consider this <a hrel="nfc-brrr.com/">NFC-brrr batch tool</a> as well as using NTAG424 cards, so that your customers can rewrite them later with an own wallet and the boltcard service (see ff)</li>
     <li>For bigger amounts the Boltcard-Extension should be used. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find <a href="https://plebtag.com/write-tags/">further infos on creating or updating boltcards here</a>.</li>
-  </ul><p>
-<ul><details><summary>Resources - NFC & LNbits</summary>
+  </ul>
+
+**Resources - NFC & LNbits**
   <ul>
      <li><a href="https://www.boltcard.org">Coincorner Boltcard</a></li>
      <li><a href="https://www.plebtag.com">PlebTag (infos, Lasercards, Badges)</a></li>
@@ -444,12 +559,7 @@ allow-self-payment=1
      <li><a href="https://github.com/taxmeifyoucan/HCPP2021-Badge">Badge</a></li>
      <li><a href="https://github.com/cryptoteun/awesome-lnbits#powered-by-lnbits">Powered by LNbits examples</a></li>
   </ul>
-  </ul>
-  </p>
 </details>
-  </details>
-
-</ul>
 
 ## Developing for LNbits
  <ul> 

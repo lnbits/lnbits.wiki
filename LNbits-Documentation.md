@@ -1029,7 +1029,7 @@ allow-self-payment=1
 
 ## Developing with LNbits
 Thanks for contributing :)
-<ul>
+If you need more help you can contact LNbits dev team on [Telegram group](https://t.me/lnbits).
 <details><summary>Testing</summary>
 This project has unit tests that help prevent regressions. Before you can run the tests, you must install a few dependencies:
 
@@ -1190,5 +1190,4 @@ initWs: async function () {
 [Open Swagger docs page](https://docs.lnbits.org/devs/swagger.html)
 
 </details>
-</ul>
 

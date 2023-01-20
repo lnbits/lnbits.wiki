@@ -1027,9 +1027,168 @@ allow-self-payment=1
   </ul>
 </details>
 
-## Developing for LNbits
- <ul> 
-    <li><a href="http://docs.lnbits.org/devs/development.html">Making Estension / how to use Websockets / API reference</a></li>
-    <li><a href="https://t.me/lnbits">Telegram LNbits Support Group</a></li></ul>
+## Developing with LNbits
+Thanks for contributing :)
+<ul>
+<details><summary>Testing</summary>
+This project has unit tests that help prevent regressions. Before you can run the tests, you must install a few dependencies:
+
+```
+bash
+poetry install
+npm i
+```
+
+Then to run the tests:
+```
+bash
+make test
+```
+
+Run formatting:
+```
+bash
+make format
+```
+
+Run mypy checks:
+```
+bash
+poetry run mypy
+```
+
+Run everything:
+```
+bash
+make all
+```
+
+</details>
+
+<details><summary>Making extensions</summary>
+
+Start off by copying the example extension in `lnbits/extensions/example` into your own:
+
+```
+sh
+cp lnbits/extensions/example lnbits/extensions/mysuperplugin -r # Let's not use dashes or anything; it doesn't like those.
+cd lnbits/extensions/mysuperplugin
+find . -type f -print0 | xargs -0 sed -i 's/example/mysuperplugin/g' # Change all occurrences of 'example' to your plugin name 'mysuperplugin'.
+```
+
+- if you are on macOS and having difficulty with 'sed', consider `brew install gnu-sed` and use 'gsed', without -0 option after xargs.
+
+Going over the example extension's structure:
+* views_api.py: This is where your public API would go. It will be exposed at "$DOMAIN/$PLUGIN/$ROUTE". For example: https://lnbits.com/mysuperplugin/api/v1/tools.
+* views.py: The `/` path will show up as your plugin's home page in lnbits' UI. Other pages you can define yourself. The `templates` folder should explain itself in relation to this.
+* migrations.py: Create database tables for your plugin. They'll be created automatically when you start lnbits.
+
+... This document is a work-in-progress. Send pull requests if you get stuck, so others don't.
+
+
+**Adding new dependencies**
+
+DO NOT ADD NEW DEPENDENCIES. Try to use the dependencies that are availabe in `pyproject.toml`. Getting the LNbits project to accept a new dependency is time consuming and uncertain, and may result in your extension NOT being made available to others. 
+
+If for some reason your extensions must have a new python package to work, and its nees are not met in `pyproject.toml`, you can add a new package using `venv`, or `poerty`:
+
+```
+sh
+$ poetry add <package>
+# or
+$ ./venv/bin/pip install <package>
+```
+
+**But we need an extra step to make sure LNbits doesn't break in production.**
+Dependencies need to be added to `pyproject.toml` and `requirements.txt`, then tested by running on `venv` and `poetry` compatability can be tested with `nix build .#checks.x86_64-linux.vmTest`.
+
+**SQLite to PostgreSQL migration**
+
+LNbits currently supports SQLite and PostgreSQL databases. There is a migration script `tools/conv.py` that helps users migrate from SQLite to PostgreSQL. This script also copies all extension databases to the new backend.
+
+**Adding mock data to `mock_data.zip`**
+
+`mock_data.zip` contains a few lines of sample SQLite data and is used in automated GitHub test to see whether your migration in `conv.py` works. Run your extension and save a few lines of data into a SQLite `your_extension.sqlite3` file. Unzip `tests/data/mock_data.zip`, add `your_extension.sqlite3`, updated `database.sqlite3` and zip it again. Add the updated `mock_data.zip` to your PR.
+
+**Running migration locally**
+
+You will need a running postgres database.
+
+**Create lnbits user for migration database**
+
+```
+console
+sudo su - postgres -c "psql -c 'CREATE ROLE lnbits LOGIN PASSWORD 'lnbits';'"
+```
+
+**Create migration database**
+
+```
+console
+sudo su - postgres -c "psql -c 'CREATE DATABASE migration;'"
+```
+
+**Run the migration**
+
+```
+console
+make test-migration
+```
+sudo su - postgres -c "psql -c 'CREATE ROLE lnbits LOGIN PASSWORD 'lnbits';'"
+
+**Clean migration database afterwards, fails if you try again**
+
+```
+console
+sudo su - postgres -c "psql -c 'DROP DATABASE IF EXISTS migration;'"
+```
+
+</details>
+
+<details><summary>Websockets</summary>
+
+`websockets` are a great way to add a two way instant data channel between server and client. 
+
+LNbits has a useful in built websocket tool. With a websocket client connect to (obv change `somespecificid`) `wss://legend.lnbits.com/api/v1/ws/somespecificid` (you can use an online websocket tester). Now make a get to `https://legend.lnbits.com/api/v1/ws/somespecificid/somedata`. 
+
+You can send data to that websocket by using `from lnbits.core.services import websocketUpdater` and the function `websocketUpdater("somespecificid", "somdata")`.
+
+
+Example vue-js function for listening to the websocket:
+
+```
+initWs: async function () {
+    if (location.protocol !== 'http:') {
+        localUrl =
+          'wss://' +
+          document.domain +
+          ':' +
+          location.port +
+          '/api/v1/ws/' +
+          self.item.id
+      } else {
+        localUrl =
+          'ws://' +
+          document.domain +
+          ':' +
+          location.port +
+          '/api/v1/ws/' +
+          self.item.id
+      }
+    this.ws = new WebSocket(localUrl)
+    this.ws.addEventListener('message', async ({data}) => {
+      const res = JSON.parse(data.toString())
+      console.log(res)
+    })
+},
+```
+
+</details>
+
+<details><summary>API reference</summary>
+
+[Open Swagger docs page](https://docs.lnbits.org/devs/swagger.html)
+
+</details>
 </ul>
 

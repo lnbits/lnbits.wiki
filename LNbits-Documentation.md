@@ -12,14 +12,14 @@ If you have problems installing LNbits using these instructions, please have a l
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
 
-# for making sure python 3.9 is installed, skip if installed. To check your installed version: python3 --version
+# to make sure python 3.9 is installed, skip if installed. To check your installed version: python3 --version
 sudo apt update
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.9 python3.9-distutils
 
 curl -sSL https://install.python-poetry.org | python3 -
-# Once the above poetry install is completed, use the installation path printed to terminal and replace in the following command
+# Once the above poetry install is completed, use the installation path printed to the terminal and replace in the following command
 export PATH="/home/user/.local/bin:$PATH" 
 # Next command, you can exchange with python3.10 or newer versions. 
 # Identify your version with python3 --version and specify in the next line
@@ -48,12 +48,12 @@ poetry run lnbits
 
 <details><summary>Option 2: Nix</summary>
 
-> note: currently not supported while we make some architectural changes on the path to leave beta
+> Note: currently not supported while we make some architectural changes on the path to leave beta
 
 ```sh
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
-# Modern debian distros usually include Nix, however you can install with:
+# Modern debian distros usually include Nix, however you can install it with:
 # 'sh <(curl -L https://nixos.org/nix/install) --daemon', or use setup here https://nixos.org/download.html#nix-verify-installation
 
 nix build .#lnbits
@@ -91,7 +91,7 @@ mkdir data && cp .env.example .env
 ./venv/bin/uvicorn lnbits.__main__:app --port 5000
 ```
 
-If you want to host LNbits on the internet, run with the option `--host 0.0.0.0`.
+If you want to host LNbits via clearnet, run with the option `--host 0.0.0.0`.
 
 </details>
 
@@ -112,11 +112,9 @@ docker run --detach --publish 5000:5000 --name lnbits-legend --volume ${PWD}/.en
 
 Fly.io is a docker container hosting platform that has a generous free tier. You can host LNbits for free on Fly.io for personal use.
 
-First, sign up for an account at [Fly.io](https://fly.io) (no credit card required). 
+First, sign up for an account at [Fly.io](https://fly.io) (no credit card required) and install the Fly.io CLI onto your device [here](https://fly.io/docs/getting-started/installing-flyctl/). 
 
-Then, install the Fly.io CLI onto your device [here](https://fly.io/docs/getting-started/installing-flyctl/). 
-
-After install is complete, the command will output a command you should copy/paste/run to get `fly` into your `$PATH`. Something like:
+After the installation is completed, the command will output a command you need to copy/paste/run to get `fly` into your `$PATH`. 
 
 ```
 flyctl was installed successfully to /home/ubuntu/.fly/bin/flyctl
@@ -125,8 +123,7 @@ Manually add the directory to your $HOME/.bash_profile (or similar)
   export PATH="$FLYCTL_INSTALL/bin:$PATH"
 ```
 
-You can either run those commands, then `source ~/.bash_profile` or, if you don't, you'll have to call Fly from `~/.fly/bin/flyctl`.
-
+You can either run those commands followed by `source ~/.bash_profile` or you'll have to call Fly from `~/.fly/bin/flyctl`.
 Once installed, run the following commands.
 
 ```
@@ -138,10 +135,9 @@ fly launch
 ```
 
 You'll be prompted to enter an app name, region, postgres (choose no), deploy now (choose no).
+You'll now find a file in the directory called `fly.toml`. Open that file and modify/add the settings. 
 
-You'll now find a file in the directory called `fly.toml`. Open that file and modify/add the following settings. 
-
-Note: Be sure to replace `${PUT_YOUR_LNBITS_ENV_VARS_HERE}` with all relevant environment variables in `.env` or `.env.example`. Environment variable strings should be quoted here, so if in `.env` you have `LNBITS_ENDPOINT=https://legend.lnbits.com` in `fly.toml` you should have `LNBITS_ENDPOINT="https://legend.lnbits.com"`.
+Note: Be sure to replace `${PUT_YOUR_LNBITS_ENV_VARS_HERE}` with all relevant environment variables in `.env` or `.env.example`. Environment variable strings should be quoted here, so if in `.env` then you should have `LNBITS_ENDPOINT=https://legend.lnbits.com` in `fly.toml` `LNBITS_ENDPOINT="https://legend.lnbits.com"`.
 
 Note: Don't enter secret environment variables here. Fly.io offers secrets (via the `fly secrets` command) that are exposed as environment variables in your runtime. So, for example, if using the LND_REST funding source, you can run `fly secrets set LND_REST_MACAROON=<hex_macaroon_data>`.
 
@@ -173,15 +169,15 @@ kill_timeout = 30
 ...
 ```
 
-Next, create a volume to store the sqlite database for LNbits. Be sure to choose the same region for the volume that you chose earlier.
+Next, create a volume to store the sqlite database of LNbits. Be sure to choose the same region for the volume that you chose earlier.
 
 ```
 fly volumes create lnbits_data --size 1
 ```
 
-You're ready to deploy! Run `fly deploy` and follow the steps to finish deployment. You'll select a `region` (up to you, choose the same as you did for the storage volume previously created), `postgres` (choose no), `deploy` (choose yes).
+You're ready to deploy! Run `fly deploy` and follow the steps to finish deployment. Select a `region` (optional, choose the same as you did for the storage volume previously created), `postgres` (choose no), `deploy` (choose yes).
 
-You can use `fly logs` to view the application logs, or `fly ssh console` to get a ssh shell in the running container.
+You can use `fly logs` to view the application logs, or `fly ssh console` to get a ssh shell for the running container.
 
 </details>
 
@@ -201,14 +197,13 @@ You can launch the docker in a different directory, but make sure to copy `.env.
 cp <lnbits_repo>/.env.example .env
 ```
 
-and change the configuration in `.env` as required.
+and change the configuration in `.env` as required and create the data directory
 
-Then create the data directory
 ```
 mkdir data
 ```
 
-Then the image can be run as:
+Now the image can be run:
 
 ```
 docker run --detach --publish 5000:5000 --name lnbits-legend -e "LNBITS_BACKEND_WALLET_CLASS='FakeWallet'" --volume ${PWD}/.env:/app/.env --volume ${PWD}/data/:/app/data lnbits-legend
@@ -248,7 +243,7 @@ createdb lnbits
 exit
 ```
 
-You need to edit the `.env` file.
+Now we need to edit the `.env` file.
 
 ```sh
 # add the database connection string to .env 'nano .env' LNBITS_DATABASE_URL=
@@ -267,37 +262,36 @@ LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
 
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend.
 It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true
-the settings are initialized and saved to the database and will be used from there as long the UI is enabled.
-From there on the settings from the database are used.
+the settings are initialized and saved to the database and will be used from there on as long the UI is enabled.
+From there on the settings from the database instead those of the .env file are used.
 
 ***
 **Super User**
 
-With the Admin UI we introduced the super user, it is created with the initialisation of the Admin UI and will be shown with a success message in the server logs.
-The super user has access to the server and can change settings that may crash the server and make it unresponsive via the frontend and api, like changing funding sources.
+With the Admin UI we introduced the super user, which is initially created by Admin UI and will be shown with a success message in the server logs. The super user has access to the server and can change settings that may crash the server or make it unresponsive via the frontend and api, like e.g changing the funding source.
 
-Also only the super user can brrrr satoshis to different wallets.
+Also only the super user is allowed to brrrr satoshis to different wallets.
 
-The super user is only stored inside the settings table of the database and after the settings are "reset to defaults" and a restart happened,
+The super user is only stored inside the settings table of the database. After the settings are "reset to defaults" and a restarted
 a new super user is created.
 
-The super user is never sent over the api and the frontend only receives a bool if you are super user or not.
+The super user is never sent over the api and the frontend and only receives a bool (yes/no) if you are super user or not.
 
-We also added a decorator for the API routes to check for super user.
+We also added a decorator for the API routes to check for the existance of a super user.
 
-There is also the possibility of posting the super user via webhook to another service when it is created. you can look it up here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
+On top there now is the possibility of posting the super user via webhook to another service when it is created. More info here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
 
 ***
 **Admin Users**
 
 enviroment variable: LNBITS_ADMIN_USERS, comma-seperated list of user ids
-Admin Users can change settings in the admin ui aswell, with the exception of funding source settings, because they require e server restart and could potentially make the server inaccessable. Also they have access to all the extension defined in LNBITS_ADMIN_EXTENSIONS.
+Admin Users can change settings in the admin ui as well with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extension dedicaated to them in LNBITS_ADMIN_EXTENSIONS.
 
 ***
 **Allowed Users**
 
-enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user ids
-By defining this users, LNbits will no longer be useable by the public, only defined users and admins can then access the LNbits frontend.
+Enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user ids
+By defining these users LNbits will no longer be useable by the public, only defined users and admins can then access the LNbits frontend.
 
 ***
 **How to activate**
@@ -309,11 +303,11 @@ $ sudo nano .env
 ```
 -> set: `LNBITS_ADMIN_UI=true`
 
-Now start LNbits once in the terminal window
+Start LNbits in the terminal window
 ``` 
 $ poetry run lnbits 
 ```
-It will now show you the Super User Account:
+It will now show you the super user account:
 
 `SUCCESS | ✔️ Access super user account at: https://127.0.0.1:5000/wallet?usr=5711d7..`
 
@@ -321,21 +315,22 @@ The `/wallet?usr=..` is your super user account. You just have to append it to y
 
 After that you will find the __`Admin` / `Manage Server`__ between `Wallets` and `Extensions`
 
-Here you can design the interface, it has TOPUP to fill wallets and you can restrict access rights to extensions only for admins or generally deactivated for everyone. You can make users admins or set up Allowed Users if you want to restrict access. And of course the classic settings of the .env file, e.g. to change the funding source wallet or set a charge fee.
+This is where you can design the interface access. Use e.g. TOPUP to fund your wallets, restrict access rights to your extensions only for admins or generally deactivate them for everyone. Also you can define users and their role or restrict users´access to certain extensions. Basically everything you did in the classic settings of the .env file, e.g. to change the funding source wallet or set a charge fee.
+Be careful: If you set `RESET TO DEFAULTS` a new super user account is created. The old one is then no longer valid!
 
-Do not forget
+To get these new settings running we need a last command
+
 ```
 sudo systemctl start lnbits.service
 ```
-A little hint, if you set `RESET TO DEFAULTS`, then a new Super User Account will also be created. The old one is then no longer valid.
 
 </details>
 
 <details><summary>Reverse proxy with automatic https using Caddy</summary>
 
-Use Caddy to make your LNbits install accessible over clearnet with a domain and https cert.
+Use Caddy to make your LNbits installaqtion accessible via clearnet with a domain and https certficate.
 
-Point your domain at the IP of the server you're running LNbits on, by making an `A` record.
+Point your domain to the IP of the server you're running LNbits on by creating an `A` record.
 
 Install Caddy on the server
 https://caddyserver.com/docs/install#debian-ubuntu-raspbian
@@ -421,7 +416,7 @@ The most common way of using LNbits via https is to use a reverse proxy such as 
 We have to create a self-signed certificate using `mkcert`. Note that this certiciate is not "trusted" by most browsers but that's fine (since you know that you have created it) and encryption is always better than clear text.
 
 **Install mkcert**
-You can find the install instructions for `mkcert` [here](https://github.com/FiloSottile/mkcert).
+You can find the installation instructions for `mkcert` [here](https://github.com/FiloSottile/mkcert).
 
 Install mkcert on Ubuntu:
 ```sh
@@ -443,7 +438,7 @@ Alternatively, you can use mkcert ([more info](https://kifarunix.com/how-to-crea
 mkcert localhost 127.0.0.1 ::1
 ```
 
-You can then pass the certificate files to uvicorn when you start LNbits:
+You would want to then pass the certificate files to uvicorn when starting LNbits:
 
 ```sh
 ./venv/bin/uvicorn lnbits.__main__:app --host 0.0.0.0 --port 5000 --ssl-keyfile ./key.pem --ssl-certfile ./cert.pem
@@ -453,7 +448,7 @@ You can then pass the certificate files to uvicorn when you start LNbits:
 
 <details><summary>LNbits as a systemd service</summary>
 
-Systemd is great for taking care of your LNbits instance. It will start it on boot and restart it in case it crashes. If you want to run LNbits as a systemd service on your Debian/Ubuntu/Raspbian server, create a file at `/etc/systemd/system/lnbits.service` with the following content:
+Systemd is great for taking care of your LNbits instance. It will start it on boot and restart it in case it crashes. If you want to run LNbits as a systemd service on your Debian/Ubuntu/Raspbian server create a file at `/etc/systemd/system/lnbits.service` with the following content:
 
 ```
 # Systemd unit for lnbits
@@ -467,11 +462,11 @@ Description=LNbits
 #After=lnd.service
 
 [Service]
-# replace with the absolute path of your lnbits installation
+# replace with the absolute path of your LNbits installation
 WorkingDirectory=/home/lnbits/lnbits-legend
 # same here. run `which poetry` if you can't find the poetry binary
 ExecStart=/home/lnbits/.local/bin/poetry run lnbits
-# replace with the user that you're running lnbits on
+# replace with the user that you're running LNbits on
 User=lnbits
 Restart=always
 TimeoutSec=120
@@ -493,9 +488,9 @@ sudo systemctl start lnbits.service
 
 <details><summary>SQLite to PostgreSQL migration</summary>
 
-If you already have LNbits installed and running, on an SQLite database, we **highly** recommend you migrate to postgres if you are planning to run LNbits on scale.
+If you already have LNbits installed and running on an SQLite database we **highly** recommend to migrate to postgres if you are planning to run LNbits on scale.
 
-There's a script included that can do the migration easy. You should have Postgres already installed and there should be a password for the user (see Postgres install guide above). Additionally, your LNbits instance should run once on postgres to implement the database schema before the migration works:
+There's a script included that can do the migration easyly. You need to have Postgres already installed and there should be a password for the user (see Postgres install guide above). Additionally, your LNbits instance needs to run once on postgres to implement the database schema before the migration can work:
 
 ```sh
 # STOP LNbits
@@ -512,7 +507,7 @@ poetry run python tools/conv.py
 make migration
 ```
 
-Hopefully, everything works and get migrated... Launch LNbits again and check if everything is working properly.
+Hopefully now everything works and gets migrated... Launch LNbits again and check if everything is working properly.
 </details>
 
 <details><summary>Defining a route with path parameters</summary>
@@ -544,7 +539,7 @@ async def do_routing_stuff():
 
 **new:**
 If user doesn't exist, `Depends(check_user_exists)` will raise an exception.
-If user exists, `user` will be the user object
+If user exists, `user` will be the user object.
 
 ```
 python
@@ -642,9 +637,8 @@ offlineshop_rndr = template_renderer([
 ])
 ```
 
-**Possible optimizations**
-Use Redis as a cache server
-Instead of hitting the database over and over again, we can store a short lived object in [Redis](https://redis.io) for an arbitrary key.
+**Possible caching optimizations with Redis**
+Instead of hitting the database over and over again, we can store a short living object in [Redis](https://redis.io) for an arbitrary key.
 Example:
 * Get transactions for a wallet ID
 * User data for a user id
@@ -656,15 +650,9 @@ Example:
 ### Funding sources
 
 LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
-Now you can visit your LNbits at http://localhost:5000/.
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 
-Now modify the `.env` file with any settings you prefer and add a proper funding source by modifying the value of `LNBITS_BACKEND_WALLET_CLASS` and providing the extra information and credentials related to the chosen funding source.
-
-Then you can restart it and it will be using the new settings.
-
-You might also need to install additional packages or perform additional setup steps, selecting the desired funding source.
-
-Take a look at <a href="https://lightningpolar.com/">Polar</a> for an excellent way of spinning up a Lightning Network dev environment.
+Take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to rather spin up a Lightning Network dev environment.
 
 <details><summary>Which funding sources can I use for LNbits?</summary>
 LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
@@ -718,23 +706,24 @@ To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroo
 
 <details><summary>LNbits (another LNbits instance)</summary>
 
-LNbits Legend Demo (do NOT use this one for production / commercial purposes, only for testing)
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
-- `LNBITS_ENDPOINT`: https://lnbits.com
-- `LNBITS_KEY`: legend-lnbits-AdminKey
-
-Any other LNbits instance hosted on a cloud server or your own home server
+LNbits instance hosted on a cloud server or your own home server
 
 - `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
 - `LNBITS_ENDPOINT`: https://lnbits.mydomain.com
 - `LNBITS_KEY`: my-lnbits-AdminKey
 
+LNbits Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
+- `LNBITS_ENDPOINT`: https://lnbits.com
+- `LNBITS_KEY`: legend-lnbits-AdminKey
+
+
 </details>
 
 <details><summary>LNPay</summary>
 
-For the invoice listener to work you have a publicly accessible URL in your LNbits and must set up [LNPay webhooks](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret. For example, `https://mylnbits/wallet/webhook` will be the Endpoint Url that gets notified about the payment. 
+For the invoice listener to work you have a publicly accessible URL in your LNbits and have to set up a [LNPay webhook](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret given. The setting  `https://mylnbits/wallet/webhook` will be the endpoint url that gets notified about any payment.
 
 - `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
 - `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
@@ -745,7 +734,7 @@ For the invoice listener to work you have a publicly accessible URL in your LNbi
 
 <details><summary>OpenNode</summary>
 
-For the invoice to work you must have a publicly accessible URL in your LNbits. No manual webhook setting is necessary.
+For the invoice to work, you need to have a publicly accessible URL in your LNbits. The webhook setting is optional.
 
 - `LNBITS_BACKEND_WALLET_CLASS`: **OpenNodeWallet**
 - `OPENNODE_API_ENDPOINT`: https://api.opennode.com/
@@ -781,31 +770,31 @@ This means that you might not have access to some files which would allow certai
 
 ## Troubleshooting
 
-<details><summary>Problems installing? These commands have helped us install LNbits.</summary>
+<details><summary>Problems installing? Let´s try some common dependencies</summary>
 
 ```sh
 sudo apt install pkg-config libffi-dev libpq-dev
 
-# build essentials for debian/ubuntu
+# Build essentials for debian/ubuntu
 sudo apt install python3.9-dev gcc build-essential
 
-# if the secp256k1 build fails:
-# if you used poetry
+# If the secp256k1 build fails:
+# If you used poetry
 poetry add setuptools wheel
 
-# if you used venv
+# If you used venv
 ./venv/bin/pip install setuptools wheel
 ```
 
 </details>
 
-<details><summary>I got an error message regarding poetry install</summary>
+<details><summary>Error message on poetry install</summary>
 
-If your Poetry version is older than 1.2, for `poetry install`, ignore the `--only main` flag.
+If your Poetry version is older than 1.2, for `poetry install`, ignore the `--only main` parameter.
 
 </details>
 
-<details><summary>Funding my LNbits wallet from my node it doesn't work.</summary>
+<details><summary>Funding my LNbits wallet from my node doesn't work.</summary>
 If you want to send sats from the same node that is the funding source of your LNbits, you will need to edit the lnd.conf file. The parameters to be included are:
 
 ```

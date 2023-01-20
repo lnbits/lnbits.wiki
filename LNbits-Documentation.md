@@ -263,6 +263,74 @@ LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
 
 ### Additional guides
 
+<details><summary>Activate AdminUI</summary>
+
+The LNbits Admin UI lets you change LNbits settings via the LNbits frontend.
+It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true
+the settings are initialized and saved to the database and will be used from there as long the UI is enabled.
+From there on the settings from the database are used.
+
+***
+**Super User**
+
+With the Admin UI we introduced the super user, it is created with the initialisation of the Admin UI and will be shown with a success message in the server logs.
+The super user has access to the server and can change settings that may crash the server and make it unresponsive via the frontend and api, like changing funding sources.
+
+Also only the super user can brrrr satoshis to different wallets.
+
+The super user is only stored inside the settings table of the database and after the settings are "reset to defaults" and a restart happened,
+a new super user is created.
+
+The super user is never sent over the api and the frontend only receives a bool if you are super user or not.
+
+We also added a decorator for the API routes to check for super user.
+
+There is also the possibility of posting the super user via webhook to another service when it is created. you can look it up here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
+
+***
+**Admin Users**
+
+enviroment variable: LNBITS_ADMIN_USERS, comma-seperated list of user ids
+Admin Users can change settings in the admin ui aswell, with the exception of funding source settings, because they require e server restart and could potentially make the server inaccessable. Also they have access to all the extension defined in LNBITS_ADMIN_EXTENSIONS.
+
+***
+**Allowed Users**
+
+enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user ids
+By defining this users, LNbits will no longer be useable by the public, only defined users and admins can then access the LNbits frontend.
+
+***
+**How to activate**
+
+```
+$ sudo systemctl stop lnbits.service
+$ cd ~/lnbits-legend
+$ sudo nano .env
+```
+-> set: `LNBITS_ADMIN_UI=true`
+
+Now start LNbits once in the terminal window
+``` 
+$ poetry run lnbits 
+```
+It will now show you the Super User Account:
+
+`SUCCESS | ✔️ Access super user account at: https://127.0.0.1:5000/wallet?usr=5711d7..`
+
+The `/wallet?usr=..` is your super user account. You just have to append it to your normal LNbits web domain.
+
+After that you will find the __`Admin` / `Manage Server`__ between `Wallets` and `Extensions`
+
+Here you can design the interface, it has TOPUP to fill wallets and you can restrict access rights to extensions only for admins or generally deactivated for everyone. You can make users admins or set up Allowed Users if you want to restrict access. And of course the classic settings of the .env file, e.g. to change the funding source wallet or set a charge fee.
+
+Do not forget
+```
+sudo systemctl start lnbits.service
+```
+A little hint, if you set `RESET TO DEFAULTS`, then a new Super User Account will also be created. The old one is then no longer valid.
+
+</details>
+
 <details><summary>Reverse proxy with automatic https using Caddy</summary>
 
 Use Caddy to make your LNbits install accessible over clearnet with a domain and https cert.
@@ -445,6 +513,142 @@ make migration
 ```
 
 Hopefully, everything works and get migrated... Launch LNbits again and check if everything is working properly.
+</details>
+
+<details><summary>Defining a route with path parameters</summary>
+**old:**
+
+```
+python
+# with <> 
+@offlineshop_ext.route("/lnurl/<item_id>", methods=["GET"])
+```
+
+**new:**
+```
+python
+# with curly braces: {}
+@offlineshop_ext.get("/lnurl/{item_id}")
+```
+
+**Check if a user exists and access user object**
+**old:**
+
+```
+python
+# decorators
+@check_user_exists()
+async def do_routing_stuff():
+    pass
+```
+
+**new:**
+If user doesn't exist, `Depends(check_user_exists)` will raise an exception.
+If user exists, `user` will be the user object
+
+```
+python
+# depends calls
+@core_html_routes.get("/my_route")
+async def extensions(user: User = Depends(check_user_exists)):
+    pass
+```
+**Returning data from API calls**
+**old:**
+```
+python
+return (
+    {
+        "id": wallet.wallet.id, 
+        "name": wallet.wallet.name, 
+        "balance": wallet.wallet.balance_msat
+    },
+    HTTPStatus.OK,
+)
+```
+FastAPI returns `HTTPStatus.OK` by default id no Exception is raised
+
+**new:**
+```
+python
+return {
+    "id": wallet.wallet.id, 
+    "name": wallet.wallet.name, 
+    "balance": wallet.wallet.balance_msat
+}
+```
+
+To change the default HTTPStatus, add it to the path decorator
+```
+python
+@core_app.post("/api/v1/payments", status_code=HTTPStatus.CREATED)
+async def payments():
+    pass
+```
+
+**Raise exceptions**
+**old:**
+```
+python
+return (
+    {"message": f"Failed to connect to {domain}."},
+    HTTPStatus.BAD_REQUEST,
+)
+# or the Quart way via abort function
+abort(HTTPStatus.INTERNAL_SERVER_ERROR, "Could not process withdraw LNURL.")
+```
+
+**new:**
+Raise an exception to return a status code other than the default status code.
+
+```
+python
+raise HTTPException(
+    status_code=HTTPStatus.BAD_REQUEST,
+    detail=f"Failed to connect to {domain}."
+)
+```
+
+**Extensions**
+**old:**
+```
+python
+from quart import Blueprint
+
+amilk_ext: Blueprint = Blueprint(
+    "amilk", __name__, static_folder="static", template_folder="templates"
+)
+```
+
+**new:**
+```python
+from fastapi import APIRouter
+from lnbits.jinja2_templating import Jinja2Templates
+from lnbits.helpers import template_renderer
+from fastapi.staticfiles import StaticFiles
+
+offlineshop_ext: APIRouter = APIRouter(
+    prefix="/Extension",
+    tags=["Offlineshop"]
+)
+
+offlineshop_ext.mount(
+    "lnbits/extensions/offlineshop/static",
+    StaticFiles("lnbits/extensions/offlineshop/static")
+)
+
+offlineshop_rndr = template_renderer([
+    "lnbits/extensions/offlineshop/templates",
+])
+```
+
+**Possible optimizations**
+Use Redis as a cache server
+Instead of hitting the database over and over again, we can store a short lived object in [Redis](https://redis.io) for an arbitrary key.
+Example:
+* Get transactions for a wallet ID
+* User data for a user id
+* Wallet data for a Admin / Invoice key
 </details>
 
 ***

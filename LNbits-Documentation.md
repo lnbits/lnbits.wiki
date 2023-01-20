@@ -30,7 +30,7 @@ cp .env.example .env
 nano .env 
 ```
 
-#### Running the server
+**Running the server**
 
 ```sh
 poetry run lnbits
@@ -38,7 +38,7 @@ poetry run lnbits
 # adding --debug in the start-up command above to help your troubleshooting and generate a more verbose output
 # Note that you have to add the line DEBUG=true in your .env file, too. 
 ```
-#### Updating the server
+**Updating the server**
 
 ```
 cd lnbits
@@ -66,7 +66,7 @@ mkdir data
 
 ```
 
-#### Running the server
+**Running the server**
 
 ```sh
 # .env variables are currently passed when running
@@ -90,7 +90,7 @@ mkdir data && cp .env.example .env
 ./venv/bin/python build.py
 ```
 
-#### Running the server
+**Running the server**
 
 ```sh
 ./venv/bin/uvicorn lnbits.__main__:app --port 5000

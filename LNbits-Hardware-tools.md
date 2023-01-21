@@ -46,11 +46,9 @@ This code works similar to the LNpos. Note that the [setup-video for the vending
 
 </details>
 
-<details><summary><b>Resources - Building hardware tools</b></summary>
+## Resources
 
 * [MakerBits](https://t.me/makerbits) - Telegram support group
 * [Instructions for LNpos, Switch, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
 * [LNbits shop](https://shop.lnbits.com/) - eadymade hardware gimmicks from the community
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
-
-</details>

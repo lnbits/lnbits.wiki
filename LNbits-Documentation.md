@@ -672,8 +672,7 @@ Take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to ra
 
 <details><summary>Which funding sources can I use for LNbits?</summary>
 LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
-
-It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can then flow happily in both directions.
+It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can only then flow happily in both directions.
 
 A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file:
 <ul>
@@ -770,13 +769,11 @@ Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](
 
 <details><summary>Funding source only available via tor (e.g. Umbrel)</summary>
 
-If you want to keep your LN node behind Tor but you still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](#basic-installation-procedures).
+If you want to keep your LN node behind Tor but still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](#basic-installation-procedures).
+Add Tor service on that Linux machine so you could connect to your Tor only LN node.
+Once you installed LNbits you can use the funding source from your Tor only LN node using the .onion address.
 
-Add Tor service on that Linux machine so you could connect to your Tor only LN bode.
-
-Once you install LNbits, you can use the funding source from your Tor only LN node, using the .onion address.
-
-In this way you can manage separately the whole LNbits instance and even you can change the funding source anytime with any other LN node.
+In this way you can manage the separate LNbits instance and change the funding source anytime against any other LN node.
 </details>
     
 <details><summary>Funding source is in a cloud</summary>

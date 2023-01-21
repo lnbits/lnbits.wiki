@@ -989,7 +989,7 @@ To generate links for your cards you will need LNbits to be available in clearne
 * [Lasercards](https://www.lasereyes.cards)
 * [Bitcoin Ring](https://www.bitcoin-ring.com)
 * [Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge)
-* [Powered by LNbits examples](#Powered-by-LNbits)
+* [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 
 </details>
 

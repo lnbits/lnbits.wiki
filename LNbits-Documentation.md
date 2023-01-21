@@ -645,7 +645,13 @@ Example:
 
 <details><summary>Run bundle node + LNbits via clearnet domain</summary>
 
-If you have a bundle node like Umbrel, Citadel, myNode, Raspiblitz, Embassy etc and is running Tor only, here is a [step by step guide how to convert your Tor only node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS) into a clearnet node to make apps like LNbits accessible via https.
+If you want your setup to stay behind tor then only apps, POS and wallets that have tor activated can communicate with your wallets.
+
+Most likely you will have trouble when people try to redeem your voucher through onion or when importing your LNbits wallets into a wallet-app that doesn't support Tor. 
+
+If you plan to let LNbits wallets interact with clearnet (domain/IP) shops and services you should consider [setting up hybrid mode for your node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS).
+
+Also If you want to run LNbits on your Umbrel but want it to be reached through clearnet, [Uxellodunum made an extensive guide](https://community.getumbrel.com/t/guide-lnbits-without-tor/) on how to do it.
 
 </details>
 
@@ -763,18 +769,23 @@ Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](
 </details>
 
 <details><summary>Funding source only available via tor (e.g. Umbrel)</summary>
-If you want your setup to stay behind tor then only apps, POS and wallets that have tor activated can communicate with your wallets.
 
-Most likely you will have trouble when people try to redeem your voucher through onion or when importing your LNbits wallets into a wallet-app that doesn't support Tor. If you plan to let LNbits wallets interact with clearnet (domain/IP) shops and services you should consider [setting up hybrid mode for your node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS).
+If you want to keep your LN node behind Tor but you still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](#basic-installation-procedures).
 
-Also If you want to run LNbits on your Umbrel but want it to be reached through clearnet, _Uxellodunum_ made an extensive [guide](https://community.getumbrel.com/t/guide-lnbits-without-tor/) on how to do it.
+Add Tor service on that Linux machine so you could connect to your Tor only LN bode.
+
+Once you install LNbits, you can use the funding source from your Tor only LN node, using the .onion address.
+
+In this way you can manage separately the whole LNbits instance and even you can change the funding source anytime with any other LN node.
 </details>
     
 <details><summary>Funding source is in a cloud</summary>
-This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
-</details>
-    
 
+This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. 
+
+Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
+
+</details>
 
 ## Troubleshooting
 

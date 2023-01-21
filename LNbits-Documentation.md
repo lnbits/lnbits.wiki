@@ -651,7 +651,7 @@ Most likely you will have trouble when people try to redeem your voucher through
 
 If you plan to let LNbits wallets interact with clearnet (domain/IP) shops and services you should consider [setting up hybrid mode for your node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS).
 
-Also If you want to run LNbits on your Umbrel but want it to be reached through clearnet, [Uxellodunum made an extensive guide](https://community.getumbrel.com/t/guide-lnbits-without-tor/) on how to do it.
+Also If you want to run LNbits on your Umbrel but want it to be reached through clearnet, [Uxellodunum made an extensive guide](https://community.getumbrel.com/t/how-to-configure-umbrel-lnbits-app-without-tor/604) on how to do it.
 
 </details>
 
@@ -938,62 +938,7 @@ You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet
 Keep in mind: if your LNbits instance is Tor only, you must use also theose apps behind Tor and open the LNbits page through your Tor .onion address.
 </details>
 
-## Building hardware tools
 
-LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
-
-<details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
-
-This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zero), a coin acceptor, a display, a 3D printed case, and a Bitcoin Lightning wallet as a funding source. It exchanges fiat coins for valuable Bitcoin Lightning ⚡ Satoshis. 
-
-The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works based on BTCPayer server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from [Fulmo](https://www.Fulmo.org) who also made a [guide](https://blog.fulmo.org/the-lightningatm-pocket-edition/) on it. The shop offers payments in Bitcoin and Lightning ⚡. The code can be found on [the ATM github project page](https://github.com/21isenough/LightningATM).
-
-</details>
-  
-<details><summary>POS Terminal - an offline terminal for merchants</summary>
-
-The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from the LNbits shop from 👇 Ressources. It allows:
-* LNPoS Online interactive Lightning payments
-* LNURLPoS Offline Lightning Payments. Passive interaction, sharing a secret as evidence
-* OnChain For onchain payments. Generates an address and displays a link for verification
-* LNURLATM Offline Lightning Payouts. Generates LNURLw link to do withdrawals
-
-![lnbits-offline-pos.png](https://i.postimg.cc/HLp2YGcz/lnbits-offline-pos.png)
-
-</details>
-    
-<details><summary>Hardware Wallet- build your own, stack harder</summary>
-
-The hardwarewallet is a very cheap solution for builders. The projects´ [code and installation instructions for the LNbits hardware wallet can be found on github](https://github.com/lnbits/hardware-wallet).
-
-![lnbits-hw.png](https://i.postimg.cc/J7bSz8GV/lnbits-hw.png)
-
-</details>
-    
-<details><summary>Bitcoin Switch - turn things on with bitcoin</summary>
-
-Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Ressources.
-
-![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
-
-</details>
-    
-<details><summary>Vending machine (offline)</summary>
-
-This code works similar to the LNpos. Note that the [setup-video for the vending machine](https://www.youtube.com/watch?v=Fg0UuuzsYXc&t=762s) misses the new way of installing it via the new LNURL devices extension. The [vending machine project code resides on github](https://github.com/arcbtc/LNURLVend).
-
-![lnbits-vending-machine.png](https://i.postimg.cc/k47p3DKg/lnbits-vending-machine.png)
-
-</details>
-
-<details><summary><b>Resources - Building hardware tools</b></summary>
-
-* [MakerBits](https://t.me/makerbits) - Telegram support group
-* [Instructions for LNpos, Switch, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
-* [LNbits shop](https://shop.lnbits.com/) - eadymade hardware gimmicks from the community
-* [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
-
-</details>
 
 ## Use cases of LNbits
 

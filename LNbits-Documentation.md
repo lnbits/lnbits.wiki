@@ -643,6 +643,18 @@ Example:
 * Wallet data for a Admin / Invoice key
 </details>
 
+<details><summary>Run bundle node + LNbits via clearnet domain</summary>
+
+If you have a bundle node like Umbrel, Citadel, myNode, Raspiblitz, Embassy etc and is running Tor only, here is a [step by step guide how to convert your Tor only node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS) into a clearnet node to make apps like LNbits accessible via https.
+
+</details>
+
+<details><summary>How to install LNbits on Raspibolt machine</summary>
+
+If you have a Raspibolt node and want to add LNbits on it, here is a [step by step guide how to install and configure LNBits](https://raspibolt.org/guide/bonus/lightning/lnbits.html) on clearnet and make LNbits accessible via https.
+
+</details>
+
 ***
 
 ### Funding sources
@@ -762,9 +774,7 @@ Also If you want to run LNbits on your Umbrel but want it to be reached through 
 This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
 </details>
     
-<details><summary>LNbits via clearnet domain</summary>
-[Step by step guide how to convert your Tor only node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS) into a clearnet node to make apps like LNbits accessible via https.
-</details>
+
 
 ## Troubleshooting
 

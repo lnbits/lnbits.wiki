@@ -814,6 +814,7 @@ If your Poetry version is older than 1.2, for `poetry install`, ignore the `--on
 </details>
 
 <details><summary>Funding my LNbits wallet from my node doesn't work.</summary>
+
 If you want to send sats from the same node that is the funding source of your LNbits, you will need to edit the lnd.conf file. The parameters to be included are:
 
 ```
@@ -824,29 +825,22 @@ allow-self-payment=1
 </details>
 
 <details><summary>Message "https error" or network error" when scanning a LNbits QR</summary>
-<p>Bad news, this is a routing error that might have quite a lot of reasons. Let´s try a few of the most possible problems and their solutions. First choose your setup</p>
-  <ul>
-    <li>
-      <details><summary>LNbits is running via Tor only, you can't open it on a public domain like lnbits.yourdomain.com</summary>
-        <ul>
-        <li>Given that you want your setup to stay like this open your LNbits wallet using the .onion URI and create it again. In this way the QR is generated to be accessible via this .onion URI so via tor only. Do not generate that QR from a .local URI, because it will not be reachable via internet - only from within your home-LAN.</li>
-        <li>Open your LN wallet app that you used to scan that QR and this time by using tor (see wallet app settings). 
-          If the app doesn't offer tor, you can use Orbot (Android) instead. See section Installation->Clearnet for detailed instructions.</li>
-        </ul>
-      </details>
-    </li>
-    <li>
-      <details><summary>LNbits is running via Tor only, you want to offer public LN services via https</summary>
-       <ul>
-       <li>For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from <a href="https://docs.lnbits.org/guide/installation.html#reverse-proxy-with-automatic-https-using-caddy">this LNbits caddy installation instruction</a>.
-        You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. 
-        You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.</li>
-       <li>You can also follow the Apache installation option, explained in the <a href="https://docs.lnbits.org/guide/installation.html#running-behind-an-apache2-reverse-proxy-over-https">LNbits installation manual</a>.</li>
-       <li>If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow <a href="https://github.com/TrezorHannes/vps-lnbits">this extensive guide</a> with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.</li>
-       </ul>
-    </details>
-   </li>
-   </ul>
+
+Bad news, this is a routing error that might have quite a lot of reasons. Let´s try a few of the most possible problems and their solutions. First choose your setup:
+
+<details><summary>LNbits is running via Tor only, you can't open it on a public domain like lnbits.yourdomain.com</summary>
+
+* Given that you want your setup to stay like this open your LNbits wallet using the .onion URI and create it again. In this way the QR is generated to be accessible via this .onion URI so via tor only. Do not generate that QR from a .local URI, because it will not be reachable via internet - only from within your home-LAN.
+* Open your LN wallet app that you used to scan that QR and this time by using tor (see wallet app settings). If the app doesn't offer tor, you can use Orbot (Android) instead. See section Installation-> Clearnet for detailed instructions.
+
+</details>
+<details><summary>LNbits is running via Tor only, you want to offer public LN services via https</summary>
+
+* For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
+* You can also follow the Apache installation option, explained in the [LNbits installation manual](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides).
+* If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow [this extensive guide](https://github.com/TrezorHannes/vps-lnbits) with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.
+
+</details>
 </details>
 
 <details><summary>Can I prevent others from generating wallets on my node?</summary>
@@ -886,36 +880,32 @@ allow-self-payment=1
 </details>
 
 <details><summary>Can I deposit onchain BTC to LNbits ?</summary>
-  <p>There are multiple ways to exchange sats from onchain btc to LN btc (resp. to LNbits).</p>
-  <ul>
-    <li>
-      <details><summary>A - Via an external swap service</summary>
-        <p>If the user do not have full acceess of your LNbits, is just an external user, can use swap services like <a href="https://boltz.exchange/">Boltz</a>, <a href="https://fixedfloat.com/">FixedFloat</a>, <a href="https://swap.diamondhands.technology/">DiamondHands</a> or <a href="https://zigzag.io/">ZigZag</a>.</p>
-        <p>This is useful if you provide only LNURL/LN invoices from your LNbits instance, but a payer only has onchain sats so 
-           they will have to the swap those sats first on their side.</p>
-        <p>The procedure is simple: user sends onchain btc to the swap service and provides the LNURL / LN invoice from LNbits as destination of the swap.</p>
-      </details>
-    </li>
-    <li>
-      <details><summary>B - Using the Onchain LNbits extension</summary>
-        <p>Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. 
-           This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. 
-           If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. 
-           This leads to more space in your LN channels to be able to receive new fresh sats.</p>
-        <p>Procedure:</p>
-          <ul>
-          <li>Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a safe place</li>
-          <li>Go to wallet information and copy the xpub</li>
-          <li>Go to LNbits - Onchain extension and create a new watch-only wallet with that xpub</li>
-          <li>Go to LNbits - Tipjar extension and create a new Tipjar. Select also the onchain option besides the LN wallet.</li>
-          <li>Optional - Go to LNbits - SatsPay extension and create a new charge for onchain btc. 
-              You can choose between onchain and LN or both. It will then create    an invoice that can be shared.</li>
-          <li>Optional - If you use your LNbits linked to a Wordpress + Woocommerce page, once you create/link a watch-only wallet to your LN btc shop wallet, 
-              the customer will have both options to pay on the same screen.</li>
-          </ul>
-        </details>
-    </li>
-  </ul>
+
+There are multiple ways to exchange sats from onchain btc to LN btc (resp. to LNbits).
+
+<details><summary>A - Via an external swap service</summary>
+
+If the user do not have full acceess of your LNbits, is just an external user, can use swap services like [Boltz](https://boltz.exchange/), [FixedFloat](https://fixedfloat.com/), [DiamondHands](https://swap.diamondhands.technology/) or [ZigZag](https://zigzag.io/).
+
+This is useful if you provide only LNURL/LN invoices from your LNbits instance, but a payer only has onchain sats so they will have to the swap those sats first on their side.
+
+The procedure is simple: user sends onchain btc to the swap service and provides the LNURL / LN invoice from LNbits as destination of the swap.
+
+</details>
+<details><summary>B - Using the Onchain LNbits extension</summary>
+
+Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. This leads to more space in your LN channels to be able to receive new fresh sats.
+
+**Procedure:**
+
+* Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a safe place.
+* Go to wallet information and copy the xpub.
+* Go to LNbits - Onchain extension and create a new watch-only wallet with that xpub.
+* Go to LNbits - Tipjar extension and create a new Tipjar. Select also the onchain option besides the LN wallet.
+* Optional - Go to LNbits - SatsPay extension and create a new charge for onchain btc. You can choose between onchain and LN or both. It will then create    an invoice that can be shared.
+* Optional - If you use your LNbits linked to a Wordpress + Woocommerce page, once you create/link a watch-only wallet to your LN btc shop wallet, the customer will have both options to pay on the same screen.
+
+</details>
 </details>
    
 <details><summary>Where can I see payment details?</summary>
@@ -1004,7 +994,7 @@ This code works similar to the LNpos. Note that the [setup-video for the vending
 * [MakerBits](https://t.me/makerbits) - Telegram support group
 * [Instructions for LNpos, Switch, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
 * [LNbits shop](https://shop.lnbits.com/) - eadymade hardware gimmicks from the community
-* [Collection of hardware projects using LNbits](https://github.com/cryptoteun/awesome-lnbits#hardware-projects-utilizing-lnbits)
+* [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
 
 </details>
 

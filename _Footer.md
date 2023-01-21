@@ -1,1 +1,1 @@
-![lnbits-footer.jpg](https://i.postimg.cc/hvzj3f3X/lnbits-footer.jpg)
+![lnbits-footer.jpg](https://i.postimg.cc/fWGYv48R/lnbits-footer.jpg)

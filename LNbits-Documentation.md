@@ -867,6 +867,9 @@ Bad news, this is a routing error that might have quite a lot of reasons. Let´s
     </ul>
 </details>
 
+<details><summary>Where can i find the LNURL for a lightning-adress vice versa ?R</summary>
+<p>Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf. For LNURLp you can as well use [lnurlpay](https://wwww.lnurlpay.com).</p></details>
+
 <details><summary>Configure a comment that people see when paying to my LNURLp QR</summary>
   <p>When you create a LNURL-p, by default the comment box is not filled. That means comments are not allowed to be attached to payments.<p>
   <p>In order to allow comments, add the characters lenght of the box, from 1 to 250. Once you put a number there, 

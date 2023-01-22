@@ -1,5 +1,5 @@
 Here is a list of all LNbits extensions, with each quick reference guide. 
-A [video tutorial](might be outdated) for each extension(https://www.youtube.com/@lnbits9178/videos) can be found here.
+A [video tutorial for each extension](https://www.youtube.com/@lnbits9178/videos) can be found here.
 
 - [Bleskomat](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/bleskomat) - Connect one or more Bleskomat ATMs to LNbits wallet accounts
 - [BoltCard](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/boltcards) - Link a BoltCard (or other compatible NXP NTAG device) with a LNbits instance

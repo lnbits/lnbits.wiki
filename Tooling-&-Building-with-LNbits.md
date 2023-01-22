@@ -8,7 +8,7 @@ This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zer
 
 The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works based on BTCPayer server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from [Fulmo](https://www.Fulmo.org) who also made a [guide](https://blog.fulmo.org/the-lightningatm-pocket-edition/) on it. The shop offers payments in Bitcoin and Lightning ⚡. The code can be found on [the ATM github project page](https://github.com/21isenough/LightningATM).
 
-![proxy-image](https://user-images.githubusercontent.com/63317640/213895709-1934f04c-c8b6-491a-a28f-118253158284.jpg)
+<img width="238" alt="Bildschirm­foto 2023-01-22 um 01 54 44" src="https://user-images.githubusercontent.com/63317640/213895787-5e30628f-ee0f-4a9a-b96f-81b5a4fb3c05.png">
 
 </details>
   

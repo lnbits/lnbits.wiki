@@ -38,7 +38,8 @@ Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandit
 
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
 
-Since the esp32 does no support boltcard NFC yes we suggest setting up your [beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) from Hannes or [this code](https://github.com/satoshiradio/beertap/pulls) from Satoshi Radio instead, if you would like to support this payment method as well. It not only offers a display but has some libraries ready for extended NFC support. For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
+Some notes on the beertap: 
+Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) from Hannes or [this code](https://github.com/satoshiradio/beertap/pulls) from Satoshi Radio instead, if you would like to support this payment method as well. It not only offers a display but has some libraries ready for extended NFC support. For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
 
 </details>
     
@@ -54,5 +55,5 @@ This code works similar to the LNpos. Note that the [setup-video for the vending
 
 * [MakerBits](https://t.me/makerbits) - Telegram support group
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
-* [LNbits shop](https://shop.lnbits.com/) - eadymade hardware gimmicks from the community
+* [LNbits shop](https://shop.lnbits.com/) - readymade hardware gimmicks from the community
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)

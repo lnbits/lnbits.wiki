@@ -35,7 +35,7 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 
 ## Hardware Projects
 
-### Candles BeerTap:
+### Candles BeerTap
 - [Adopting Bitcoin Conference](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador
 - [Bitcoin Bar Berlin](https://twitter.com/L0laL33tz/status/1456346866875052034), Germany
 - [Lightning Hackday Istanbul](https://twitter.com/arcbtc/status/1497188876288417796), Turkey
@@ -45,7 +45,7 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [Hotel Princess Stuttgart](https://twitter.com/PrincessPlo/status/1530199423644585985), Germany
 - [Bitcoin Conference Amsterdam](https://twitter.com/fulmolightning/status/1580156140742410241), The Netherlands
 
-### LNURL NFC Cards & Rings & Vouchers:
+### LNURL NFC Cards & Rings & Vouchers
 - [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
 - [HCPP2021 Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge) - Enabling Lightning payments with NFC cards
 - [Satoshi's Place - UK](https://twitter.com/blackcoffeebtc/status/1571171856123559936?s=19) - real use case paying
@@ -57,7 +57,7 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [NFC Brrr Machine](https://nfc-brrr.com/) - A website that help you to print multiple NFC cards with LNURL
 - [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate lighting voucher cards w/ and onchain paper wallets in bulk
 
-### LNURL Offline POS - real use cases:
+### LNURL Offline POS - real use cases
 - [Mery Burger Station](https://twitter.com/friecast/status/1578457793035898882), Germany
 - [BurgerTruck](https://twitter.com/friecast/status/1555983298240856068), Germany
 - [Barbershop](https://twitter.com/DrShift3/status/1585019957607542784), Germany

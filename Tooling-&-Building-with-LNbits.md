@@ -17,7 +17,7 @@ Big (FOSSA) ATM :
 The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware that [the Fossa ATM uses another code base](https://github.com/lnbits/fossa/).
 Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackcoffeexbt/fossa/tree/feature/wt32-sc01-case/3DPrints)
 
-<img width="748" alt="Bildschirm­foto 2023-01-22 um 02 41 28" src="https://user-images.githubusercontent.com/63317640/213896881-406cdf14-29d8-4c0f-a754-b67abd2c3a8a.png">
+<img width="345" alt="Bildschirm­foto 2023-01-22 um 02 43 37" src="https://user-images.githubusercontent.com/63317640/213896938-610fe4d8-1af1-45e7-845d-ca9084b426ae.png">
 
 </details>
   

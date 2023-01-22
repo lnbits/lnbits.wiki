@@ -38,6 +38,8 @@ Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandit
 
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
 
+Since the esp32 does no support boltcard NFC yes we suggest setting up your [beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) instead, if you would like to support this payment method as well. It not only offers a display but has some libraries ready, that support it. For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
+
 </details>
     
 <details><summary>Vending machine (offline)</summary>

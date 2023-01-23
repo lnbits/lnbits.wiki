@@ -884,8 +884,11 @@ Bad news, this is a routing error that might have quite a lot of reasons. Let´s
     </ul>
 </details>
 
-<details><summary>Where can i find the LNURL for a lightning-address vice versa ?R</summary>
-<p>Try this <a href="https://lnurl-codec.netlify.app/">encoder</a> from fiatjaf. For LNURLp you can as well use <a href="https://wwww.lnurlpay.com">LNurlpay</a>.</p></details>
+<details><summary>Where can I find the LNURL for a lightning-address vice versa ?</summary>
+
+Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf. For LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com)
+
+</details>
 
 <details><summary>Configure a comment that people see when paying to my LNURLp QR</summary>
   <p>When you create a LNURL-p, by default the comment box is not filled. That means comments are not allowed to be attached to payments.<p>
@@ -956,9 +959,14 @@ Then open the LNDHUB extension, choose the wallet you want to use and scan the Q
 You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a lndhub account.
 
 Keep in mind: if your LNbits instance is Tor only, you must use also theose apps behind Tor and open the LNbits page through your Tor .onion address.
+
 </details>
 
+<details><summary>I get error "unsupported hash type" when I was using a ypub into On-chain extension</summary>
 
+If your LNbits instance is using python 3.10 it could be affected by [this issue](https://stackoverflow.com/questions/72409563/unsupported-hash-type-ripemd160-with-hashlib-in-python). Edit the `openssl.cnf` like described in the stackoverflow answer and restart your LNbits.
+
+</details>
 
 ## Use cases of LNbits
 

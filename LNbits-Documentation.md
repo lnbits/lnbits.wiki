@@ -821,6 +821,23 @@ allow-self-payment=1
 
 </details>
 
+<details><summary>I got the error: "lnurl need to be delivered over publically accessible https domain or tor. 426 upgrade required"</summary>
+This error usually is because your LNbits behind a ngnix tunnel is not forwarding correctly the LNURL address.
+Stop your LNbits and edit the .env file adding this line:
+
+```
+FORWARDED_ALLOW_IPS=*
+```
+
+Also if you use a ngnix setup, be sure you have these headers in the ngnix config:
+
+```
+RequestHeader set "X-Forwarded-Proto" expr=%{REQUEST_SCHEME}
+RequestHeader set "X-Forwarded-SSL" expr=%{HTTPS} 
+```
+
+</details>
+
 <details><summary>Message "https error" or network error" when scanning a LNbits QR</summary>
 
 Bad news, this is a routing error that might have quite a lot of reasons. Let´s try a few of the most possible problems and their solutions. First choose your setup:

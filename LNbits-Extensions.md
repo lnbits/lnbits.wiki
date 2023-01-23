@@ -19,7 +19,6 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [LNURLDevice](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lnurldevice) - For offline LNURL devices
 - [LNURLp](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lnurlp) - Mint LNURL-pay links (static LN payment QR codes, etc)
 - [Market](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/market) - Build your own shop stall on a virtual marketplace with LNbits
-- [Ngrok](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/ngrok) - Get a clearnet Ngrok url for your LNbits
 - [NOSTR-NIP5](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/nostrnip5) - Allows users to sell NIP-05 verification to other nostr users on a domain they control.
 - [OfflineShop](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/offlineshop) - Receive/verify lightning payments offline
 - [Paywall](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/paywall) - Lightning paywalls

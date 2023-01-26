@@ -866,6 +866,14 @@ Bad news, this is a routing error that might have quite a lot of reasons. Let´s
   <p>Please note that all entries in the .env file will not be the taken into account once you activated the admin extension.</p>
 </details>
 
+<details><summary>How to customize the invoice expiry timeframe?</summary>
+<p>  <ul>Now you can generate invoices with a custom expiry. Compatible with backends: LndRestWallet, LndWallet, CoreLightningWallet, EclairWallet, LnbitsWallet, SparkWallet so far!</ul>
+  
+You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to change the default value for all invoices. There is also a new field in the /api/v1/payments endpoint where you can set expiry in the JSON data.
+<p>
+</details>
+
+
 <details><summary>Wallet-URL deleted, are my funds safu ?</summary>
     <ul>
       <li>

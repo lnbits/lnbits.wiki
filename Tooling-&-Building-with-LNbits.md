@@ -58,6 +58,11 @@ This code works similar to the LNpos. Note that the [setup-video for the vending
 
 ![lnbits-vending-machine.png](https://i.postimg.cc/k47p3DKg/lnbits-vending-machine.png)
 
+A few links where you can buy such
+- https://www.alibaba.com/product-detail/Mini-Hotel-Vending-Machine-Vending-Dispenser_10000001920125.html?fromMSite=true
+- https://www.alibaba.com/product-detail/QR-code-wall-mounted-vending-machine_1600449178118.html?fromMSite=true
+- https://www.alibaba.com/product-detail/24-Hours-Service-Smart-No-Cash_1600260275661.html?fromMSite=true
+
 </details>
 
 ## Resources

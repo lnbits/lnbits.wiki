@@ -773,11 +773,28 @@ Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](
 
 <details><summary>Funding source only available via tor (e.g. Umbrel)</summary>
 
+<ul>
+<details><summary>Connecting over Tor</summary>
+
 If you want to keep your LN node behind Tor but still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](#basic-installation-procedures).
+
 Add Tor service on that Linux machine so you could connect to your Tor only LN node.
-Once you installed LNbits you can use the funding source from your Tor only LN node using the .onion address.
+
+Once you installed LNbits you can use the funding source from your Tor only LN node using the .onion address. See the previous section how to configure in the .env file the funding sources.
 
 In this way you can manage the separate LNbits instance and change the funding source anytime against any other LN node.
+</details>
+
+<details><summary>Connecting over Tailscale</summary>
+
+For a more stable and faster connection with your Tor node, you can use also [Tailscale](https://tailscale.com/). This is a private VPN encrypted connection towards your node. Umbrel and other platforms already have included this app, easy to install.
+
+Once is installed, you will get a private IP like 10.10.1.x for your LN node. Same for your LNbits server.
+
+Now go to your LNbits .env file and edit it with your specific funding source, using that Tailscale IP as host.
+
+</details>
+</ul>
 </details>
     
 <details><summary>Funding source is in a cloud</summary>

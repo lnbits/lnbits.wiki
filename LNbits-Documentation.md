@@ -216,9 +216,13 @@ Finally you can access your lnbits on your machine at port 5000.
 cd lnbits
 # Stop LNbits with `ctrl + x`
 git pull
-# Keep your poetry install up to date, this can be done with `poetry self update`
+# Keep your poetry install up to date, this can be done with
+poetry self update
 poetry install --only main
-# Start LNbits with `poetry run lnbits`
+# or
+git checkout main && git pull && poetry install
+# Start LNbits with
+poetry run lnbits
 ```
 
 </details>

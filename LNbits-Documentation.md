@@ -805,6 +805,21 @@ Payments from your node to LNbits wallets can therefore not be configured in thi
 
 </details>
 
+<details><summary>Special guide - how to topup an existing LNbits account</summary>
+
+If you want to add funds to an existing empty LNbits account or just want to refill it with funds from the same LN node linked to your Lnbits, now there's an option in the adminUI ("manage server") section.
+
+If you already activated the adminUI extension (see the previous section "[Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/#additional-guides)"), now you can login using the super user URI account not the regular user account URI.
+
+![lnbits-topup.jpg](https://i.postimg.cc/SNcCfW1h/lnbits-topup.jpg)
+
+Go to the "userManager" extension and look for the walletID you want to refill. Copy the ID.
+Then go to "Manage server" - click on "topup" button, paste the walletID and put the amount you want to refill.
+Keep in mind: DO NOT put more sats then your LN node have in its balance!
+Done, you've just refill that LNbits account.
+
+</details>
+
 ## Troubleshooting
 
 <details><summary>Problems installing? Let´s try some common dependencies</summary>

@@ -264,36 +264,35 @@ LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
 
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend.
 It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true
-the settings are initialized and saved to the database and will be used from there on as long the UI is enabled.
+the settings are initialized and saved to the database and will be used (as long the UI is enabled).
 From there on the settings from the database instead those of the .env file are used.
 
 ***
 **Super User**
 
-With the Admin UI we introduced the super user, which is initially created by Admin UI and will be shown with a success message in the server logs. The super user has access to the server and can change settings that may crash the server or make it unresponsive via the frontend and api, like e.g changing the funding source.
-
-Also only the super user is allowed to brrrr satoshis to different wallets.
-
-The super user is only stored inside the settings table of the database. After the settings are "reset to defaults" and a restarted
+With the Admin UI we introduced the super user, which is initially created by the Admin UI and a success message in the server logs. The super user has access to the server so can change settings that may crash the server or make it unresponsive via frontend and api, like e.g changing the funding source.
+The super user is only stored inside the settings table of the database. After the settings are "reset to defaults" and restarted
 a new super user is created.
-
-The super user is never sent over the api and the frontend and only receives a bool (yes/no) if you are super user or not.
-
 We also added a decorator for the API routes to check for the existance of a super user.
 
-On top there now is the possibility of posting the super user via webhook to another service when it is created. More info here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
+Its ID is never sent over the api and the frontend and only receives a bool (yes/no) if you are super user or not.
+
+Only the super user is allowed to brrrr satoshis to different wallets, see ff.
+
+You can as well post the super user via webhook to another service when it is created. 
+More info here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
 
 ***
 **Admin Users**
 
-enviroment variable: LNBITS_ADMIN_USERS, comma-seperated list of user ids
-Admin Users can change settings in the admin ui as well with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extension dedicaated to them in LNBITS_ADMIN_EXTENSIONS.
+Enviroment variable: LNBITS_ADMIN_USERS, comma-seperated list of user IDs.
+Admin Users can change settings in the admin ui - with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extension dedicaated to them in LNBITS_ADMIN_EXTENSIONS.
 
 ***
 **Allowed Users**
 
-Enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user ids
-By defining these users LNbits will no longer be useable by the public, only defined users and admins can then access the LNbits frontend.
+Enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user IDs.
+By defining these users LNbits will no longer be useable by the public. Only defined users and admins can then access the LNbits frontend.
 
 ***
 **How to activate**
@@ -311,13 +310,12 @@ $ poetry run lnbits
 ```
 It will now show you the super user account:
 
-`SUCCESS | ✔️ Access super user account at: https://127.0.0.1:5000/wallet?usr=5711d7..`
-
+`SUCCESS | ✔️ Access super user account at: https://127.0.0.1:5000/___wallet?usr=5711d7___..`
 The `/wallet?usr=..` is your super user account. You just have to append it to your normal LNbits web domain.
 
 After that you will find the __`Admin` / `Manage Server`__ between `Wallets` and `Extensions`
 
-This is where you can design the interface access. Use e.g. TOPUP to fund your wallets, restrict access rights to your extensions only for admins or generally deactivate them for everyone. Also you can define users and their role or restrict users´access to certain extensions. Basically everything you did in the classic settings of the .env file, e.g. to change the funding source wallet or set a charge fee.
+This is where you can define the interface access. Use e.g. TOPUP to fund dedicated wallets, restrict access rights to your extensions only for admins or generally deactivate them for everyone, define users and their access to certain extensions. Basically everything you did in the classic settings of the .env file.
 Be careful: If you set `RESET TO DEFAULTS` a new super user account is created. The old one is then no longer valid!
 
 To get these new settings running we need a last command
@@ -330,8 +328,7 @@ sudo systemctl start lnbits.service
 
 <details><summary>Reverse proxy with automatic https using Caddy</summary>
 
-Use Caddy to make your LNbits installaqtion accessible via clearnet with a domain and https certficate.
-
+Use Caddy to make your LNbits installation accessible via clearnet with via a dedicated sub/domain and https certficate.
 Point your domain to the IP of the server you're running LNbits on by creating an `A` record.
 
 Install Caddy on the server

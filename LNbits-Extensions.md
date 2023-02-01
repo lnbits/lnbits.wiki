@@ -22,10 +22,10 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [Gerty](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/gerty) - Use this extension for your Gerty gadgets
 - [Hivemind](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/hivemind) - Peer-to-Peer Oracle Protocol which absorbs accurate data into a blockchain so that Bitcoin-users can speculate in on-chain Prediction Markets.
 - [Invoices](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/invoices) - Create invoices that you can send to your client to pay online over Lightning
-- [Jukebox](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/jukebox) - Easily create a jukebox using Spotify/LNbits
+- [Jukebox](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/jukebox) - Easily create a jukebox using Spotify/LNbits
 - [Lightning Address](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lnaddress) - Rent Lightning Addresses on your domain
 - [LNDhub](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lndhub) - Connect to your lnbits wallet from BlueWallet or Zeus
-- [LNtickets](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lnticket) - Pay-per-word tickets
+- [LNtickets](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/lnticket) - Pay-per-word tickets
 - [LNURLDevice](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lnurldevice) - For offline LNURL devices
 - [LNURLp](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/lnurlp) - Mint LNURL-pay links (static LN payment QR codes, etc)
 - [Market](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/market) - Build your own shop stall on a virtual marketplace with LNbits
@@ -37,11 +37,11 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [Scrub](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/scrub) - Automatically forward funds that get paid to a wallet/LNURL
 - [SMTP](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/smtp) - allows you to setup a smtp, to offer sending emails with it for a small fee
 - [Split Payments](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/splitpayments) - Split Payments extension allows for distributing payments across multiple wallets.
-- [Streamer Copilot](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/copilot) - Tip for video streamers, triggers animations
+- [Streamer Copilot](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/copilot) - Tip for video streamers, triggers animations
 - [Stream Alerts](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/streamalerts) - Integrate Bitcoin Donations into your livestream alerts
 - [Subdomains](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/subdomains) - Rent a URLs subdomains
 - [Tip Jars](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/tipjar) - Accept tips in Bitcoin, with small messages attached
-- [TPoS](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/tpos) - Mobile ready point-of-sale terminal
-- [userManager](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
+- [TPoS](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/tpos) - Mobile ready point-of-sale terminal
+- [userManager](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
 - [Watch Only wallet](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/watchonly) - Monitor an onchain wallet and generate addresses for onchain payments
 - [Withdraw](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/withdraw) - Mint LNURL-withdraws (Pull payments links, faucets, etc)

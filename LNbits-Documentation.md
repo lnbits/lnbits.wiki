@@ -991,19 +991,20 @@ You will then see an alias/pseudonym in the details section of your LNbits trans
 </details>
 
 
-<details><summary>How can I use a LNbits lndhub account in other wallet apps?</summary>
+<details><summary>How to import your LNbits wallet in an app</summary>
 
 Open your LNbits with the account / wallet you want to use, go to "manage extensions" and activate the LNDHUB extension.
+Open the LNDHUB extension, choose the wallet you want to use and scan either the "admin" or "invoice only" QR, depending on the security level you want for that wallet.
 
-Then open the LNDHUB extension, choose the wallet you want to use and scan the QR code you want to use: "admin" or "invoice only", depending on the security level you want for that wallet.
+You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a lndhub account whereby BW supports more than one such wallet. 
 
-You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a lndhub account.
+When doing we recommend to as well set the LN network URI to the one of your own node. 
 
-Keep in mind: if your LNbits instance is Tor only, you must use also theose apps behind Tor and open the LNbits page through your Tor .onion address.
+If your LNbits instance is Tor only, you also have to use theose apps with Tor activated. Also in this case you need to open the LNbits page through your Tor .onion address.
 
 </details>
 
-<details><summary>I get error "unsupported hash type" when I was using a ypub into On-chain extension</summary>
+<details><summary>Error "unsupported hash type" when using a ypub in On-chain extension</summary>
 
 If your LNbits instance is using python 3.10 it could be affected by [this issue](https://stackoverflow.com/questions/72409563/unsupported-hash-type-ripemd160-with-hashlib-in-python). Edit the `openssl.cnf` like described in the stackoverflow answer and restart your LNbits.
 

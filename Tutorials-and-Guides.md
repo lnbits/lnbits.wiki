@@ -6,6 +6,7 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [The Bank of LNBits, how to be a bank for your friends](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
 - [How to use your bundle node with a separate LNbits machine](https://darthcoin.substack.com/p/build-your-own-lnbits-app-server) | Substack post
 - [Documentation to setup LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits) | Github open guide
+- [Setup VPS-LNbits with WireGuard VPN](https://github.com/TrezorHannes/vps-lnbits-wg) | Github open guide
 - [How to use LNbits LNURL QR codes](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 - [Private Banks over the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 - [How to use LNbits Streamer Copilot](https://darthcoin.substack.com/p/lnbits-streamer-copilot) | Substack post

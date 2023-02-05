@@ -254,6 +254,14 @@ LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
 # save and exit
 ```
 
+If you run on a M1/2 you might run into problems (Python-dotenv could not parse statement) that can be overcome with 
+
+```sh
+export DOCKER_DEFAULT_PLATFORM=linux/amd64
+```sh
+
+see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
+
 </details>
 
 ***

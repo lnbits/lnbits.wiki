@@ -258,7 +258,7 @@ If you run on a M1/2 you might run into problems (Python-dotenv could not parse 
 
 ```sh
 export DOCKER_DEFAULT_PLATFORM=linux/amd64
-```sh
+```
 
 see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
 

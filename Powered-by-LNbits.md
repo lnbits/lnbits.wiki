@@ -64,6 +64,7 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [Burger Station](https://twitter.com/Bblocker21/status/1582758428669145088), Germany
 - [Honey](https://twitter.com/leblitzdick/status/1270008973152976896), Germany
 - [Cheese Dely](https://twitter.com/DrShift3/status/1587067907556646912), Switzerland
+- [Bakery](https://twitter.com/lila82bw/status/1622443014642696192), Germany
 
 ### LNURL Bitcoin Switch
 - [LED powered by Lightning](https://www.rebelmoney.art/day-1) - pay some sats to turn on a song and lights by Rebel Money

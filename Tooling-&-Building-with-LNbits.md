@@ -9,7 +9,7 @@ The ATM has two versions, one for coins only and one for coins + papershitcoins.
 Coins only ATM: 
 This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zero), a coin acceptor, a display, a 3D printed case, and a Bitcoin Lightning wallet as a funding source. It exchanges fiat coins for valuable Bitcoin Lightning ⚡ Satoshis. 
 
-The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works based on BTCPay server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from [Fulmo](https://www.Fulmo.org) who also made a [guide](https://blog.fulmo.org/the-lightningatm-pocket-edition/) on it. The code can be found on [the ATM github project page](https://github.com/21isenough/LightningATM) and needs to be run with the extension LNURLdevice->POS.
+The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works with LNbits as well based on BTCPay server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from [Fulmo](https://www.Fulmo.org) who also made a [guide](https://blog.fulmo.org/the-lightningatm-pocket-edition/) on it. The code can be found on [the ATM github project page](https://github.com/21isenough/LightningATM) and needs to be run with the extension LNURLdevice->POS.
 
 <img width="238" alt="Bildschirm­foto 2023-01-22 um 01 54 44" src="https://user-images.githubusercontent.com/63317640/213895787-5e30628f-ee0f-4a9a-b96f-81b5a4fb3c05.png">
 

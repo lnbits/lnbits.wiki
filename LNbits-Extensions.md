@@ -1,12 +1,12 @@
 Like WordPress, we will maintain a vetted collection of extensions, but people are also free to create their own lists. 
 The extension manifest is on a public repo anyone can submit to. 
 [Extensions that have been vetted](https://github.com/lnbits/lnbits-extensions) are verified by a hash checksum 🍻 
-Please note, that any other extension you find on the wild west of the internet might not only not work but include malicious content as well. Verify the content before installing it. Installation at your own risc. Please report to LNbit´s Telegram Group if you find smth suspicious.
+Please note, that any other extension you find on the wild west of the internet might not only not work but include malicious content as well. Verify the content before installing it. Installation at your own risc. Please report to LNbits´ Telegram Group if you find smth suspicious.
 
 Extensions are pulled from a repo and installed (rather than all packaged into core), for a slimmer and more secure LNbits 💪🚀
 Installable Extensions and their decentralization came to life thanks to incredible [@motorina0](https://github.com/motorina0).
 
-Demo video how to install and activate a new extension](https://twitter.com/i/status/1618655492884287488)
+Demo video [how to install and activate a new extension](https://twitter.com/i/status/1618655492884287488)
 
 See as well the [video tutorials for each extension](https://www.youtube.com/@lnbits9178/videos).
 

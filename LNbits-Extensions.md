@@ -42,6 +42,6 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [Subdomains](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/subdomains) - Rent a URLs subdomains
 - [Tip Jars](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/tipjar) - Accept tips in Bitcoin, with small messages attached
 - [TPoS](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/tpos) - Mobile ready point-of-sale terminal
-- [userManager](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
+- [userManager](https://github.com/lnbits/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
 - [Watch Only wallet](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/watchonly) - Monitor an onchain wallet and generate addresses for onchain payments
 - [Withdraw](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/withdraw) - Mint LNURL-withdraws (Pull payments links, faucets, etc)

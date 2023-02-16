@@ -29,7 +29,8 @@ The LNpos is a self-sufficient point of sale terminal which allows offline oncha
 * OnChain For onchain payments. Generates an address and displays a link for verification
 * LNURLATM Offline Lightning Payouts. Generates LNURLw link to do withdrawals
 
-![lnbits-offline-pos.png](https://i.postimg.cc/HLp2YGcz/lnbits-offline-pos.png)
+
+<img width="249" alt="Bildschirm­foto 2023-02-16 um 15 36 19" src="https://user-images.githubusercontent.com/63317640/219394448-6681c10d-2387-4b0f-b8db-d854b21ba28d.png">
 
 </details>
     

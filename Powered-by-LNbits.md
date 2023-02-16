@@ -70,4 +70,7 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 - [LED powered by Lightning](https://www.rebelmoney.art/day-1) - pay some sats to turn on a song and lights by Rebel Money
 - [Lightning Cats](https://lightningcats.org/) - Send sats to switch on things for cats
 
+### Gaming
+- [StackSats Game](https://www.youtube.com/watch?v=RpIwKoSdISw), spanish Video
+
 See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) to build your own magic.

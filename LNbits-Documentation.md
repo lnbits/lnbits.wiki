@@ -902,7 +902,7 @@ Bad news, this is a routing error that might have quite a lot of reasons. Let´s
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
   <ul>
    <li>Configure allowed users & extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a></li>
-   <li>Configure allowed users & extensions <a href="https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/usermanager">via the Usermanager-Extension</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides">more info about the superuser and the admin in Installation->Additional Guides</a></li>
+   <li>Configure allowed users & extensions <a href="https://github.com/lnbits/usermanager">via the Usermanager-Extension</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides">more info about the superuser and the admin in Installation->Additional Guides</a></li>
   </ul>
   <p>Please note that all entries in the .env file will not be the taken into account once you activated the admin extension.</p>
 </details>

@@ -845,6 +845,8 @@ poetry add setuptools wheel
 ./venv/bin/pip install setuptools wheel
 ```
 
+Also you can search for your problem in the Troubleshooting section at the end of [this guide](https://ereignishorizont.xyz/lnbits-server/en/) that Axel made.
+
 </details>
 
 <details><summary>Error message on poetry install</summary>

@@ -1236,7 +1236,7 @@ initWs: async function () {
 
 <details><summary>API reference</summary>
 
-[Open Swagger docs page](https://docs.lnbits.org/devs/swagger.html)
+[Open Swagger docs page](https://legend.lnbits.com/openapi.json)
 
 </details>
 

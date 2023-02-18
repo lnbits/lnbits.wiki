@@ -264,6 +264,8 @@ export DOCKER_DEFAULT_PLATFORM=linux/amd64
 
 see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
 
+[SQL DB viewer ressources](https://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools) or [this one for iOS]( https://postgresapp.com/downloads.html).
+
 </details>
 
 ***

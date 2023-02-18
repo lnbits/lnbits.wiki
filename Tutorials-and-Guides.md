@@ -11,6 +11,7 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [Private Banks over the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 - [How to use LNbits Streamer Copilot](https://darthcoin.substack.com/p/lnbits-streamer-copilot) | Substack post
 - [How to install LNbits on Raspibolt](https://raspibolt.org/guide/bonus/lightning/lnbits.html) | Raspibolt page
+- [LNbits – The third level platform](https://ereignishorizont.xyz/lnbits-server/en/) | In depth guide how to install a LNbits server
 
 ## Video Tutorials
 - [In depth video presentation of all LNbits extensions](https://youtu.be/ZTjFalYeOlA) | Youtube demo

@@ -863,8 +863,9 @@ If you want to send sats from the same node that is the funding source of your L
 
 ```
 allow-circular-route=1
-allow-self-payment=1
 ```
+
+But is recommended to use the new adminUI extension with the "TopUp" option to add funds to a LNbits account.
 
 </details>
 

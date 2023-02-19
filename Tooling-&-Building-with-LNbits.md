@@ -2,6 +2,8 @@
 
 LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
 
+For a few of these projects you will need an UART Driver to write to the esp (see Ressources). Make sure you are using CP210x version 11.1.0 and not 11.2.0.
+
 <details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
 
 The ATM has two versions, one for coins only and one for coins + papershitcoins. 
@@ -74,3 +76,4 @@ A few links where you can buy such
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
 * [Building with NFC](https://plebtag.com/links/)
+* [Direct Download COM Port driver](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip)

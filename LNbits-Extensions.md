@@ -29,7 +29,7 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [LNURLp](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/lnurlp) - Mint LNURL-pay links (static LN payment QR codes, etc)
 - [Market](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/market) - Build your own shop stall on a virtual marketplace with LNbits
 - [NOSTR-NIP5](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/nostrnip5) - Allows users to sell NIP-05 verification to other nostr users on a domain they control.
-- [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension)
+- [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension) - set up a free or paid Nostr Relay on LNbits
 - [OfflineShop](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/offlineshop) - Receive/verify lightning payments offline
 - [Paywall](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/paywall) - Lightning paywalls
 - [Satsdice](https://github.com/lnbits/lnbits-extensions/tree/main/extensions/satsdice) - Create static LNURL powered satsdices

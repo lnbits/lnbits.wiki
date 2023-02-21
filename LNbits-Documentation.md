@@ -865,7 +865,9 @@ If you want to send sats from the same node that is the funding source of your L
 allow-circular-route=1
 ```
 
-But is recommended to use the new adminUI extension with the "TopUp" option to add funds to a LNbits account.
+Please do so in the section Application options of your lnd.conf. On some bundle node the start of LND could fail otherwise.
+
+It is recommended to use the new adminUI extension with the "TopUp" option to add funds to a LNbits account.
 
 </details>
 

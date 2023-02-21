@@ -298,7 +298,7 @@ More info here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `cl
 **Admin Users**
 
 Enviroment variable: LNBITS_ADMIN_USERS, comma-seperated list of user IDs.
-Admin Users can change settings in the admin ui - with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extension dedicaated to them in LNBITS_ADMIN_EXTENSIONS.
+Admin Users can change settings in the admin ui - with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extensions dedicaated to them in LNBITS_ADMIN_EXTENSIONS.
 
 ***
 **Allowed Users**
@@ -639,12 +639,12 @@ offlineshop_ext: APIRouter = APIRouter(
 )
 
 offlineshop_ext.mount(
-    "lnbits/extensions/offlineshop/static",
-    StaticFiles("lnbits/extensions/offlineshop/static")
+    "lnbits/offlineshop/static",
+    StaticFiles("lnbits/offlineshop/static")
 )
 
 offlineshop_rndr = template_renderer([
-    "lnbits/extensions/offlineshop/templates",
+    "lnbits/offlineshop/templates",
 ])
 ```
 
@@ -1039,7 +1039,7 @@ LNbits is a powerful solution for merchants, due to the easy setup with various 
 
 <details><summary>Swapping ⚡️LN BTC to a BTC address</summary>
 
-LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/boltz) and [Deezy](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/deezy)
+LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/boltz-extension) and [Deezy](https://github.com/lnbits/deezy)
 
 For a merchant that uses LNbits to receive BTC payments through LN, this is very handy to move the received sats from LN channels into onchain wallets. It not only helps you HODLing but is also freeing up "space in your channels" so you are ready to receive more sats.
 
@@ -1121,12 +1121,12 @@ make all
 
 <details><summary>Making extensions</summary>
 
-Start off by copying the example extension in `lnbits/extensions/example` into your own:
+Start off by copying the [extensions example](https://github.com/lnbits/example) into your own:
 
 ```
 sh
-cp lnbits/extensions/example lnbits/extensions/mysuperplugin -r # Let's not use dashes or anything; it doesn't like those.
-cd lnbits/extensions/mysuperplugin
+cp lnbits/example lnbits/mysuperplugin -r # Let's not use dashes or anything; it doesn't like those.
+cd lnbits/mysuperplugin
 find . -type f -print0 | xargs -0 sed -i 's/example/mysuperplugin/g' # Change all occurrences of 'example' to your plugin name 'mysuperplugin'.
 ```
 
@@ -1162,7 +1162,7 @@ LNbits currently supports SQLite and PostgreSQL databases. There is a migration 
 
 **Adding mock data to `mock_data.zip`**
 
-`mock_data.zip` contains a few lines of sample SQLite data and is used in automated GitHub test to see whether your migration in `conv.py` works. Run your extension and save a few lines of data into a SQLite `your_extension.sqlite3` file. Unzip `tests/data/mock_data.zip`, add `your_extension.sqlite3`, updated `database.sqlite3` and zip it again. Add the updated `mock_data.zip` to your PR [here](https://github.com/lnbits/lnbits-extensions). Also please include a readme in the same folder.
+`mock_data.zip` contains a few lines of sample SQLite data and is used in automated GitHub test to see whether your migration works in `conv.py`. Run your extension and save a few lines of data into a SQLite `your_extension.sqlite3` file. Unzip `tests/data/mock_data.zip`, add `your_extension.sqlite3`, updated `database.sqlite3` and zip it again. Add the updated `mock_data.zip` to your PR [here](https://github.com/lnbits/). Also please include a readme in the same folder.
 
 **Running migration locally**
 

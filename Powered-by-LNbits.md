@@ -1,5 +1,7 @@
 This is a list of all kind of projects, solutions, merchants, use cases using LNbits as backend.
 
+See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) to build your own magic.
+
 ## Software Projects
 
 ### General
@@ -72,5 +74,3 @@ This is a list of all kind of projects, solutions, merchants, use cases using LN
 
 ### Gaming
 - [StackSats Game](https://www.youtube.com/watch?v=RpIwKoSdISw), spanish Video
-
-See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) to build your own magic.

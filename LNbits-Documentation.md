@@ -743,18 +743,22 @@ To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroo
 <details><summary>LNbits (another LNbits instance)</summary>
 
 LNbits instance hosted on a cloud server or your own home server
-
 - `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
 - `LNBITS_ENDPOINT`: https://lnbits.mydomain.com
 - `LNBITS_KEY`: my-lnbits-AdminKey
 
 LNbits Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
-
 - `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
 - `LNBITS_ENDPOINT`: https://lnbits.com
 - `LNBITS_KEY`: legend-lnbits-AdminKey
 
 
+</details>
+
+<details><summary>Lightning TipBot</summary>
+- `LNBITS_BACKEND_WALLET_CLASS`: **LnTipsWallet**
+- `LNBITS_ENDPOINT`: https://ln.tips
+- `LNBITS_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
 </details>
 
 <details><summary>LNPay</summary>

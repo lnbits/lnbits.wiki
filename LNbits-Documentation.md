@@ -665,6 +665,7 @@ Example:
 </details>
 
 <details><summary>Backup and Restore of the database</summary>
+
 Please refer to [this very detailed guide about the backup & restore process](https://ereignishorizont.xyz/lnbits-server/en/#94_LNbits_-_Databases_Backup_Restore)
 </details>
 

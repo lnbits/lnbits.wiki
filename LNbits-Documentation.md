@@ -1064,7 +1064,7 @@ For more explanation on Boltz see the Extensions section or [this Boltz link](ht
 
 <details><summary>Share / forward your funds to another ⚡️LN wallet</summary>
 If you are using one wallet for you shop but would like your funds to end up in another wallet you
-can forward thos with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100%.
+can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100%.
 
 This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets ON THE SAME INSTANCE. From there you could install the scrub extension and send it to another wallet of each one of your group. 
 Since those are internally handled the fee for splitting (not scrubbing) is mostly 0, so you can split (if fees not set different) to 100%.

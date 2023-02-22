@@ -664,13 +664,16 @@ Example:
 * Wallet data for a Admin / Invoice key
 </details>
 
+<details><summary>Backup and Restore of the database</summary>
+Please refer to [this very detailed guide about the backup & restore process](https://ereignishorizont.xyz/lnbits-server/en/#94_LNbits_-_Databases_Backup_Restore)
+</details>
+
+
 <details><summary>Run bundle node + LNbits via clearnet domain</summary>
 
 If you want your setup to stay behind tor then only apps, POS and wallets that have tor activated can communicate with your wallets.
 
-Most likely you will have trouble when people try to redeem your voucher through onion or when importing your LNbits wallets into a wallet-app that doesn't support Tor. 
-
-If you plan to let LNbits wallets interact with clearnet (domain/IP) shops and services you should consider [setting up hybrid mode for your node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS).
+Most likely you will have trouble when people try to redeem your voucher through onion or when importing your LNbits wallets into a wallet-app that doesn't support Tor. If you plan to let LNbits wallets interact with clearnet (domain/IP) shops and services you should consider [setting up hybrid mode for your node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS).
 
 Also If you want to run LNbits on your Umbrel but want it to be reached through clearnet, [Uxellodunum made an extensive guide](https://community.getumbrel.com/t/how-to-configure-umbrel-lnbits-app-without-tor/604) on how to do it.
 

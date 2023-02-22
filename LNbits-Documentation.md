@@ -1037,7 +1037,7 @@ LNbits is a powerful solution for merchants, due to the easy setup with various 
 
 </details>
 
-<details><summary>Swapping ⚡️LN BTC to a BTC address</summary>
+<details><summary>Swapping ⚡️LN BTC to a 🧡BTC address</summary>
 
 LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/boltz-extension) and [Deezy](https://github.com/lnbits/deezy)
 
@@ -1045,6 +1045,16 @@ For a merchant that uses LNbits to receive BTC payments through LN, this is very
 
 Boltz has an option to setup an automated swap triggered by a certain amount received.
 For more explanation on Boltz see the Extensions section or [this Boltz link](https://medium.com/boltzhq/a-landmark-boltz-release-creating-lightning-channels-on-the-fly-%EF%B8%8F-94896854b681)
+
+</details>
+
+<details><summary>Share / forward your funds to another ⚡️LN wallet</summary>
+If you are using one wallet for you shop but would like your funds to end up in another wallet you
+can forward thos with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100%.
+
+This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets ON THE SAME INSTANCE. From there you could install the scrub extension and send it to another wallet of each one of your group. 
+Since those are internally handled the fee for splitting (not scrubbing) is mostly 0, so you can split (if fees not set different) to 100%.
+Also you could forward it with the Deezy or Boltz extension as btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this.
 
 </details>
 

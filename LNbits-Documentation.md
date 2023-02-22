@@ -749,7 +749,7 @@ LNbits instance hosted on a cloud server or your own home server
 
 LNbits Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
 - `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
-- `LNBITS_ENDPOINT`: https://lnbits.com
+- `LNBITS_ENDPOINT`: https://legend.lnbits.com
 - `LNBITS_KEY`: legend-lnbits-AdminKey
 
 </details>

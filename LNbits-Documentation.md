@@ -752,14 +752,16 @@ LNbits Legend Demo Server (!! Do NOT use this one for production / commercial pu
 - `LNBITS_ENDPOINT`: https://lnbits.com
 - `LNBITS_KEY`: legend-lnbits-AdminKey
 
-
 </details>
 
 <details><summary>Lightning TipBot</summary>
+
+To connect your Lightning Tipbot you will need to set the following parameter
 - `LNBITS_BACKEND_WALLET_CLASS`: **LnTipsWallet**
 - `LNBITS_ENDPOINT`: https://ln.tips
 - `LNBITS_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
 </details>
+
 
 <details><summary>LNPay</summary>
 

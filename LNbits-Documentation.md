@@ -1125,17 +1125,18 @@ Start off by copying the [extensions example](https://github.com/lnbits/example)
 
 ```
 sh
-cp lnbits/example lnbits/mysuperplugin -r # Let's not use dashes or anything; it doesn't like those.
+cp -r lnbits/example lnbits/mysuperplugin # Let's not use dashes or anything; it doesn't like those.
 cd lnbits/mysuperplugin
 find . -type f -print0 | xargs -0 sed -i 's/example/mysuperplugin/g' # Change all occurrences of 'example' to your plugin name 'mysuperplugin'.
 ```
 
-- if you are on macOS and having difficulty with 'sed', consider `brew install gnu-sed` and use 'gsed', without -0 option after xargs.
+- if you are on macOS and having difficulty with 'sed', consider `brew install gnu-sed` and use 'gsed':
+`find . -type f -print0 | xargs -0 gsed -i 's/example/mysuperplugin/g'`
 
 Going over the example extension's structure:
-* views_api.py: This is where your public API would go. It will be exposed at "$DOMAIN/$PLUGIN/$ROUTE". For example: https://lnbits.com/mysuperplugin/api/v1/tools.
-* views.py: The `/` path will show up as your plugin's home page in lnbits' UI. Other pages you can define yourself. The `templates` folder should explain itself in relation to this.
-* migrations.py: Create database tables for your plugin. They'll be created automatically when you start lnbits.
+* `views_api.py`: This is where your public API would go. It will be exposed at "$DOMAIN/$PLUGIN/$ROUTE". For example: https://lnbits.com/mysuperplugin/api/v1/tools.
+* `views.py`: The `/` path will show up as your plugin's home page in lnbits' UI. Other pages you can define yourself. The `templates` folder should explain itself in relation to this.
+* `migrations.py`: Create database tables for your plugin. They'll be created automatically when you start lnbits.
 
 ... This document is a work-in-progress. Send pull requests if you get stuck, so others don't.
 
@@ -1162,7 +1163,7 @@ LNbits currently supports SQLite and PostgreSQL databases. There is a migration 
 
 **Adding mock data to `mock_data.zip`**
 
-`mock_data.zip` contains a few lines of sample SQLite data and is used in automated GitHub test to see whether your migration works in `conv.py`. Run your extension and save a few lines of data into a SQLite `your_extension.sqlite3` file. Unzip `tests/data/mock_data.zip`, add `your_extension.sqlite3`, updated `database.sqlite3` and zip it again. Add the updated `mock_data.zip` to your PR [here](https://github.com/lnbits/). Also please include a readme in the same folder.
+~~`mock_data.zip` contains a few lines of sample SQLite data and is used in automated GitHub test to see whether your migration works in `conv.py`. Run your extension and save a few lines of data into a SQLite `your_extension.sqlite3` file. Unzip `tests/data/mock_data.zip`, add `your_extension.sqlite3`, updated `database.sqlite3` and zip it again. Add the updated `mock_data.zip` to your PR [here](https://github.com/lnbits/). Also please include a readme in the same folder.~~
 
 **Running migration locally**
 

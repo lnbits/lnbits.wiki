@@ -6,7 +6,7 @@ Please note, that any other extension you find on the wild west of the internet 
 Extensions are pulled from a repo and installed (rather than all packaged into core), for a slimmer and more secure LNbits 💪🚀
 Installable Extensions and their decentralization came to life thanks to incredible [@motorina0](https://github.com/motorina0).
 
-Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md)
+Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md) which you can also view [here as text](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
 
 See as well the [video tutorials for each extension](https://www.youtube.com/@lnbits9178/videos).
 

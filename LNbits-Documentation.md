@@ -272,6 +272,13 @@ see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
 
 ### Additional guides
 
+<details><summary>Install missing extensions after migration</summary>
+Now that the extensions are taken out of core, you will need to get access to the ones you have used again.
+Totes sorry for that, but this is the only way we can keep the core of LNbits not only clean but safe for you.
+
+[Calle](https://gist.github.com/callebtc) made a [tutorial on how to become the boss in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
+</details>
+
 <details><summary>Activate AdminUI</summary>
 
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend.

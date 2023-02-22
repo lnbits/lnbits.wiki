@@ -1,5 +1,5 @@
 # **IMPORTANT **
-## **IF YOUR EXTENSIONS ARE GONE AFTER UPDATING LNBITS PLEASE MOVE OVER TO https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides. Starting from commit [b99b413](https://github.com/lnbits/lnbits/commit/b99b4134997ecfd9f366170374f7944d1a93f4d4) all extensions are taken out of core and have to be reinstalled for your safety.**
+## **IF YOUR EXTENSIONS ARE GONE AFTER UPDATING LNBITS PLEASE CHECK https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides. Starting from commit [b99b413](https://github.com/lnbits/lnbits/commit/b99b4134997ecfd9f366170374f7944d1a93f4d4) all extensions are taken out of core and have to be reinstalled for your safety.**
 
 
 ![image](https://user-images.githubusercontent.com/56997124/213812347-f0013506-70dc-4348-ad28-6c4a8c2b240e.png)

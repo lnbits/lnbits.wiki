@@ -1,6 +1,7 @@
 Various guides and tutorials, built by LNbits community, to help new users through their new LNbits journey.
 
 ## Step by step guides
+- [LNbits – The third level platform](https://ereignishorizont.xyz/lnbits-server/en/) | In depth guide how to install a LNbits server
 - [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-languages)
 - [LNBits for small merchants, use case scenario](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
 - [The Bank of LNBits, how to be a bank for your friends](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
@@ -11,7 +12,7 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [Private Banks over the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 - [How to use LNbits Streamer Copilot](https://darthcoin.substack.com/p/lnbits-streamer-copilot) | Substack post
 - [How to install LNbits on Raspibolt](https://raspibolt.org/guide/bonus/lightning/lnbits.html) | Raspibolt page
-- [LNbits – The third level platform](https://ereignishorizont.xyz/lnbits-server/en/) | In depth guide how to install a LNbits server
+- [LNbits with LightningTipBot](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/) | full setup on a VPS
 
 ## Video Tutorials
 - [In depth video presentation of all LNbits extensions](https://youtu.be/ZTjFalYeOlA) | Youtube demo

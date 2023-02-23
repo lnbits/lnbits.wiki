@@ -1,14 +1,15 @@
-Like WordPress, we will maintain a vetted collection of extensions, but people are also free to create their own lists. 
-The extension manifest is on a public repo anyone can submit to. 
-[Extensions that have been vetted](https://github.com/lnbits/lnbits-extensions) are verified by a hash checksum 🍻 
-Please note, that any other extension you find on the wild west of the internet might not only not work but include malicious content as well. Verify the content before installing it. Installation at your own risc. Please report to LNbits´ Telegram Group if you find smth suspicious.
 
-Extensions are pulled from a repo and installed (rather than all packaged into core), for a slimmer and more secure LNbits 💪🚀
+![photo_2023-02-23_23-51-23](https://user-images.githubusercontent.com/63317640/221048729-50f91506-0e04-4843-9e07-924092c0b206.jpg)
+
 Installable Extensions and their decentralization came to life thanks to incredible [@motorina0](https://github.com/motorina0).
+Like WordPress, we will maintain a vetted collection of extensions, but each user is also free to install existing 3rd party ones - and to [create own LNbits extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits). The extension manifest is on a public repo anyone can submit to. 
+Each extension is from now on pulled from its own repo on installation (rather than all packaged into core), for a slim and more secure LNbits 💪🚀 [All vetted extensions](https://github.com/lnbits/lnbits-extensions) are verified by a hash checksum 🍻 
 
-Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md) which you can also view [here as text](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
+Please note that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 
-See as well the [video tutorials for each extension](https://www.youtube.com/@lnbits9178/videos).
+Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md) or [read here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
+
+Each vetted extension gets a [video tutorial](https://www.youtube.com/@lnbits9178/videos) when it is verified. By time being some may look different and might even have more features you will find described in detail in the repo of the extension. 
 
 - [Bleskomat](https://github.com/lnbits/bleskomat) - Connect one or more Bleskomat ATMs to LNbits wallet accounts
 - [BoltCard](https://github.com/lnbits/boltcards - Link a BoltCard (or other compatible NXP NTAG device) with a LNbits instance
@@ -33,7 +34,6 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [NOSTR-NIP5](https://github.com/lnbits/nostrnip5) - Allows users to sell NIP-05 verification to other nostr users on a domain they control.
 - [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension) - set up a free or paid Nostr Relay on LNbits
 - [Offline Shop](https://github.com/lnbits/offlineshop) - Receive/verify lightning payments offline
-- [Pegging](https://github.com/lnbits/pegging) - Pegged Assets (Standard Sats Team maintains this extension)
 - [Paywall](https://github.com/lnbits/paywall) - Lightning paywalls
 - [Satsdice](https://github.com/lnbits/satsdice) - Create static LNURL powered satsdices
 - [SatsPay Server](https://github.com/lnbits/satspay) - Create onchain and LN charges. Includes webhooks
@@ -49,3 +49,10 @@ See as well the [video tutorials for each extension](https://www.youtube.com/@ln
 - [userManager](https://github.com/lnbits/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
 - [Watch Only wallet](https://github.com/lnbits/watchonly) - Monitor an onchain wallet and generate addresses for onchain payments
 - [LNURLw Withdraw](https://github.com/lnbits/withdraw) - Mint LNURL-withdraws (Pull payments links, faucets, etc)
+
+***
+
+- [Pegging](https://github.com/lnbits/pegging) - Pegged Assets (Standard Sats Team maintains this extension)
+
+
+***

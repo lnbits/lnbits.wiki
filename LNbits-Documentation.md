@@ -348,7 +348,7 @@ sudo systemctl start lnbits.service
 
 <details><summary>Reverse proxy with automatic https using Caddy</summary>
 
-Use Caddy to make your LNbits installation accessible via clearnet with via a dedicated sub/domain and https certficate.
+Use Caddy to make your LNbits installation accessible on clearnet via a dedicated sub/domain and https certficate.
 Point your domain to the IP of the server you're running LNbits on by creating an `A` record.
 
 Install Caddy on the server

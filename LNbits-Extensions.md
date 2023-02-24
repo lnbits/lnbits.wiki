@@ -32,7 +32,7 @@ Each vetted extension gets a [video tutorial](https://www.youtube.com/@lnbits917
 - [LNURLp](https://github.com/lnbits/lnurlp) - Fixed Links to pay to static LN payment QR codes, etc)
 - [Market Extension](https://github.com/lnbits/market) - Build your own shop stall on a virtual marketplace with LNbits
 - [NOSTR-NIP5](https://github.com/lnbits/nostrnip5) - Allows users to sell NIP-05 verification to other nostr users on a domain they control.
-- [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension) - set up a free or paid Nostr Relay on LNbits
+- [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension) - NOT READY YET - set up a free or paid Nostr Relay on LNbits
 - [Offline Shop](https://github.com/lnbits/offlineshop) - Receive/verify lightning payments offline
 - [Paywall](https://github.com/lnbits/paywall) - Lightning paywalls
 - [Satsdice](https://github.com/lnbits/satsdice) - Create static LNURL powered satsdices

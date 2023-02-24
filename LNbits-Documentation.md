@@ -383,6 +383,8 @@ Save and exit `CTRL + x`
 sudo caddy start
 ```
 
+If you feel you want to be guided in doing this AND understand more about your LNbits and SSH in general please refer to the [step-by-step guide on LNbits over Caddy from Axel here](https://ereignishorizont.xyz/lnbits-server/en/)
+
 </details>
 
 <details><summary>Reverse proxy with automatic https using nginx</summary>

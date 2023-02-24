@@ -348,6 +348,8 @@ sudo systemctl start lnbits.service
 
 <details><summary>Reverse proxy with automatic https using Caddy</summary>
 
+Caddy is an open-source, HTTP/2-enabled web server that is designed to be simple, fast, and secure. It supports automatic HTTPS encryption, HTTP/2, and other modern web technologies out of the box, with minimal configuration required. Caddy is known for its user-friendly configuration syntax, which is designed to be easy to read and write. It also features a plugin system that allows users to extend its functionality with a wide variety of third-party plugins.
+
 Use Caddy to make your LNbits installation accessible on clearnet via a dedicated sub/domain and https certficate.
 Point your domain to the IP of the server you're running LNbits on by creating an `A` record.
 

@@ -439,7 +439,7 @@ Your new certificate should be under /etc/letsencrypt/live/lnbits.domain.com/ Re
 
 Configuring nginx reverse-proxy
 Navigate to /etc/nginx/sites-available/ so that we can define a config file there.
-Open it using a text editor such as nano
+We start doing so with the nano text editor 
 
 ```
 nano reverse-proxy.conf

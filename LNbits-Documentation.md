@@ -387,6 +387,7 @@ sudo caddy start
 
 <details><summary>Reverse proxy with automatic https using nginx</summary>
 
+One tip: Dont use this. Its is unnessecarily complicated to set up. Rather use the caddy version ☝️😅
 We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com
 
 Installing components

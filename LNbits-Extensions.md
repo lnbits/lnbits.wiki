@@ -10,6 +10,7 @@ Please note that any other extension you find on the wild west of the internet m
 Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md) or [read here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
 
 Each vetted extension gets a [video tutorial](https://www.youtube.com/@lnbits9178/videos) when it is verified. By time being some may look different and might even have more features you will find described in detail in the repo of the extension. 
+Also there is a [in depth video presentation of the nost famous LNbits extensions at once](https://youtu.be/ZTjFalYeOlA).
 
 - [Bleskomat](https://github.com/lnbits/bleskomat) - Connect one or more Bleskomat ATMs to LNbits wallet accounts
 - [BoltCard](https://github.com/lnbits/boltcards) - Link a BoltCard (or other compatible NXP NTAG device) with a LNbits instance
@@ -40,7 +41,8 @@ Each vetted extension gets a [video tutorial](https://www.youtube.com/@lnbits917
 - [Scrub](https://github.com/lnbits/scrub) - Automatically forward funds that get paid to a wallet/LNURL
 - [SMTP](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/smtp) - allows you to setup a smtp, to offer sending emails with it for a small fee
 - [Split Payments](https://github.com/lnbits/splitpayments) - Split Payments extension allows for distributing payments across multiple wallets.
-- [Streamer Copilot](https://github.com/lnbits/copilot) - Tip for video streamers, triggers animations
+- [Streamer Copilot](https://github.com/lnbits/copilot) - Tip for video streamers, triggers animations. Another tutorial can be found [here](https://darthcoin.substack.com/p/lnbits-streamer-copilot)
+)
 - [Stream Alerts](https://github.com/lnbits/livestream) - Integrate Bitcoin Donations into your livestream alerts
 - [Strike Extension](https://github.com/lnbits/strike) - Forward all received payments to your Strike account
 - [Subdomains](https://github.com/lnbits/subdomains) - Sell subdomains

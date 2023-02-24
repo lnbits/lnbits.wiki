@@ -42,6 +42,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LED powered by Lightning](https://www.rebelmoney.art/day-1) - pay some sats to turn on a song and lights by Rebel Money
 - [Lightning Cats](https://lightningcats.org/) - Send sats to switch on things for cat
 
+### Cocktailtap 
+- [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)
+
 ### Candles BeerTap
 - [Adopting Bitcoin Conference](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador
 - [Bitcoin Bar Berlin](https://twitter.com/L0laL33tz/status/1456346866875052034), Germany

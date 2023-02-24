@@ -401,6 +401,9 @@ On your home router, port-forward port 443 and point it to the device you instal
 If your ISP does not allow you to port-forward a standard port such as 443, you may choose another port and change the nginx configuration accordingly.
 
 SSL Certificate
+
+We assume here, that a challenge txt is fine for you. If you´d like to use another method for your certificate check https://certbot.eff.org/instructions?ws=nginx&os=debianbuster.
+
 On the device you installed certbot on, run:
 
 ```
@@ -408,9 +411,7 @@ sudo certbot certonly --manual --preferred-challenges dns
 ```
 
 Certbot will ask you for the domain, and will also ask you to place a TXT record for _acme-challenge.lnbits.domain.com with a string it gives as the value.
-
 Give it the lowest TTL you can(5 mins is fine), as you’ll remove this TXT record once validated.
-
 Once the TXT record is in place, using another SSH session run
 
 ```

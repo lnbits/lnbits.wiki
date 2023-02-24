@@ -21,7 +21,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Tatacoa](https://www.tatacoabitcoin.com/) - Custodian LN services in Colombia
 - [Lightning Checkout](https://lightningcheckout.eu) - A custodian LN payment processor using LNbits
 - [BTC Map](https://btcmap.org/) - Places where you can spend bitcoin, open street map
-- [Coinpages Map](coinpages.io/( - Places where you can spend bitcoin, website
+- [Coinpages Map](coinpages.io/) - Places where you can spend bitcoin, website
 
 ### Lightning Bots
 - [LightningTipBot](https://github.com/LightningTipBot/LightningTipBot) - A tip bot and Lightning wallet on Telegram

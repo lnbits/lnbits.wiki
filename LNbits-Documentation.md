@@ -95,20 +95,7 @@ If you want to host LNbits via clearnet, run with the option `--host 0.0.0.0`.
 
 </details>
 
-<details><summary>Option 4: Docker</summary>
-
-```sh
-git clone https://github.com/lnbits/lnbits.git
-cd lnbits
-docker build -t lnbits .
-cp .env.example .env
-mkdir data
-docker run --detach --publish 5000:5000 --name lnbits-legend --volume ${PWD}/.env:/app/.env --volume ${PWD}/data/:/app/data lnbits-legend
-```
-
-</details>
-
-<details><summary>Option 5: Fly.io</summary>
+<details><summary>Option 4: Fly.io</summary>
 
 Fly.io is a docker container hosting platform that has a generous free tier. You can host LNbits for free on Fly.io for personal use.
 
@@ -181,7 +168,7 @@ You can use `fly logs` to view the application logs, or `fly ssh console` to get
 
 </details>
 
-<details><summary>Option 6: Docker installation</summary>
+<details><summary>Option 5: Docker installation</summary>
 
 To install using docker you first need to build the docker image as:
 

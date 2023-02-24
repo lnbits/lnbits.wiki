@@ -439,7 +439,7 @@ Your new certificate should be under /etc/letsencrypt/live/lnbits.domain.com/ Re
 
 Configuring nginx reverse-proxy
 Navigate to /etc/nginx/sites-available/ so that we can define a config file there.
-We start doing so with the nano text editor 
+We start doing so with the nano text editor  
 
 ```
 nano reverse-proxy.conf
@@ -450,23 +450,27 @@ Once inside, you’ll want setup a new server block dedicated to LNbits. This is
 ```
 server {
     listen 443 ssl; # Here, you'll tell nginx to listen on port 443 for SSL connections
-	server_name lnbits.domain.com; # Here you'll tell nginx the expected domain for requests
-    access_log /var/log/nginx/reverse-access.log; # Your first go-to for troubleshooting
-    error_log /var/log/nginx/reverse-error.log; # Same as above
+	server_name lnbits.yourdomain.com; 
+    access_log /var/log/nginx/reverse-access.log; # Go to for troubleshooting
+    error_log /var/log/nginx/reverse-error.log; # Go to for troubleshooting
     location / {
-	proxy_pass http://10.13.37.5:5000 # Change this to point to your LNbits private IP:port
+	proxy_pass http://10.13.37.5:5000 # Change this to point to your LNbits private IP:port (localhost if bundle node or at-home installation or from your VPS or even cloud supplier where LNbits runs on)
 	proxy_set_header Upgrade $http_upgrade
 	proxy_set_header Connection 'upgrade';
 	proxy_set_header X-Forwarded-Proto https;
 	proxy_set_header Host $host;
-        proxy_http_version 1.1; # These are the headers I've found to both give access to LNbits, AND ensure that replies back are re-written with the lnbits.domain.com URL as opposed to the private IP or .onion. 
+        proxy_http_version 1.1; # Ensures that replies are re-written to lnbits.yourdomain.com (as opposed to the private IP or .onion) 
 }
     ssl on; # This is important and declares connections should be secured with SSL.
     ssl_certificate /etc/letsencrypt/live/lnbits.domain.com/fullchain.pem; # Point to the fullchain.pem 
     ssl_certificate_key /etc/letsencrypt/live/lnbits.domain.com/privkey.pem; # Point to the private key
 ```
 
-Restart services and test
+Now we test and restart our services 
+sudo nginx -t
+sudo systemctl reload reverse-proxy.conf
+
+You´re done :) 
 
 </details>
 

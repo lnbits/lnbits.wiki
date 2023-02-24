@@ -372,6 +372,92 @@ sudo caddy start
 
 </details>
 
+<details><summary>Reverse proxy with automatic https using nginx</summary>
+
+We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.domain.com
+
+Installing components
+SSH onto your device and use your package manager to install the necessary packages.
+
+```
+sudo add-apt-repository ppa:certbot/certbot <-- This adds the certbot repository
+sudo apt update
+sudo apt install nginx certbot
+```
+
+DNS configuration
+Before we move on, using the DNS manager from where you bought your domain(or wherever if you delegated your domain), you’ll want to setup an A record.
+
+Create an A record pointing lnbits.domain.com to your public machine IP. If you’re not behind a VPN, ifconfig.me will show you your IP.
+
+For longevity’s sake, it’s also recommended you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it.
+Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
+https://gitlab.com/Fragments-form-function/multi-scripts/-/blob/master/DNS-Script.py
+
+Download/copy it, place it on your server and create a system service for it.
+
+Port-Forwarding
+On your home router, port-forward port 443 and point it to the device you install nginx + certbot on.
+If your ISP does not allow you to port-forward a standard port such as 443, you may choose another port and change the nginx configuration accordingly.
+
+SSL Certificate
+On the device you installed certbot on, run:
+
+```
+sudo certbot certonly --manual --preferred-challenges dns
+```
+
+Certbot will ask you for the domain, and will also ask you to place a TXT record for _acme-challenge.lnbits.domain.com with a string it gives as the value.
+
+Give it the lowest TTL you can(5 mins is fine), as you’ll remove this TXT record once validated.
+
+Once the TXT record is in place, using another SSH session run
+
+```
+dig -t txt _acme-challenge.lnbits.domain.com
+```
+
+every few minutes until the string appears. This can take 15-30 minutes. Your challenge won’t timeout.
+
+Once the record is successfully retrieved by dig, hit Enter on certbot, and you should receive your certificate. If it didn’t work, retry, give it more time. It can take a while for DNS to propagate.
+
+Your new certificate should be under /etc/letsencrypt/live/lnbits.domain.com/ Remember this path as we’ll need it shortly.
+
+Configuring nginx reverse-proxy
+Navigate to /etc/nginx/sites-available/ and you should have a reverse-proxy.conf here.
+Open it using a text editor such as nano
+
+```
+nano reverse-proxy.conf
+```
+
+Once inside, you’ll want setup a new server block dedicated to LNbits. This is where the magic happens.
+
+```
+server {
+    listen 443 ssl; # Here, you'll tell nginx to listen on port 443 for SSL connections
+	server_name lnbits.domain.com; # Here you'll tell nginx the expected domain for requests
+    access_log /var/log/nginx/reverse-access.log; # Your first go-to for troubleshooting
+    error_log /var/log/nginx/reverse-error.log; # Same as above
+    location / {
+	proxy_pass http://10.13.37.5:5000 # Change this to point to your LNbits private IP:port
+	proxy_set_header Upgrade $http_upgrade
+	proxy_set_header Connection 'upgrade';
+	proxy_set_header X-Forwarded-Proto https;
+	proxy_set_header Host $host;
+        proxy_http_version 1.1; # These are the headers I've found to both give access to LNbits, AND ensure that replies back are re-written with the lnbits.domain.com URL as opposed to the private IP or .onion. 
+}
+    ssl on; # This is important and declares connections should be secured with SSL.
+    ssl_certificate /etc/letsencrypt/live/lnbits.domain.com/fullchain.pem; # Point to the fullchain.pem 
+    ssl_certificate_key /etc/letsencrypt/live/lnbits.domain.com/privkey.pem; # Point to the private key
+```
+
+Restart services and test
+
+</details>
+
+
+
 <details><summary>Running behind an apache2 reverse proxy over https</summary>
 
 Install apache2 and enable apache2 mods

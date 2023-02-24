@@ -387,7 +387,7 @@ sudo caddy start
 
 <details><summary>Reverse proxy with automatic https using nginx</summary>
 
-We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.domain.com
+We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com
 
 Installing components
 SSH onto your device and use your package manager to install the necessary packages.
@@ -410,8 +410,17 @@ https://gitlab.com/Fragments-form-function/multi-scripts/-/blob/master/DNS-Scrip
 Download/copy it, place it on your server and create a system service for it.
 
 Port-Forwarding
-On your home router, port-forward port 443 and point it to the device you install nginx + certbot on.
+On your home router forward port 443 and point it to the IP of the device you install nginx + certbot on like e.g. the IP of your Raspberry PI. 
+
+Settings could look like this
+Name: LNbits NGINX HTTPS
+IP address: IPRASPBERRY
+Source port/WAN: 443
+Destination port/LAN: 443
+Protocol: TCP
+
 If your ISP does not allow you to port-forward a standard port such as 443, you may choose another port and change the nginx configuration accordingly.
+
 
 SSL Certificate
 

@@ -1,10 +1,23 @@
+## Some Basics
+
+Before you install LNbits make sure to have read and understood the following general guides about what LNbits is and which possibilities it unleashes for you.
+
+- [How to use your bundle node with a separate LNbits machine](https://darthcoin.substack.com/p/build-your-own-lnbits-app-server) | Substack post
+- [LNBits for small merchants, use case scenario](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
+- [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube dem
+- [The Bank of LNBits, how to be a bank for your friends](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
+- [Private Banks over the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
+- [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-languages)
+- [How to use LNbits LNURL QR codes](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
+
+
 ## Install options
 ### Basic installation procedures
 You can choose between the most common package managers like `poetry`, `nix` and `venv`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.
 
-For everyone new to this, you will find a step-by-step guide for most options [here](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made.
+For everyone new to this, you will find a step-by-step guide for most options [here](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made or the one from Hannes on [how to setup LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits).
 
 <details><summary>Option 1: poetry (recommended)</summary>
 
@@ -752,7 +765,7 @@ Also If you want to run LNbits on your Umbrel but want it to be reached through 
 
 </details>
 
-<details><summary>Tor LN node + LNBits over Tailscale</summary>
+<details><summary>Tor LN node + LNBits over Tailscale/Wireguard</summary>
 
 Let's consider you have a bundle Tor node (Umbrel, myNode, Citadel etc) and you want to run a LNBits instance on another machine but not in the same LAN.
 
@@ -761,6 +774,9 @@ The option is to use [Tailscale](https://tailscale.com) as a private VPN tunnel.
 Install Tailscale on your LNbits machine (with the same Tailscale account) and get a private IP for this machine too.
 
 Now, configure your new LNbits instance to point to the Tailscale IP of your Tor node (see the instructions to edit the .env config file). And done! Tailscale will use its tunnel to communicate between both machines.
+
+For a documentation on Wireguard please have a look at Hannes Tutorial about how to [setup VPS-LNbits with WireGuard VPN](https://github.com/TrezorHannes/vps-lnbits-wg).
+
 
 </details>
 
@@ -848,7 +864,11 @@ To connect your Lightning Tipbot you will need to set the following parameter
 - `LNBITS_BACKEND_WALLET_CLASS`: **LnTipsWallet**
 - `LNBITS_ENDPOINT`: https://ln.tips
 - `LNBITS_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
+
+Also see this tutorial how to install [LNbits with LightningTipBot via vps](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/)
+
 </details>
+
 
 
 <details><summary>LNPay</summary>

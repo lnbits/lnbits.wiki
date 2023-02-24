@@ -438,7 +438,7 @@ Once the record is successfully retrieved by dig, hit Enter on certbot, and you 
 Your new certificate should be under /etc/letsencrypt/live/lnbits.domain.com/ Remember this path as we’ll need it shortly.
 
 Configuring nginx reverse-proxy
-Navigate to /etc/nginx/sites-available/ and you should have a reverse-proxy.conf here.
+Navigate to /etc/nginx/sites-available/ so that we can define a config file there.
 Open it using a text editor such as nano
 
 ```

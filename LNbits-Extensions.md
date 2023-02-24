@@ -12,7 +12,7 @@ Demo video [how to install and activate a new extension](https://github.com/lnbi
 Each vetted extension gets a [video tutorial](https://www.youtube.com/@lnbits9178/videos) when it is verified. By time being some may look different and might even have more features you will find described in detail in the repo of the extension. 
 
 - [Bleskomat](https://github.com/lnbits/bleskomat) - Connect one or more Bleskomat ATMs to LNbits wallet accounts
-- [BoltCard](https://github.com/lnbits/boltcards - Link a BoltCard (or other compatible NXP NTAG device) with a LNbits instance
+- [BoltCard](https://github.com/lnbits/boltcards) - Link a BoltCard (or other compatible NXP NTAG device) with a LNbits instance
 - [BoltzSwap](https://github.com/lnbits/boltz-extension) - Make swaps LN <-> onchain with Boltz Exchange
 - [Cashu](https://github.com/lnbits/cashu) - Create ecash mint for pegging in/out of ecash
 - [Diagon Alley](https://github.com/lnbits/Diagon-Alley) - Decentralised Shop-in-Shop system

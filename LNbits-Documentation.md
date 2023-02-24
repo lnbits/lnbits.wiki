@@ -456,8 +456,6 @@ Restart services and test
 
 </details>
 
-
-
 <details><summary>Running behind an apache2 reverse proxy over https</summary>
 
 Install apache2 and enable apache2 mods
@@ -743,13 +741,25 @@ Please refer to [this very detailed guide about the backup & restore process](ht
 </details>
 
 
-<details><summary>Run bundle node + LNbits via clearnet domain</summary>
+<details><summary>Run bundle node (over Tor) + LNbits via clearnet domain</summary>
 
-If you want your setup to stay behind tor then only apps, POS and wallets that have tor activated can communicate with your wallets.
+If you want your setup to stay behind Tor then only apps, POS and wallets that have tor activated can communicate with your wallets.
 
 Most likely you will have trouble when people try to redeem your voucher through onion or when importing your LNbits wallets into a wallet-app that doesn't support Tor. If you plan to let LNbits wallets interact with clearnet (domain/IP) shops and services you should consider [setting up hybrid mode for your node](https://github.com/TrezorHannes/Dual-LND-Hybrid-VPS).
 
 Also If you want to run LNbits on your Umbrel but want it to be reached through clearnet, [Uxellodunum made an extensive guide](https://community.getumbrel.com/t/how-to-configure-umbrel-lnbits-app-without-tor/604) on how to do it.
+
+</details>
+
+<details><summary>Tor LN node + LNBits over Tailscale</summary>
+
+Let's consider you have a bundle Tor node (Umbrel, myNode, Citadel etc) and you want to run a LNBits instance on another machine but not in the same LAN.
+
+The option is to use [Tailscale](https://tailscale.com) as a private VPN tunnel. Usually Tailscale come already available in almost all these bundle nodes (Umbrel, myNode, Citadel etc) so with just one click you can install it and get a private IP. All the communication is secured and encrypted, Tailscale is based on Wireguard protocol and is free.
+
+Install Tailscale on your LNbits machine (with the same Tailscale account) and get a private IP for this machine too.
+
+Now, configure your new LNbits instance to point to the Tailscale IP of your Tor node (see the instructions to edit the .env config file). And done! Tailscale will use its tunnel to communicate between both machines.
 
 </details>
 

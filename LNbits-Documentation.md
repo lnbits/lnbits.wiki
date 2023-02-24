@@ -12,7 +12,7 @@ Before you install LNbits make sure to have read and understood the following ge
 
 
 ## Install options
-### Basic installation procedures
+### Installation procedures
 You can choose between the most common package managers like `poetry`, `nix` and `venv`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.

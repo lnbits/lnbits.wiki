@@ -4,10 +4,10 @@ Before you install LNbits make sure to have read and understood the following ge
 
 - [How to use your bundle node with a separate LNbits machine](https://darthcoin.substack.com/p/build-your-own-lnbits-app-server) | Substack post
 - [LNBits for small merchants, use case scenario](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
-- [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube dem
+- [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube Video
 - [The Bank of LNBits, how to be a bank for your friends](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
 - [Private Banks over the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
-- [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-languages)
+- [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-language)
 - [How to use LNbits LNURL QR codes](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 
 

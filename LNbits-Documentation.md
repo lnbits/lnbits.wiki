@@ -423,8 +423,15 @@ Source port/WAN: 443
 Destination port/LAN: 443
 Protocol: TCP
 
-If your ISP does not allow you to port-forward a standard port such as 443, you may choose another port and change the nginx configuration accordingly.
+(Just) If your ISP does not allow you to port-forward a standard port such as 443, you may choose another port and change the nginx configuration accordingly and include this in your config
 
+location / {
+        proxy_pass $forward_scheme://$server:$port; 
+ proxy_set_header Host $http_host;
+ proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+Both if you are using 443 or any other port we now move along with the
 
 SSL Certificate
 
@@ -479,7 +486,9 @@ server {
     ssl_certificate_key /etc/letsencrypt/live/lnbits.domain.com/privkey.pem; # Point to the private key
 ```
 
+
 Now we test and restart our services 
+
 sudo nginx -t
 sudo systemctl reload reverse-proxy.conf
 

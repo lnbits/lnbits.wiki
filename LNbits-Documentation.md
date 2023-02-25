@@ -347,6 +347,10 @@ sudo systemctl start lnbits.service
 
 </details>
 
+<details><summary>Clearnet https with LNbits</summary>
+
+LNURL is acceptable in two forms: either an https:// clearnet link (no self-signed certificates allowed) or an http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet.
+
 <details><summary>Reverse proxy with automatic https using Caddy (recommend)</summary>
 
 Caddy is an open-source, HTTP/2-enabled web server that is designed to be simple, fast, and secure. It supports automatic HTTPS encryption, HTTP/2, and other modern web technologies out of the box, with minimal configuration required. Caddy is known for its user-friendly configuration syntax, which is designed to be easy to read and write. It also features a plugin system that allows users to extend its functionality with a wide variety of third-party plugins.
@@ -576,6 +580,9 @@ You would want to then pass the certificate files to uvicorn when starting LNbit
 ```
 
 </details>
+
+</details>
+
 
 <details><summary>LNbits as a systemd service</summary>
 

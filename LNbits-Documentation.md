@@ -2,13 +2,13 @@
 
 Before you install LNbits make sure to have read and understood the following general guides about what LNbits is and which possibilities it unleashes for you.
 
-- [How to use your bundle node with a separate LNbits machine](https://darthcoin.substack.com/p/build-your-own-lnbits-app-server) | Substack post
-- [LNBits for small merchants, use case scenario](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
-- [How to SAFELY use your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube Video
-- [The Bank of LNBits, how to be a bank for your friends](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
-- [Private Banks on the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
+- [Bundle node & LNbits](https://darthcoin.substack.com/p/build-your-own-lnbits-app-server) | Substack post
 - [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-language)
-- [How to use LNbits LNURL QR codes](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
+- [LNBits for small merchants](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
+- [ToDos for your safety with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube Video
+v- [Run custodian wallets for your friends & family](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
+- [Private Banks on the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
+- [LNURL UseCases of LNbits](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 
 
 ## Install options

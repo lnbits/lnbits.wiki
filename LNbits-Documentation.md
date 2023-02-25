@@ -346,7 +346,7 @@ sudo systemctl start lnbits.service
 
 </details>
 
-<details><summary>Reverse proxy with automatic https using Caddy</summary>
+<details><summary>Reverse proxy with automatic https using Caddy (recommend)</summary>
 
 Caddy is an open-source, HTTP/2-enabled web server that is designed to be simple, fast, and secure. It supports automatic HTTPS encryption, HTTP/2, and other modern web technologies out of the box, with minimal configuration required. Caddy is known for its user-friendly configuration syntax, which is designed to be easy to read and write. It also features a plugin system that allows users to extend its functionality with a wide variety of third-party plugins.
 

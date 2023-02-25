@@ -277,7 +277,8 @@ Now that the extensions are taken out of core, you will need to get access to th
 Totes sorry for that, but this is the only way we can keep the core of LNbits not only clean but safe for you.
 Please be aware to only install, what you are using, to keep all possible attack vectors small.
 
-[Calle](https://gist.github.com/callebtc) made a [tutorial on how to become the boss in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f) which is also availbe [here as text](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
+First youll need to become SuperUser, pls see topic Activate AdminUI for this.
+[Calle](https://gist.github.com/callebtc) made a [tutorial on how to after this become the boss in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f) which is also available [here as text](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
 </details>
 
 <details><summary>Activate AdminUI</summary>

@@ -10,6 +10,8 @@ Before you install LNbits make sure to have read and understood the following ge
 - [Private Banks on the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 - [LNURL UseCases of LNbits](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 
+LNbits works based on the LNURL protocol which requests are valid in two forms: either an https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
+
 
 ## Install options
 ### Installation procedures
@@ -349,7 +351,7 @@ sudo systemctl start lnbits.service
 
 <details><summary>Clearnet https with LNbits</summary>
 
-LNURL is acceptable in two forms: either an https:// clearnet link (no self-signed certificates allowed) or an http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet.
+LNbits works based on the LNURL protocol which requests are valid in two forms: either an https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet.
 
 <details><summary>Reverse proxy with automatic https using Caddy (recommend)</summary>
 

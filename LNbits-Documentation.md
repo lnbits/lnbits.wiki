@@ -391,9 +391,9 @@ If you feel you want to be guided in doing this AND understand more about your L
 
 <details><summary>Reverse proxy with automatic https using nginx</summary>
 
-One tip: Dont use this. Its is unnessecarily complicated to set up. Rather use the caddy version ☝️😅
-We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com.
+**One tip: Dont use this. Its is unnessecarily complicated to set up. Rather use the caddy version ☝️😅**
 
+We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com.
 SSH onto your device and use your package manager to install the necessary packages.
 
 ```
@@ -404,11 +404,12 @@ sudo apt install nginx certbot
 
 DNS configuration
 
-Before we move on, using the DNS manager from where you bought your domain, you’ll want to setup an A record pointing lnbits.domain.com to your public machine IP. If you’re not behind a VPN, ifconfig.me will show you your IP.
+Now we need to setup an A record pointing lnbits.domain.com to your public machine IP and your Domain-Providers Interface.
+If you’re not behind a VPN, ifconfig.me will show you your IP.
 
-For longevity’s sake, it’s also recommended you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it. Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
+If you run on dynDNS instead of having an opw fixed IP it’s also recommended that you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it. Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
 https://gitlab.com/Fragments-form-function/multi-scripts/-/blob/master/DNS-Script.py
-Download/copy it, place it on your server and create a system service for it.
+Download/copy it, place it on your server and follow its further instructions.
 
 
 Port-Forwarding in your router
@@ -417,7 +418,7 @@ On your home router forward port 443 and point it to the IP of the device you in
 
 Settings could look like this
 Name: LNbits NGINX HTTPS
-IP address: IPRASPBERRY
+IP address: IP RASPBERRY
 Source port/WAN: 443
 Destination port/LAN: 443
 Protocol: TCP
@@ -435,21 +436,21 @@ On the device you installed certbot on, run:
 sudo certbot certonly --manual --preferred-challenges dns
 ```
 
-Certbot will ask you for the domain, and will also ask you to place a TXT record for _acme-challenge.lnbits.domain.com with a string it gives as the value.
-Give it the lowest TTL you can(5 mins is fine), as you’ll remove this TXT record once validated.
-Once the TXT record is in place, using another SSH session run
+Certbot will ask you for the domain and to place a TXT record for _acme-challenge.lnbits.domain.com with a string it gives as the value. Give it the lowest TTL you can(5 mins is fine), as you’ll remove this TXT record once validated.
+Once the TXT record is in place open another SSH terminal window and run
 
 ```
 dig -t txt _acme-challenge.lnbits.domain.com
 ```
 
 every few minutes until the string appears. This can take 15-30 minutes. Your challenge won’t timeout.
+Once the record is successfully retrieved from dig hit Enter on certbot to receive your certificate. If it didn’t work, retry, give it more time. It can take a while for DNS to propagate.
 
-Once the record is successfully retrieved by dig, hit Enter on certbot, and you should receive your certificate. If it didn’t work, retry, give it more time. It can take a while for DNS to propagate.
+Your new certificate should be at /etc/letsencrypt/live/lnbits.domain.com/. Remember this path as we’ll need it shortly.
 
-Your new certificate should be under /etc/letsencrypt/live/lnbits.domain.com/ Remember this path as we’ll need it shortly.
 
 Configuring nginx reverse-proxy
+
 Navigate to /etc/nginx/sites-available/ so that we can define a config file there.
 We start doing so with the nano text editor  
 
@@ -457,7 +458,7 @@ We start doing so with the nano text editor
 nano reverse-proxy.conf
 ```
 
-Once inside, you’ll want setup a new server block dedicated to LNbits. This is where the magic happens.
+Once inside, you’ll want set up a new server block dedicated to LNbits. This is where the magic happens.
 
 ```
 server {

@@ -1,5 +1,5 @@
 ## **IMPORTANT **
-## **IF YOUR EXTENSIONS ARE GONE AFTER UPDATING LNBITS PLEASE CHECK https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides..**
+## **IF YOUR EXTENSIONS ARE GONE AFTER UPDATING LNBITS PLEASE CHECK [ADDITIONAL GUIDES](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides)**
 
 
 ![image](https://user-images.githubusercontent.com/56997124/213812347-f0013506-70dc-4348-ad28-6c4a8c2b240e.png)

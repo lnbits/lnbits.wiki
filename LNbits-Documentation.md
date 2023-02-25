@@ -6,7 +6,7 @@ Before you install LNbits make sure to have read and understood the following ge
 - [Getting started with LNBits](https://darthcoin.substack.com/p/getting-started-lnbits) | Substack post (multi-language)
 - [LNBits for small merchants](https://darthcoin.substack.com/p/lnbits-for-small-merchants) | Substack post
 - [ToDos for your safety with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube Video
-v- [Run custodian wallets for your friends & family](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
+- [Run custodian wallets for your friends & family](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
 - [Private Banks on the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 - [LNURL UseCases of LNbits](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 

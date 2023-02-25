@@ -7,10 +7,14 @@ Each extension is from now on pulled from its own repo when you instlal them exp
 
 Please note that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 
+## Video Tutorials
+
 Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md) or [read here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
 
 Each vetted extension gets a [video tutorial done from Ben](https://www.youtube.com/@lnbits9178/videos) when it is verified. By time being some may look different and might even have more features you will find described in detail in the repo of the extension. 
 Also there is an [in-depth video presentation of the most famous LNbits extensions](https://youtu.be/ZTjFalYeOlA).
+
+## Download-Repo of Extensions
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will for some extensions need to open LNbits to clearnet (https) to unleash their potential.
 

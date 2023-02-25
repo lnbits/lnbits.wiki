@@ -4,7 +4,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 ## Software Projects
 
 ### General
-- [Alby](https://github.com/getAlby/lightning-browser-extension) - A versatile browser extension for #Bitcoin and #LightningNetwork that lets you connect LNbits wallets
+- [Alby](https://github.com/getAlby/lightning-browser-extension) - A versatile browser extension for #Bitcoin and #LightningNetwork to connect LNbits wallets
 - [BTC Origin Stories](https://btcoriginstories.com/) - the first split payment LN project 
 - [Going Dutch](https://goingdutch.pm) - Split your bill, utilizes LNURLp and LNURLw extension
 - [ChargedMail](https://github.com/shocknet/chargedMail) - anti-spam Paywall for emails
@@ -13,7 +13,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LNBits JS API](https://github.com/MiguelMedeiros/lnbits-js) - Add LNBits API to your JS application
 - [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNbist server w/ CLI and API. 
 - [Satdress](https://github.com/fiatjaf/satdress) - Federated Lightning Address Server 
-- [Tunnel ⚡️ Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers in various countries & periods
+- [Tunnel ⚡️ Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers 
 - [Lightsats](https://lightsats.com/) - Onboarding newbies to bitcoin using tips (custodian)
 - [LN ⚡️ VPN](https://lnvpn.net) - A simple LN only VPN provider. No registration, accountless
 - [Rayito app](https://rayito.app/) - A simple LNbits wallet app. No registration, accountless. 

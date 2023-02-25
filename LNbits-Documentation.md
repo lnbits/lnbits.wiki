@@ -403,17 +403,16 @@ sudo apt install nginx certbot
 ```
 
 DNS configuration
-Before we move on, using the DNS manager from where you bought your domain(or wherever if you delegated your domain), you’ll want to setup an A record.
 
-Create an A record pointing lnbits.domain.com to your public machine IP. If you’re not behind a VPN, ifconfig.me will show you your IP.
+Before we move on, using the DNS manager from where you bought your domain, you’ll want to setup an A record pointing lnbits.domain.com to your public machine IP. If you’re not behind a VPN, ifconfig.me will show you your IP.
 
-For longevity’s sake, it’s also recommended you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it.
-Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
+For longevity’s sake, it’s also recommended you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it. Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
 https://gitlab.com/Fragments-form-function/multi-scripts/-/blob/master/DNS-Script.py
-
 Download/copy it, place it on your server and create a system service for it.
 
-Port-Forwarding
+
+Port-Forwarding in your router
+
 On your home router forward port 443 and point it to the IP of the device you install nginx + certbot on like e.g. the IP of your Raspberry PI. 
 
 Settings could look like this

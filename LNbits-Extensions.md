@@ -16,7 +16,7 @@ Also there is an [in-depth video presentation of the most famous LNbits extensio
 
 ## Download Extensions
 
-LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will for some extensions need to open LNbits to clearnet (https) to unleash their potential.
+LNbits works based on the Lightning Network and is a big driver of the LNURL protocol. LNURL-requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will for some extensions need to open LNbits to clearnet (https) to unleash their potential.
 
 - [Bleskomat](https://github.com/lnbits/bleskomat) - Connect one or more Bleskomat ATMs to LNbits wallet accounts
 - [BoltCard](https://github.com/lnbits/boltcards) - Link a BoltCard (or other compatible NXP NTAG device) with a LNbits instance

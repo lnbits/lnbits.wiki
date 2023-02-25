@@ -272,7 +272,7 @@ see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
 
 ### Additional guides
 
-<details><summary>Install missing extensions after migration</summary>
+<details><summary>Install missing extensions after update</summary>
 Now that the extensions are taken out of core, you will need to get access to the ones you have used again.
 Totes sorry for that, but this is the only way we can keep the core of LNbits not only clean but safe for you.
 Please be aware to only install, what you are using, to keep all possible attack vectors small.

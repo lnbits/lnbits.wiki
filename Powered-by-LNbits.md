@@ -65,7 +65,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Promo Bolt Ring](https://twitter.com/bitcoin_ring/status/1581966568631988224) - Explanation of the NFC Ring
 - [Using Bolt Ring - UK](https://nitter.it/BTCGandalf/status/1587071445435383817) - Paying food with NFC Ring
 - [NFC Brrr Machine](https://nfc-brrr.com/) - A website that help you to print multiple NFC cards in a batch (LNURLw)
-- [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate lighting voucher cards w/ and onchain paper wallets in bulk
+- [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate LN voucher cards w/ and btc paper wallets in batch
 
 ### Offline POS - paying to POS Terminals
 - [Mery Burger Station](https://twitter.com/friecast/status/1578457793035898882), Germany

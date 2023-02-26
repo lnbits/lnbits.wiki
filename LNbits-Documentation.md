@@ -400,7 +400,7 @@ If you feel you want to be guided in doing this AND understand more about your L
 
 **One tip: Dont use this. Its is unnessecarily complicated to set up. Rather use the caddy version ☝️😅**
 
-We will refer to our domain as domain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com.
+We will refer to our domain as yourdomain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com.
 SSH onto your device and use your package manager to install the necessary packages.
 
 ```

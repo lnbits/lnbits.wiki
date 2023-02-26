@@ -288,7 +288,10 @@ First youll need to become SuperUser, pls see topic Activate AdminUI for this.
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend.
 It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true
 the settings are initialized and saved to the database and will be used (as long the UI is enabled).
-From there on the settings from the database instead those of the .env file are used.
+From there on the settings from the database instead those of the .env file are used. If you
+want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again.
+
+If you experience trouble and your window differs from the documented one try CTRL+F5 to update your browser-cache.
 
 ***
 **Super User**

@@ -411,7 +411,7 @@ sudo apt install nginx certbot
 
 DNS configuration
 
-Now we need to setup an A record pointing lnbits.domain.com to your public machine IP and your Domain-Providers Interface.
+Now we need to setup an A record pointing lnbits.yourdomain.com to your public machine IP and your Domain-Providers Interface.
 If you’re not behind a VPN, ifconfig.me will show you your IP.
 
 If you run on dynDNS instead of having an opw fixed IP it’s also recommended that you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it. Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
@@ -450,17 +450,17 @@ On the device you installed certbot on, run:
 sudo certbot certonly --manual --preferred-challenges dns
 ```
 
-Certbot will ask you for the domain and to place a TXT record for _acme-challenge.lnbits.domain.com with a string it gives as the value. Give it the lowest TTL you can(5 mins is fine), as you’ll remove this TXT record once validated.
+Certbot will ask you for the domain and to place a TXT record for _acme-challenge.lnbits.yourdomain.com with a string it gives as the value. Give it the lowest TTL you can(5 mins is fine), as you’ll remove this TXT record once validated.
 Once the TXT record is in place open another SSH terminal window and run
 
 ```
-dig -t txt _acme-challenge.lnbits.domain.com
+dig -t txt _acme-challenge.lnbits.yourdomain.com
 ```
 
 every few minutes until the string appears. This can take 15-30 minutes. Your challenge won’t timeout.
 Once the record is successfully retrieved from dig hit Enter on certbot to receive your certificate. If it didn’t work, retry, give it more time. It can take a while for DNS to propagate.
 
-Your new certificate should be at /etc/letsencrypt/live/lnbits.domain.com/. Remember this path as we’ll need it shortly.
+Your new certificate should be at /etc/letsencrypt/live/lnbits.yourdomain.com/. Remember this path as we’ll need it shortly.
 
 
 Configuring nginx reverse-proxy
@@ -489,8 +489,8 @@ server {
         proxy_http_version 1.1; # Ensures that replies are re-written to lnbits.yourdomain.com (as opposed to the private IP or .onion) 
 }
     ssl on; # This is important and declares connections should be secured with SSL.
-    ssl_certificate /etc/letsencrypt/live/lnbits.domain.com/fullchain.pem; # Point to the fullchain.pem 
-    ssl_certificate_key /etc/letsencrypt/live/lnbits.domain.com/privkey.pem; # Point to the private key
+    ssl_certificate /etc/letsencrypt/live/lnbits.yourdomain.com/fullchain.pem; # Point to the fullchain.pem 
+    ssl_certificate_key /etc/letsencrypt/live/lnbits.yourdomain.com/privkey.pem; # Point to the private key
 ```
 
 

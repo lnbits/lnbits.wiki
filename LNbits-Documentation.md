@@ -593,6 +593,7 @@ Also If you want to run LNbits on your Umbrel but want it to be reached through 
 
 </details>
 
+
 </details>
 
 
@@ -800,20 +801,6 @@ Example:
 Please refer to [this very detailed guide about the backup & restore process](https://ereignishorizont.xyz/lnbits-server/en/#94_LNbits_-_Databases_Backup_Restore)
 </details>
 
-<details><summary>Tor LN node + LNBits over Tailscale/Wireguard</summary>
-
-Let's consider you have a bundle Tor node (Umbrel, myNode, Citadel etc) and you want to run a LNBits instance on another machine but not in the same LAN.
-
-The option is to use [Tailscale](https://tailscale.com) as a private VPN tunnel. Usually Tailscale come already available in almost all these bundle nodes (Umbrel, myNode, Citadel etc) so with just one click you can install it and get a private IP. All the communication is secured and encrypted, Tailscale is based on Wireguard protocol and is free.
-
-Install Tailscale on your LNbits machine (with the same Tailscale account) and get a private IP for this machine too.
-
-Now, configure your new LNbits instance to point to the Tailscale IP of your Tor node (see the instructions to edit the .env config file). And done! Tailscale will use its tunnel to communicate between both machines.
-
-For a documentation on Wireguard please have a look at Hannes Tutorial about how to [setup VPS-LNbits with WireGuard VPN](https://github.com/TrezorHannes/vps-lnbits-wg).
-
-
-</details>
 
 <details><summary>How to install LNbits on Raspibolt machine</summary>
 

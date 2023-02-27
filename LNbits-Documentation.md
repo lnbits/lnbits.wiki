@@ -1313,7 +1313,6 @@ Going over the example extension's structure:
 
 If you do not plan to push your extension to LNbits official repo you can just add a manifest.json inside your extensions and add this to extension manifests inside your lnbits
 
-dni, [27.02.23 10:56]
 {
     "repos": [
         {

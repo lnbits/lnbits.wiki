@@ -356,7 +356,7 @@ If you experience trouble and your window differs from the documented one try CT
 
 <details><summary>Clearnet https with LNbits</summary>
 
-LNbits works based on the LNURL protocol which requests are valid in two forms: either an https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet.
+LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet.
 
 <details><summary>Reverse proxy with automatic https using Caddy (recommend)</summary>
 

@@ -350,7 +350,7 @@ Now that the extensions are taken out of core and you have made yourself Admin â
 Totes sorry for that, but this is the only way we can keep the core of LNbits not only clean but safe for you.
 Please be aware to only install, what you are using, to keep all possible attack vectors small.
 
-For the process after this [Calle](https://gist.github.com/callebtc) made a [tutorial on how to become the boss over your extensions again in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f)
+For the process after this [Calle](https://gist.github.com/callebtc) made a [tutorial on how to become the boss over your extensions in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f)
 If you experience trouble and your window differs from the documented one try CTRL+F5 to update your browser-cache.
 </details>
 

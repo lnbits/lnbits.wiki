@@ -1030,7 +1030,7 @@ allow-circular-route=1
 
 Please do so in the section Application options of your lnd.conf. On some bundle node the start of LND could fail otherwise.
 
-It is recommended to use the new adminUI extension with the "TopUp" option to add funds to a LNbits account.
+NOTE: It is recommended to instead use the new adminUI extension with the "TopUp" option to add funds to a LNbits account. This only is an option to check for if something does not work as expected.
 
 </details>
 

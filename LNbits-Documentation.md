@@ -1323,7 +1323,7 @@ If you do not plan to push your extension to LNbits official repo you can just a
     ]
 }
 
-Also you dont need a zip or filehash if you dont want to deploy it to official LNbits extentensions.json repo.
+You dont need a zip or filehash if you dont want to deploy it to official LNbits extentensions.json repo.
 If you do want to add it to LNbits you will need to create a release and [hash it](https://emn178.github.io/online-tools/sha256_checksum.html) 
 If its not ment to get released with LNbits you can just update the hash property in your own extension.json.
 

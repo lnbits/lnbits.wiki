@@ -1311,7 +1311,7 @@ Going over the example extension's structure:
 * `views.py`: The `/` path will show up as your plugin's home page in lnbits' UI. Other pages you can define yourself. The `templates` folder should explain itself in relation to this.
 * `migrations.py`: Create database tables for your plugin. They'll be created automatically when you start lnbits.
 
-If you do not plan to push your extension to LNbits official repo you can just add a manifest.json inside your extensions and add this to extension manifests inside your lnbits
+If you do not plan to push your extension to LNbits official repo you can just add a manifest.json inside your extensions and add this info to the extension manifests inside your lnbits.
 
 {
     "repos": [

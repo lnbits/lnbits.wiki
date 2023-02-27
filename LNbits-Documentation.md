@@ -19,8 +19,6 @@ You can choose between the most common package managers like `poetry`, `nix` and
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.
 
-For everyone new to this, you will find a step-by-step guide for most options [here](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits).
-
 <details><summary>Option 1: poetry (recommended)</summary>
 
 ```sh
@@ -269,6 +267,10 @@ see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
 [SQL DB viewer ressources](https://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools) or [this one for iOS]( https://postgresapp.com/downloads.html).
 
 </details>
+
+
+For everyone new to this, you will find a step-by-step guide for most options including getting your LNbits into Clearnet [here](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits).
+If you are more experienced go on with Additional Guides -> Clearnet after installation.
 
 ***
 
@@ -1008,7 +1010,7 @@ poetry add setuptools wheel
 ./venv/bin/pip install setuptools wheel
 ```
 
-Also you can search for your problem in the Troubleshooting section at the end of [this guide](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made.
+Also you can search for your problem in the Troubleshooting section at the end of [this guide](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made. 
 
 </details>
 

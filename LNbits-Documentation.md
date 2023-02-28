@@ -1326,6 +1326,7 @@ If you do not plan to push your extension to LNbits official repo you can just a
 
 Each extension has a unique ID. It is the same as the name of the extension dir and the name that you see in the URL when you are using the extension e.g. http://127.0.0.1:5000/lnurlp/?usr=a2f52f9b396249c7a561f8917a5b2dbd the ID is lnurlp
 It is recommended for the ID to be alphaumeric only (no -, _, . etc).
+The repo name is recommendedto be the same as the extension ID for a better overview, but it is not mandatory.
 
 
 You dont need a zip or filehash if you dont want to deploy it to official LNbits extentensions.json repo.

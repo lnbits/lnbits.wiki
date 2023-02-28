@@ -1323,6 +1323,11 @@ If you do not plan to push your extension to LNbits official repo you can just a
     ]
 }
 
+
+Each extension has a unique ID. It is the same as the name of the extension dir and the name that you see in the URL when you are using the extension e.g. http://127.0.0.1:5000/lnurlp/?usr=a2f52f9b396249c7a561f8917a5b2dbd the ID is lnurlp
+It is recommended for the ID to be alphaumeric only (no -, _, . etc).
+
+
 You dont need a zip or filehash if you dont want to deploy it to official LNbits extentensions.json repo.
 If you do want to add it to LNbits you will need to create a release and [hash it](https://emn178.github.io/online-tools/sha256_checksum.html) 
 If its not ment to get released with LNbits you can just update the hash property in your own extension.json.

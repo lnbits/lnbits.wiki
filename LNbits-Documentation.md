@@ -346,7 +346,7 @@ sudo systemctl start lnbits.service
 </details>
 
 <details><summary>Install missing extensions after update</summary>
-Now that the extensions are taken out of core and you have made yourself Admin ☝️ you will need to get access to the extensions you have used before.
+Now that the extensions are taken out of core and you have made yourself Admin ☝️ you will need to get access to the extensions you have used before including the data you saved (yes, its still in the database).
 Totes sorry for that, but this is the only way we can keep the core of LNbits not only clean but safe for you.
 Please be aware to only install, what you are using, to keep all possible attack vectors small.
 

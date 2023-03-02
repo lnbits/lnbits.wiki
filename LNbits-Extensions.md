@@ -37,7 +37,7 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 - [Hivemind](https://github.com/lnbits/hivemind) - Peer-to-Peer Oracle Protocol which absorbs accurate data into a blockchain so that Bitcoin-users can speculate in on-chain Prediction Markets.
 - [Invoices](https://github.com/lnbits/invoices) - Create invoices that you can send to your client to pay online over Lightning
 - [Jukebox](https://github.com/lnbits/jukebox) - Easily create a jukebox using Spotify/LNbits
-- [Free Lightning Address](https://github.com/lnbits/free-lnaddress-extension) - Lightning Address on your domain. See [this](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#troubleshooting) on how to get the LNURL for a LNaddress
+- [Free Lightning Address](https://github.com/lnbits/free-lnaddress-extension) - LNaddress on your domain. See [this](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#troubleshooting) on how to get the LNURL for a LNaddress
 - [Rent Lightning Addresses on your domain](https://github.com/lnbits/lnaddress) - Rent LN Addresses on your domain
 - [LNDhub](https://github.com/lnbits/lndhub) - Connect to your lnbits wallet from BlueWallet or Zeus
 - [LNtickets](https://github.com/lnbits/lnticket) - Pay-per-word tickets

@@ -47,9 +47,10 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 - [NOSTR-NIP5](https://github.com/lnbits/nostrnip5) - Allows users to sell NIP-05 verification to other nostr users on a domain they control.
 - [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension) - NOT READY YET - set up a free or paid Nostr Relay on LNbits
 - [Offline Shop](https://github.com/lnbits/offlineshop) - Receive/verify lightning payments offline
+- [onchain wallet](https://github.com/lnbits/watchonly) - Monitor a BTC wallet and generate addresses for onchain payments
 - [Paywall](https://github.com/lnbits/paywall) - Lightning paywalls
 - [Satsdice](https://github.com/lnbits/satsdice) - Create static LNURL powered satsdices
-- [SatsPay Server](https://github.com/lnbits/satspay) - Create onchain and LN charges. Includes webhooks
+- [SatsPay Server](https://github.com/lnbits/satspay) - Create onchain and LN charges. Includes webhooks. Needs the onchain wallet extension.
 - [Scrub](https://github.com/lnbits/scrub) - Automatically forward funds that get paid to a wallet/LNURL
 - [SMTP](https://github.com/lnbits/lnbits/tree/main/lnbits/extensions/smtp) - allows you to setup a smtp, to offer sending emails with it for a small fee
 - [Split Payments](https://github.com/lnbits/splitpayments) - Split Payments extension allows for distributing payments across multiple wallets.
@@ -61,7 +62,6 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 - [TipJar Extension](https://github.com/lnbits/tipjar) - Accept tips in Bitcoin, with small messages attached
 - [TPoS](https://github.com/lnbits/tpos) - Mobile ready point-of-sale terminal
 - [userManager](https://github.com/lnbits/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
-- [Watch Only wallet](https://github.com/lnbits/watchonly) - Monitor an onchain wallet and generate addresses for onchain payments
 - [LNURLw Withdraw](https://github.com/lnbits/withdraw) - Mint LNURL-withdraws (Pull payments links, faucets, etc)
 
 ***

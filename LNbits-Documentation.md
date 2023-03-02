@@ -1104,7 +1104,7 @@ You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to cha
 
 <details><summary>Where can I find the LNURL for a lightning-address vice versa ?</summary>
 
-Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf. For LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com)
+Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com)
 
 </details>
 

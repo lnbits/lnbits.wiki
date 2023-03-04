@@ -1334,6 +1334,8 @@ You dont need a zip or filehash if you dont want to deploy it to official LNbits
 If you do want to add it to LNbits you will need to create a release and [hash it](https://emn178.github.io/online-tools/sha256_checksum.html) 
 If its not ment to get released with LNbits you can just update the hash property in your own extension.json.
 
+Please also include the api-request parameters at least in your readme, especially for those, that will not be included into the LNbits repo.
+
 ... This document is a work-in-progress. Send pull requests if you get stuck, so others don't.
 
 

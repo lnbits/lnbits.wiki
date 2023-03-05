@@ -1216,6 +1216,8 @@ This is very powerful together with the [split extension](https://github.com/lnb
 Since those are internally handled the fee for splitting (not scrubbing) is mostly 0, so you can split (if fees not set different) to 100%.
 Also you could forward it with the Deezy or Boltz extension as btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this.
 
+Also Split allows you to forward based on tags not %. In this case PINs from e.g. your device (vending machine or such) can be used to forward based on sold products.
+
 </details>
 
 <details><summary>Voucher</summary>

@@ -15,7 +15,7 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 
 ## Install options
 ### Installation procedures
-You can choose between the most common package managers like `poetry`, `nix` and `venv`.
+You can choose between the most common package managers like `poetry` and `nix`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.
 
@@ -83,7 +83,7 @@ LNBITS_DATA_FOLDER=data LNBITS_BACKEND_WALLET_CLASS=LNbitsWallet LNBITS_ENDPOINT
 
 </details>
 
-<details><summary>Option 3: venv</summary>
+<details><summary>Option 3: venv (support discontinued soon!)</summary>
 
 ```sh
 git clone https://github.com/lnbits/lnbits.git

@@ -83,7 +83,7 @@ LNBITS_DATA_FOLDER=data LNBITS_BACKEND_WALLET_CLASS=LNbitsWallet LNBITS_ENDPOINT
 
 </details>
 
-<details><summary>Option 3: venv (support discontinued soon!)</summary>
+<details><summary>Option 3: venv (support discontinued!!)</summary>
 
 ```sh
 git clone https://github.com/lnbits/lnbits.git

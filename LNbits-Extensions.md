@@ -22,34 +22,33 @@ Also there is an [in-depth video presentation of the most famous LNbits extensio
 
 To update an already installed extension, you practically just have to re-install the extension, without even need to restart the LNbits instance.
 
-<details><summary>Example how to update the new LNURL-pay extension</summary>
+<details><summary>Example how to update the new LNURLpay extension</summary>
 
-The LNbits team released a new version of the LNURL-pay extension. Now this extension will contain the option to create a Lightning Address for each LNURL-pay code. In this way will be very easy to have and manage multiple LN addresses on your same domain where your LNbits is installed.
+Lets say the LNbits team released a new version of the LNURL-pay extension. Now this extension will contain the option to create a Lightning Address for each LNURL-pay code. It will be very easy to manage multiple LN addresses on your LNbits domain.
 
-### How to update
-If you already have your own LNbits instance (you should), in just few seconds can be done, without even restarting the whole LNbits.
+### Update Extensions
+Now that the extensions are taken out of core LNbits we can also update each extension separately without the need to reload or restart LNbits. LNURLp for example in the new version allows to add a LNaddress to your LNURLp link.
 
-With the separate setup of LNbits core from all the extensions, now you just have to update the extension you want and done, no need for anything else.
-
-- Open your LNbits instance as super admin, not a regular user. If you still didn't saved the bookmark with your admin session, go to your LNbits console logs and check it there, it is indicated with the userid necessary. Use that link to manage it.
-- Go to "Mange extensions", and click on "ALL", search for LNURL-p, then click on "Manage".
-- Open the details of the extension and click on version 0.2.1, then click "Install". Done!
+- Open your LNbits instance as super admin, not as a regular user. You will find the SuperUser-ID in your server logs on restart of LNbits. Use that to bookmark and manage LNbits from there in the future. 
+Now lets install the new version of a given extension like extensively [described as well in this guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension). In short:
+- Go to "Mange extensions", click on "ALL", search for e.g. LNURLp, click on "Manage"
+- Open the details of the extension and click on version 0.2.1, click "Install". You´re done!
 
 [![lnurl-p-1.jpg](https://i.postimg.cc/fTwDWD17/lnurl-p-1.jpg)](https://postimg.cc/xqFWtDfq)
 
-- Now go and open that extension from the left panel, LNURL-p.
-- If you already had created some LNURL-p, you can click on edit and just add a LN Address to each.
-- If you didn't have created any LNURL-p then when you create one you will see now the field to insert a alias for a new LN address @ your-domain.com
+- Now open that extension from the left panel, in our example "LNURLp".
+- If you already have had some LNURLp defined, you can now click on edit and add a LN Address to each. _Note that this will change your QR-Code!_
+- If you didn't create any LNURLp before nothing changed except the window for defining new ones
 
 [![lnurl-p-ln-address.jpg](https://i.postimg.cc/rsQQc1tr/lnurl-p-ln-address.jpg)](https://postimg.cc/tnnhNVkq)
 
-- set all the otehr details as you wish for your LNURL-p and done, now you can receive sats to your newly created LN address.
+- Now you can receive sats to your newly created LN address.
 
-Also now in the received payment details (click on the green arrow for the payment) you will see that if was used the LN address, it is indicated in those details.
+Also now in the received payment details (click on the green arrow in the transaction overview) you will see that the LNaddress on each payment.
 
 [![lnurl-details.jpg](https://i.postimg.cc/zDwq1V2X/lnurl-details.jpg)](https://postimg.cc/3WwsXJHP)
 
-Another aspect: you can have as many LN addresses you want, but all of them will be under your hosted domain where your LNbits instance you have it installed.
+You can have as many LN addresses as you want on your LNbits domain.
 
 </details>
 

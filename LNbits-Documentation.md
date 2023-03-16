@@ -298,6 +298,8 @@ Only the super user is allowed to brrrr satoshis to different wallets, see ff.
 You can as well post the super user via webhook to another service when it is created. 
 More info here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
 
+In the frontend you will also find the possibility to change the shop-image that is shown on the "create wallet" page by choosing the "ads enabled" feature.
+
 ***
 **Admin Users**
 

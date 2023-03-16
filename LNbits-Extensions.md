@@ -25,7 +25,7 @@ Now that the extensions are taken out of core LNbits we can also update each ext
 - Open your LNbits instance as super admin (not as a regular user. You will find the SuperUser-ID in your server logs on restart of LNbits. Use that to bookmark and manage LNbits from there in the future.)
 Now lets install the new version of a given extension like extensively [described in this guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension). In short:
 - Go to "Mange extensions", click on "ALL", search for the one you want to update, e.g. LNURLp, click on "Manage"
-- Open the details of the extension and click on version 0.2.1, click "Install". You´re done!
+- Open the details of the extension and click on the version you need, click "Install". You´re done!
 
 If you reopen the extension now from the left panel you will see the changes, that came with the new version. 
 

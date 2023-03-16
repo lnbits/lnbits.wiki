@@ -14,7 +14,8 @@ LNbits is a very simple Python application that sits on top of any funding sourc
 - Instant wallet for LN demonstrations
 
 ## LNbits is an accounting system
-LNbits is packaged with tools to manage funds, transactions history, line chart of spending, export to csv + more to come.
+LNbits is packed with lots of tools to control and channel your funds, verify your transaction history.
+Line charts of spending habits and advanced export to csv + more to come.
 
 Please visit the LNbits Wiki Pages on the right side panel (if you use a desktop browser) or click on the following links:
 

@@ -18,39 +18,20 @@ Demo video [how to install and activate a new extension](https://github.com/lnbi
 Each vetted extension gets a [video tutorial done from Ben](https://www.youtube.com/@lnbits9178/videos) when it is verified. By time being some may look different and might even have more features you will find described in detail in the repo of the extension. 
 Also there is an [in-depth video presentation of the most famous LNbits extensions](https://youtu.be/ZTjFalYeOlA).
 
-## Update extension
+## Update Extensions
 
-To update an already installed extension, you practically just have to re-install the extension, without even need to restart the LNbits instance.
+Now that the extensions are taken out of core LNbits we can also update each extension separately  without the need to reload or restart LNbits as a whole.
 
-<details><summary>Example how to update the new LNURLpay extension</summary>
-
-Lets say the LNbits team released a new version of the LNURL-pay extension. Now this extension will contain the option to create a Lightning Address for each LNURL-pay code. It will be very easy to manage multiple LN addresses on your LNbits domain.
-
-### Update Extensions
-Now that the extensions are taken out of core LNbits we can also update each extension separately without the need to reload or restart LNbits. LNURLp for example in the new version allows to add a LNaddress to your LNURLp link.
-
-- Open your LNbits instance as super admin, not as a regular user. You will find the SuperUser-ID in your server logs on restart of LNbits. Use that to bookmark and manage LNbits from there in the future. 
-Now lets install the new version of a given extension like extensively [described as well in this guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension). In short:
-- Go to "Mange extensions", click on "ALL", search for e.g. LNURLp, click on "Manage"
+- Open your LNbits instance as super admin (not as a regular user. You will find the SuperUser-ID in your server logs on restart of LNbits. Use that to bookmark and manage LNbits from there in the future.)
+Now lets install the new version of a given extension like extensively [described in this guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension). In short:
+- Go to "Mange extensions", click on "ALL", search for the one you want to update, e.g. LNURLp, click on "Manage"
 - Open the details of the extension and click on version 0.2.1, click "Install". You´re done!
 
 [![lnurl-p-1.jpg](https://i.postimg.cc/fTwDWD17/lnurl-p-1.jpg)](https://postimg.cc/xqFWtDfq)
 
-- Now open that extension from the left panel, in our example "LNURLp".
-- If you already have had some LNURLp defined, you can now click on edit and add a LN Address to each. _Note that this will change your QR-Code!_
-- If you didn't create any LNURLp before nothing changed except the window for defining new ones
+If you reopen the extension now from the left panel you will see the changes, that came with the new version.
 
 [![lnurl-p-ln-address.jpg](https://i.postimg.cc/rsQQc1tr/lnurl-p-ln-address.jpg)](https://postimg.cc/tnnhNVkq)
-
-- Now you can receive sats to your newly created LN address.
-
-Also now in the received payment details (click on the green arrow in the transaction overview) you will see that the LNaddress on each payment.
-
-[![lnurl-details.jpg](https://i.postimg.cc/zDwq1V2X/lnurl-details.jpg)](https://postimg.cc/3WwsXJHP)
-
-You can have as many LN addresses as you want on your LNbits domain.
-
-</details>
 
 ## Extensions new repo
 

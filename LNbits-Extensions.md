@@ -29,6 +29,8 @@ Now lets install the new version of a given extension like extensively [describe
 
 If you reopen the extension now from the left panel you will see the changes, that came with the new version. 
 
+**Please note that this should only be done to update to a newer version and not to an old one. **
+
 ## Extensions new repo
 
 You will find all vetted extensions in the superupser´s interface. However, since each extension has its own repo you might want to check out their code, readme or their release notes before installing them.

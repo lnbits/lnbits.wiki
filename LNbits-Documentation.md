@@ -349,6 +349,11 @@ Please be aware to only install, what you are using, to keep all possible attack
 
 For the process after this [Calle](https://gist.github.com/callebtc) made a [tutorial on how to become the boss over your extensions in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f)
 If you experience trouble and your window differs from the documented one try CTRL+F5 to update your browser-cache (yes, seriously!).
+
+If you want to install a bunch/all extensions you need to add this (not recommended!!)
+LNBITS_EXTENSIONS_DEFAULT_INSTALL="watchonly,satspay,streamalert,tipjar,lnticket,invoices,boltcards,paywall,subdomains,discordbot,bleskomat,jukebox,splitpayments,withdraw,example,tpos,smtp,livestream,ngrok,events,lndhub,lnurlpayout,diagonalley,copilot,lnurlpos,deezy,lnaddress,satsdice,offlineshop,lnurlp,usermanager,cashu,nostrnip5,gerty,scrub,hivemind,boltz,market,lnurldevice"
+
+
 </details>
 
 <details><summary>Clearnet https with LNbits</summary>

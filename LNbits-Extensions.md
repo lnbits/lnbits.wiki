@@ -27,7 +27,7 @@ Now lets install the new version of a given extension like extensively [describe
 - Go to "Mange extensions", click on "ALL", search for the one you want to update, e.g. LNURLp, click on "Manage"
 - Open the details of the extension and click on version 0.2.1, click "Install". You´re done!
 
-If you reopen the extension now from the left panel you will see the changes, that came with the new version. Happy LNing :)
+If you reopen the extension now from the left panel you will see the changes, that came with the new version. 
 
 ## Extensions new repo
 

@@ -14,8 +14,27 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 <img width="293" alt="Bildschirm­foto 2023-03-17 um 21 17 24" src="https://user-images.githubusercontent.com/63317640/226027224-08ef82c5-2003-410c-af48-3efe06b249a5.png">
 
+</details>
+
+<details><summary>Archade machine</summary>
+
+Build your own lightning powered arcade console games machine using the LNbits bitcoinSwitch with [this kit from the LNbits shop or build your own](https://shop.lnbits.com/product/lnbits-arcade-console-games-machine-kit-with-bitcoin-lightning-payments).
+
+<img width="299" alt="Bildschirm­foto 2023-03-17 um 21 20 04" src="https://user-images.githubusercontent.com/63317640/226028256-511eb4b9-9790-4f2e-9995-a9253cbede11.png">
+
 
 </details>
+
+<details><summary>Gerty - your personal bitcoin assistant</summary>
+
+Gerty will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
+Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.
+You can get the kit [from the LNbits shop or build your own](https://shop.lnbits.com/product/gerty-a-bitcoin-assistant) or build your own.
+
+<img width="495" alt="Bildschirm­foto 2023-03-17 um 21 30 23" src="https://user-images.githubusercontent.com/63317640/226032862-677c3d95-60e0-493b-9c0e-622f03aaf613.png">
+
+</details>
+
 
 <details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
 

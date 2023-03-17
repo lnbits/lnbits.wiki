@@ -57,14 +57,15 @@ Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackc
   
 <details><summary>POS Terminal - an offline terminal for merchants</summary>
 
-The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from the LNbits shop from 👇 Ressources. It allows:
+The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
+It allows:
 * LNPoS Online interactive Lightning payments
 * LNURLPoS Offline Lightning Payments. Passive interaction, sharing a secret as evidence
 * OnChain For onchain payments. Generates an address and displays a link for verification
 * LNURLATM Offline Lightning Payouts. Generates LNURLw link to do withdrawals
 
-
 <img width="249" alt="Bildschirm­foto 2023-02-16 um 15 36 19" src="https://user-images.githubusercontent.com/63317640/219394448-6681c10d-2387-4b0f-b8db-d854b21ba28d.png">
+
 
 </details>
     
@@ -103,9 +104,9 @@ A few links where you can buy such
 
 ## Resources
 
+* [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [MakerBits](https://t.me/makerbits) - Telegram support group
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
-* [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
 * [Building with NFC](https://plebtag.com/links/)
 * [Direct Download COM Port driver](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip)

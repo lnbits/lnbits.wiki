@@ -29,8 +29,9 @@ Now lets install the new version of a given extension like extensively [describe
 
 If you reopen the extension now from the left panel you will see the changes, that came with the new version. 
 
-**Please note that this should only be done to update to a newer version and not to an old one. **
-**Please also note that in some cases making use of the new features on older entries in that extension could mean that the QR changes, that is bound to it (e.g. in LNURLdevices, LNURLp that especially is the case).**
+**Note that this should only be done to update to a newer version and not to an old one. **
+
+**In some cases making use of the new features on older entries in that extension could mean that the QR changes, that is bound to it (e.g. in LNURLdevices, LNURLp that especially is the case).**
 
 ## Extensions new repo
 

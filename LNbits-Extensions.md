@@ -20,7 +20,7 @@ Also there is an [in-depth video presentation of the most famous LNbits extensio
 
 ## Update Extensions
 
-Now that the extensions are taken out of core LNbits we can also update each extension separately  without the need to reload or restart LNbits as a whole.
+Now that the extensions are taken out of core LNbits we can also update each extension separately.
 
 - Open your LNbits instance as super admin (not as a regular user. You will find the SuperUser-ID in your server logs on restart of LNbits. Use that to bookmark and manage LNbits from there in the future.)
 Now lets install the new version of a given extension like extensively [described in this guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension). In short:
@@ -30,6 +30,7 @@ Now lets install the new version of a given extension like extensively [describe
 If you reopen the extension now from the left panel you will see the changes, that came with the new version. 
 
 **Please note that this should only be done to update to a newer version and not to an old one. **
+**Please also note that in some cases making use of the new features on older entries in that extension could mean that the QR changes, that is bound to it (e.g. in LNURLdevices, LNURLp that especially is the case).**
 
 ## Extensions new repo
 

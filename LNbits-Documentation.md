@@ -230,6 +230,7 @@ poetry run lnbits
 </details>
 
 <details><summary>Optional: Install with PostgreSQL database</summary>
+
 If you want to use LNbits at scale, we recommend using PostgreSQL as the backend database. Install Postgres and setup a database for LNbits:
 
 ```sh
@@ -265,6 +266,11 @@ export DOCKER_DEFAULT_PLATFORM=linux/amd64
 see [this issue](https://github.com/psycopg/psycopg2/issues/1360).
 
 [SQL DB viewer ressources](https://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools) or [this one for iOS]( https://postgresapp.com/downloads.html).
+
+
+**SQLite to PostgreSQL migration**
+
+If your installed with SQLite and want to change that there is a migration script tools/conv.py that helps users migrate from SQLite to PostgreSQL. This script also copies all extension databases to the new backend.
 
 </details>
 

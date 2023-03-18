@@ -1306,7 +1306,7 @@ make all
 
 <details><summary>Making extensions</summary>
 
-Start off by copying the [extensions example](https://github.com/lnbits/example) into your own:
+Start off by copying the [extensions example](https://github.com/lnbits/example) into your own or find an extension that is similar to your approach and you want to change. We will explain the process starting off from the example but rather encourage you to take an existing one.
 
 ```
 sh

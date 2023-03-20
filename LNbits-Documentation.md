@@ -1253,6 +1253,7 @@ To generate links for your cards you will need LNbits to be available in clearne
 * On top to just printing voucher for your wallet you can also [write these LNURLw to a simple NFC card from on NTAG216](https://youtu.be/CQz1ILcK0PY) by not clicking the printer but the NFC symbol on android/chrome and tapping your card against the device. This will enable the cardholder to directly spend those sats at a TPOS, POS or wallet-app another one uses that can handle lightning payments via NFC.
 * If you run an event and want to hand out bigger amounts of cards with simple voucher links on consider this [NFC-brrr batch tool](https://nfc-brrr.com/) as well as using NTAG424 cards, so that your customers can rewrite them later with an own wallet and the boltcard service (see ff).
 * For bigger amounts the Boltcard-Extension should be used. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
+* [Set up your own Boltcard Hub Server](https://www.youtube.com/watch?v=Q5Iw7d6xVGA) to run your Boltcards
 
 **Resources - NFC & LNbits**
 

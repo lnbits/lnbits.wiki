@@ -1230,6 +1230,11 @@ Also you could forward it with the Deezy or Boltz extension as btc to e.g. a har
 
 Also Split allows you to forward based on tags not %. In this case PINs from e.g. your device (vending machine or such) can be used to forward based on sold products.
 
+IMPORTANT: If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments !! Split adds a comment as well as scrub  in your transaction - and if it is not allowed to the split/scrub will not take place.
+
+
+See this guide for a long description on how [Lightning Prisms](https://bitkarrot.substack.com/p/lightning-prisms-with-lnbits) work.
+
 </details>
 
 <details><summary>Voucher</summary>

@@ -1224,16 +1224,20 @@ For more explanation on Boltz see the Extensions section or [this Boltz link](ht
 If you are using one wallet for you shop but would like your funds to end up in another wallet you
 can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100%.
 
-This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets ON THE SAME INSTANCE. From there you could install the scrub extension and send it to another wallet of each one of your group. 
+This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets ON THE SAME INSTANCE. From there you could install the scrub extension and send it to another wallet (wallet-id, lnurlp, lnaddress or invoice-key) of each one of your group. 
 Since those are internally handled the fee for splitting (not scrubbing) is mostly 0, so you can split (if fees not set different) to 100%.
 Also you could forward it with the Deezy or Boltz extension as btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this.
 
 Also Split allows you to forward based on tags not %. In this case PINs from e.g. your device (vending machine or such) can be used to forward based on sold products.
 
-IMPORTANT: If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments !! Split adds a comment as well as scrub  in your transaction - and if it is not allowed to the split/scrub will not take place.
+IMPORTANT: If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments !! Split adds a
+
+ comment as well as scrub  in your transaction - and if it is not allowed to the split/scrub will not take place.
 
 
 See this guide for a long description on how [Lightning Prisms](https://bitkarrot.substack.com/p/lightning-prisms-with-lnbits) work.
+
+<img width="756" alt="Bildschirm­foto 2023-03-23 um 20 32 50" src="https://user-images.githubusercontent.com/63317640/227381820-fd14d9cd-b086-4149-95de-38d0626e4996.png">
 
 </details>
 

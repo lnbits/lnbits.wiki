@@ -1222,7 +1222,7 @@ A tip: Send your LN to a wallet that has the Boltz Extension installed. When the
 
 </details>
 
-<details><summary>Share / forward your funds to another ⚡️LN wallet</summary>
+<details><summary>Split / forward your funds to another ⚡️LN wallet (Prisms)</summary>
 If you are using one wallet for your shop but would like your funds to end up in another wallet you
 can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically.
 

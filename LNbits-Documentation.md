@@ -1224,7 +1224,7 @@ A tip: Send your LN to a wallet that has the Boltz Extension installed. When the
 
 <details><summary>Share / forward your funds to another ⚡️LN wallet</summary>
 If you are using one wallet for your shop but would like your funds to end up in another wallet you
-can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100% - fee-reserve of at least 1% if you send to an external instance.
+can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically.
 
 This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). 
 Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets. 
@@ -1233,7 +1233,7 @@ Also you could forward it with the Deezy or Boltz extension as btc to e.g. a har
 
 IMPORTANT: 
 - If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments ! Split adds a comment as well as scrub in your transaction - and if it is not allowed the split/scrub will not take place.
-- Please notice that you should not split to 100% if you send to a wallet that is external (routing fees!). This applies for the split as well as for the scrubbing wallet !
+- Please notice that you should not split to 100% if you send to a wallet that is external (leave 1-2% reserve for routing fees!). This applies for the split as well as for the scrubbing wallet !
 
 See this guide for a long description on how [Lightning Prisms](https://bitkarrot.substack.com/p/lightning-prisms-with-lnbits) work.
 

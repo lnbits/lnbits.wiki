@@ -1213,10 +1213,12 @@ LNbits is a powerful solution for merchants, due to the easy setup with various 
 
 LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/boltz-extension) and [Deezy](https://github.com/lnbits/deezy)
 
-For a merchant that uses LNbits to receive BTC payments through LN, this is very handy to move the received sats from LN channels into onchain wallets. It not only helps you HODLing but is also freeing up "space in your channels" so you are ready to receive more sats.
+For a merchant who uses LNbits to receive BTC payments through LN, this is very handy to move the received sats from LN channels into onchain wallets. It not only helps you HODLing but is also freeing up "space in your channels" so you are ready to receive more sats.
 
-Boltz has an option to setup an automated swap triggered by a certain amount received.
+Boltz also has an option to set up an automated swap triggered by a certain amount received. 
 For more explanation on Boltz see the Extensions section or [this Boltz link](https://medium.com/boltzhq/a-landmark-boltz-release-creating-lightning-channels-on-the-fly-%EF%B8%8F-94896854b681)
+
+A tip: Send your LN to a wallet that has the Boltz Extension installed. When the amount is reached, LNbits will automatically swap it and send it to your configured onchain wallet (e.g. a hardware wallet)
 
 </details>
 

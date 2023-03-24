@@ -1227,9 +1227,9 @@ If you are using one wallet for your shop but would like your funds to end up in
 can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically.
 
 This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). 
-Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets. 
-From there each could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, lnurlp, lnaddress or invoice-key) of each one of your group. 
-Also you could forward it with the Deezy or Boltz extension as btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this.
+Lets say a group of waiters get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets. 
+From there each could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, LNURLp, LNaddress or invoice-key) of each one of your group. 
+Also you could forward it with the Deezy or Boltz extension as onchain btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this one.
 
 IMPORTANT: 
 - If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments ! Split adds a comment as well as scrub in your transaction - and if it is not allowed the split/scrub will not take place.

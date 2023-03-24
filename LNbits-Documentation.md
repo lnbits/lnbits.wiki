@@ -1218,7 +1218,7 @@ For a merchant who uses LNbits to receive BTC payments through LN, this is very 
 Boltz also has an option to set up an automated swap triggered by a certain amount received. 
 For more explanation on Boltz see the Extensions section or [this Boltz link](https://medium.com/boltzhq/a-landmark-boltz-release-creating-lightning-channels-on-the-fly-%EF%B8%8F-94896854b681)
 
-A tip: Send your LN to a wallet that has the Boltz Extension installed. When the amount is reached, LNbits will automatically swap it and send it to your configured onchain wallet (e.g. a hardware wallet)
+A tip: Send your LN to a wallet that has the Boltz Extension installed. When the amount is reached, LNbits will automatically swap it and send it to your configured onchain wallet (e.g. a hardware wallet). You can also use the Scrub Extension to automatically forward e.g. your donation sats from different wallets to this wallet. This will automate the stacking of sats tremendously.
 
 </details>
 

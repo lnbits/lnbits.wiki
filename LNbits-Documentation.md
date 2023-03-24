@@ -1231,8 +1231,6 @@ Lets say you as a group get V4V tips to a common wallet, these payments can be s
 From there each could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, lnurlp, lnaddress or invoice-key) of each one of your group. 
 Also you could forward it with the Deezy or Boltz extension as btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this.
 
-Also Split allows you to forward based on tags not %. In this case PINs from e.g. your device (vending machine or such) can be used to forward based on sold products.
-
 IMPORTANT: 
 - If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments ! Split adds a comment as well as scrub in your transaction - and if it is not allowed the split/scrub will not take place.
 - Please notice that you should not split to 100% if you send to a wallet that is external (routing fees!). This applies for the split as well as for the scrubbing wallet !

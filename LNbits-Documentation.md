@@ -414,7 +414,7 @@ If you feel you want to be guided in doing this AND understand more about your L
 
 **One tip: Dont use this. Its is unnessecarily complicated to set up. Rather use the caddy version ☝️😅**
 
-We will refer to our domain as yourdomain.com, and for our LNbits subdomain I’ll refer to it as lnbits.yourdomain.com.
+We will refer to our domain as yourdomain.com, and for our LNbits subdomain we’ll refer to as lnbits.yourdomain.com.
 SSH onto your device and use your package manager to install the necessary packages.
 
 ```
@@ -425,10 +425,10 @@ sudo apt install nginx certbot
 
 DNS configuration
 
-Now we need to setup an A record pointing lnbits.yourdomain.com to your public machine IP and your Domain-Providers Interface.
+Now we need to set up an A record pointing lnbits.yourdomain.com to your public machine IP at your Domain-Provider´s Interface.
 If you’re not behind a VPN, ifconfig.me will show you your IP.
 
-If you run on dynDNS instead of having an opw fixed IP it’s also recommended that you setup a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it. Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method(or delegated your domain to one who does), feel free to use the following python script:
+If you run on dynDNS instead of having an own fixed IP it’s also recommended that you set up a DNS updater, so that your A record automatically updates to your latest IP in case your ISP changes it. Some providers have dedicated applications for this. Others utilise a single unique string URL that when hit, is updated with hitter’s IP. If you use a provider that employs this method (or delegated your domain to one who does), feel free to use the following python script:
 https://gitlab.com/Fragments-form-function/multi-scripts/-/blob/master/DNS-Script.py
 Download/copy it, place it on your server and follow its further instructions.
 

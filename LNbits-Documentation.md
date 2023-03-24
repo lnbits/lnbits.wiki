@@ -1224,10 +1224,11 @@ A tip: Send your LN to a wallet that has the Boltz Extension installed. When the
 
 <details><summary>Share / forward your funds to another ⚡️LN wallet</summary>
 If you are using one wallet for your shop but would like your funds to end up in another wallet you
-can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100% - fee-reserve of at least 1%.
+can forward those with the [scrub extension](https://github.com/lnbits/scrub) automatically by up to 100% - fee-reserve of at least 1% if you send to an external instance.
 
-This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets. From there you could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, lnurlp, lnaddress or invoice-key) of each one of your group. 
-Since those are internally handled the fee for splitting (not scrubbing) is mostly 0, so you can split (if fees not set different) to 100%.
+This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). 
+Lets say you as a group get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets. 
+From there each could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, lnurlp, lnaddress or invoice-key) of each one of your group. 
 Also you could forward it with the Deezy or Boltz extension as btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this.
 
 Also Split allows you to forward based on tags not %. In this case PINs from e.g. your device (vending machine or such) can be used to forward based on sold products.

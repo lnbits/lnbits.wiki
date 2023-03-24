@@ -1228,7 +1228,7 @@ can forward those with the [scrub extension](https://github.com/lnbits/scrub) au
 
 This is very powerful together with the [split extension](https://github.com/lnbits/splitpayments). 
 Lets say a group of waiters get V4V tips to a common wallet, these payments can be splitted immediately when they enter the wallet to separate wallets. 
-From there each could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, LNURLp, LNaddress or invoice-key) of each one of your group. 
+From there each could install the scrub extension and auto-forward it immediately to another wallet (wallet-id, LNURLp, LNaddress or invoice-key). 
 Also you could forward it with the Deezy or Boltz extension as onchain btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this one.
 
 IMPORTANT: 

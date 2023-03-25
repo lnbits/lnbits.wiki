@@ -20,6 +20,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LNURL PoS app](https://twitter.com/bitrequest/status/1566779663518662661) - LNURL point of sale app by [Bitrequest.io](https://bitrequest.io)
 - [Tatacoa](https://www.tatacoabitcoin.com/) - Custodian LN services in Colombia
 - [Lightning Checkout](https://lightningcheckout.eu) - A custodian LN payment processor using LNbits
+- [Business Bitcoin](https://business-bitcoin.de/news) - A LN payment processor using LNbits split feature to its merchants
 - [BTC Map](https://btcmap.org/) - Places where you can spend bitcoin, open street map
 - [Coinpages Map](coinpages.io/) - Places where you can spend bitcoin, website
 - [Bar & Catering](https://twitter.com/friecast/status/1633948169879863296?t=5N3Hm1WFhJnrtZ18k2DQtw&s=19) -  Bringing Bitcoin to a whole football stadion

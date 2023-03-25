@@ -22,6 +22,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Lightning Checkout](https://lightningcheckout.eu) - A custodian LN payment processor using LNbits
 - [BTC Map](https://btcmap.org/) - Places where you can spend bitcoin, open street map
 - [Coinpages Map](coinpages.io/) - Places where you can spend bitcoin, website
+- [Bar & Catering](https://twitter.com/friecast/status/1633948169879863296?t=5N3Hm1WFhJnrtZ18k2DQtw&s=19) -  Bringing Bitcoin to a whole football stadion
 
 ### Lightning Bots
 - [LightningTipBot](https://github.com/LightningTipBot/LightningTipBot) - A tip bot and Lightning wallet on Telegram

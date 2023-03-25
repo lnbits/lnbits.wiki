@@ -1323,6 +1323,7 @@ cd lnbits/mysuperplugin
 find . -type f -print0 | xargs -0 sed -i 's/example/mysuperplugin/g' # Change all occurrences of 'example' to your plugin name 'mysuperplugin'.
 ```
 
+- make sure your docker image is up to date
 - if you are on macOS and having difficulty with 'sed', consider `brew install gnu-sed` and use 'gsed':
 `find . -type f -print0 | xargs -0 gsed -i 's/example/mysuperplugin/g'`
 

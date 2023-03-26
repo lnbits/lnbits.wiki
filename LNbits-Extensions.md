@@ -13,7 +13,7 @@ The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It 
 On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it.
 When the AdminUI is opened we can move on.
 
-Demo video [how to install and activate a new extension](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md) or [read here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
+Demo video [how to install and activate a new extension](https://www.youtube.com/watch?v=98VYC99s770) or [read here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
 
 Each vetted extension gets a [video tutorial done from Ben](https://www.youtube.com/@lnbits9178/videos) when it is verified. By time being some may look different and might even have more features you will find described in detail in the repo of the extension. 
 Also there is an [in-depth video presentation of the most famous LNbits extensions](https://youtu.be/ZTjFalYeOlA).

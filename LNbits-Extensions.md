@@ -75,7 +75,7 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 - [Stream Alerts](https://github.com/lnbits/livestream) - Integrate Bitcoin Donations into your livestream alerts
 - [Strike Extension](https://github.com/lnbits/strike) - Forward all received payments to your Strike account
 - [Subdomains](https://github.com/lnbits/subdomains) - Sell subdomains
-- [TipJar Extension](https://github.com/lnbits/tipjar) - Accept tips in Bitcoin, with small messages attached
+- [TipJar Extension](https://github.com/lnbits/tipjar) - Accept tips in Bitcoin, with small messages attached (needs SatsPay Extension too)
 - [TPoS](https://github.com/lnbits/tpos) - Mobile ready point-of-sale terminal
 - [UserManager](https://github.com/lnbits/usermanager) - Make and manage users/wallets (useful if using LNbits in your software stack)
 - [LNURLw Withdraw](https://github.com/lnbits/withdraw) - Mint LNURL-withdraws (Pull payments links, faucets, etc)

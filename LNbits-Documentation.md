@@ -283,7 +283,7 @@ If you are more experienced go on with Additional Guides -> Clearnet after insta
 
 <details><summary>Activate AdminUI</summary>
 
-The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). From there on the settings from the database instead those of the .env file are used. If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it. When the AdminUI is opened we can move on.
+The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). **From there on the according settings from the database instead those of the .env file are used.** If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it. When the AdminUI is opened we can move on.
 First lets unterstand what each user can / not do.
 
 If you need a more detailed guide you can find it [here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
@@ -357,7 +357,7 @@ Please be aware to only install, what you are using, to keep all possible attack
 For the process after this [Calle](https://gist.github.com/callebtc) made a [tutorial on how to become the boss over your extensions in your instance again](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f)
 If you experience trouble and your window differs from the documented one try CTRL+F5 to update your browser-cache (yes, seriously!).
 
-If you want to install a bunch/all extensions you need to add this (not recommended!!)
+If you want to install a bunch/all extensions you need to add this (not recommended!!) to your env
 LNBITS_EXTENSIONS_DEFAULT_INSTALL="watchonly,satspay,streamalert,tipjar,lnticket,invoices,boltcards,paywall,subdomains,discordbot,bleskomat,jukebox,splitpayments,withdraw,example,tpos,smtp,livestream,ngrok,events,lndhub,lnurlpayout,diagonalley,copilot,lnurlpos,deezy,lnaddress,satsdice,offlineshop,lnurlp,usermanager,cashu,nostrnip5,gerty,scrub,hivemind,boltz,market,lnurldevice"
 
 Further info on this in the section [Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions)

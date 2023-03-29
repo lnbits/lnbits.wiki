@@ -206,25 +206,25 @@ mkdir data
 Now the image can be run:
 
 ```
-docker run --detach --publish 5000:5000 --name lnbits -e "LNBITS_BACKEND_WALLET_CLASS='FakeWallet'" --volume ${PWD}/.env:/app/.env --volume ${PWD}/data/:/app/data lnbits```
+docker run --detach --publish 5000:5000 --name lnbits -e "LNBITS_BACKEND_WALLET_CLASS='FakeWallet'" --volume ${PWD}/.env:/app/.env --volume ${PWD}/data/:/app/data lnbits
+```
 
 Finally you can access your lnbits on your machine at port 5000.
+
 </details>
 
 <details><summary>Update LNbits</summary>
 
-```
 cd lnbits
-# Stop LNbits with `ctrl + x`
+## Stop LNbits with `ctrl + x`
 git pull
-# Keep your poetry install up to date, this can be done with
+## Keep your poetry install up to date, this can be done with
 poetry self update
 poetry install --only main
-# or
+## or
 git checkout main && git pull && poetry install
-# Start LNbits with
+## Start LNbits with
 poetry run lnbits
-```
 
 </details>
 

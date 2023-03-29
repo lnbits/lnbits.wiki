@@ -215,6 +215,7 @@ Finally you can access your lnbits on your machine at port 5000.
 
 <details><summary>Update LNbits</summary>
 
+```
 cd lnbits
 ## Stop LNbits with `ctrl + x`
 git pull
@@ -225,6 +226,7 @@ poetry install --only main
 git checkout main && git pull && poetry install
 ## Start LNbits with
 poetry run lnbits
+```
 
 </details>
 
@@ -277,7 +279,7 @@ If your installed with SQLite and want to change that there is a migration scrip
 For everyone new to this, you will find a step-by-step guide for most options including getting your LNbits into Clearnet [here](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits).
 If you are more experienced go on with Additional Guides -> Clearnet after installation.
 
-***
+
 
 ### Additional guides
 

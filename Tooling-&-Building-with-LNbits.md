@@ -69,6 +69,23 @@ It allows:
 
 </details>
     
+<details><summary>POS-Terminal with NFC and a printer</summary>
+
+We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
+
+[AliExpress](https://www.alibaba.com/product-detail/Telpo-Android-11-smart-mobile-takeaway_1600249834480.html?spm=a2700.galleryofferlist.normal_offer.d_title.1dad2a9aIhKBVp&s=p)
+
+[Amazon](https://www.amazon.co.uk/HUIOP-Terminal-Handheld-Communication-Touchscreen/dp/B0BVLM8SHM)
+
+[Here you can see it in action](https://nitter.it/BitcoinBeachBR/status/1588256248369057792)
+
+
+<img width="254" alt="Bildschirm­foto 2023-03-31 um 20 01 36" src="https://user-images.githubusercontent.com/63317640/229195810-bffa8be6-af38-47bd-b417-46cac87a3a68.png">
+
+
+</details>
+
+
 <details><summary>Hardware Wallet- build your own, stack harder</summary>
 
 The hardwarewallet is a very cheap solution for builders. The projects´ [code and installation instructions for the LNbits hardware wallet can be found on github](https://github.com/lnbits/hardware-wallet).

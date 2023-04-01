@@ -8,7 +8,7 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 
 <details><summary>NOSTR Signing Device</summary>
 
-[This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html), but you can easily make it work with any ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/).
+[This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html). Install it onto your ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/).
 
 Data is sent to/from the Signing Device over webdev Serial, not the most secure data transmission method, but x1000 better than storing the privatekey on a computer. Clients could support sending to the device directly, but using is Nos2X is far more convenient.
 

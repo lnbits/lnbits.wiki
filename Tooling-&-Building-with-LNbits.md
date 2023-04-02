@@ -23,8 +23,6 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 Build your own lightning powered arcade console games machine using the LNbits bitcoinSwitch with [this kit from the LNbits shop or build your own](https://shop.lnbits.com/product/lnbits-arcade-console-games-machine-kit-with-bitcoin-lightning-payments).
 
-[Link to the Github Repo](https://github.com/lnbits/bitcoinSwitch)
-
 <img width="299" alt="Bildschirm­foto 2023-03-17 um 21 20 04" src="https://user-images.githubusercontent.com/63317640/226028256-511eb4b9-9790-4f2e-9995-a9253cbede11.png">
 
 
@@ -102,6 +100,8 @@ The hardwarewallet is a very cheap solution for builders. The projects´ [code a
 <details><summary>Bitcoin Switch - turn things on with bitcoin</summary>
 
 Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Ressources.
+
+[Link to the Github Repo](https://github.com/lnbits/bitcoinSwitch)
 
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
 

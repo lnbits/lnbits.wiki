@@ -126,9 +126,14 @@ A few links where you can buy such
 
 ## Resources
 
-* [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
-* [MakerBits](https://t.me/makerbits) - Telegram support group
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
+* [Bitcoin Switch Sketch from Hannes that supports multiple WiFis](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with Thonny)
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
-* [Building with NFC](https://plebtag.com/links/)
 * [Direct Download COM Port driver](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip)
+
+* [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
+* [Building with NFC](https://plebtag.com/links/)
+* [MakerBits](https://t.me/makerbits) - Telegram support group
+
+
+

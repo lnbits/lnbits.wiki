@@ -67,7 +67,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Praia Bitcoin - Brazil](https://nitter.it/BitcoinBeachBR/status/1588256248369057792) - Paying to NFC Terminals 
 - [Promo Bolt Ring](https://twitter.com/bitcoin_ring/status/1581966568631988224) - Explanation of the NFC Ring
 - [Using Bolt Ring - UK](https://nitter.it/BTCGandalf/status/1587071445435383817) - Paying food with NFC Ring
-- [NFC Brrr Machine](https://nfc-brrr.com/) - A website that help you to print multiple NFC cards in a batch (LNURLw)
+- [NFC Brrr Machine](https://nfc-brrr.com/) - Batchwise generating Paper Boltcards 
 - [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate LN voucher cards w/ and btc paper wallets in batch
 
 ### Offline POS - paying to POS Terminals

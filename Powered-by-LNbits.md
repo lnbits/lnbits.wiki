@@ -43,7 +43,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 ### Bitcoin Switch
 - [LED powered by Lightning](https://www.rebelmoney.art/day-1) - pay some sats to turn on a song and lights by Rebel Money
 - [Lightning Cats](https://lightningcats.org/) - Send sats to switch on things for cat
-- [Turn on a GP Lightning Skull :) ](https://twitter.com/Silexperience/status/1642298430813872137)
+- [GP Skull of Satoshi](https://twitter.com/Silexperience/status/1642298430813872137) - Turn on the Skull´s eyes with LN
 
 #### Cocktailtap 
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)

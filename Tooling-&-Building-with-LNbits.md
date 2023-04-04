@@ -127,7 +127,7 @@ A few links where you can buy such
 ## Resources
 
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
-* [Bitcoin Switch Sketch from Hannes that supports multiple WiFis](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with Thonny)
+* [Bitcoin Switch Sketch from Hannes that switches on LNURLw](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8).
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
 * [Direct Download COM Port driver](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip)
 

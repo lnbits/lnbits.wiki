@@ -17,6 +17,11 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 <img width="293" alt="Bildschirm­foto 2023-03-17 um 21 17 24" src="https://user-images.githubusercontent.com/63317640/226027224-08ef82c5-2003-410c-af48-3efe06b249a5.png">
 
+**IMPORTANT: **
+**- Only use certified DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp. **
+**- Make sure to not use a USB-Hub with other devices attached. This would lead to weird effects that are hard to debug (e.g. not starting or stopping).**
+**- Take care to not buy a flip-flop or low-level-trigger relay. They wont work.**  
+
 </details>
 
 <details><summary>Archade machine</summary>

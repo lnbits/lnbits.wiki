@@ -1013,6 +1013,8 @@ Done, you've just refill that LNbits account.
 
 ## Troubleshooting
 
+![photo_2023-04-08_14-36-13](https://user-images.githubusercontent.com/63317640/230721646-aad3a458-3cb0-4033-bccc-cfd8e32d0f78.png)
+
 <details><summary>Problems installing? Let´s try some common dependencies</summary>
 
 ```sh

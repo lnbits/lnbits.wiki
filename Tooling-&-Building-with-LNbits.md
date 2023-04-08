@@ -4,7 +4,8 @@ LNbits has all sorts of open APIs and tools to program and connect to a lot of d
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
 
-<img width="496" alt="Bildschirm­foto 2023-04-08 um 14 14 29" src="https://user-images.githubusercontent.com/63317640/230720491-33b52ecb-3d86-4d15-a903-219f0b7082d2.png">
+
+<img width="538" alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
 
 
 **IMPORTANT:**

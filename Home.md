@@ -15,10 +15,10 @@ Therefore, channel management is the domain of the Lightning node that is connec
 LNbits is packed with lots of tools to control and channel your funds, verify your transaction history.
 Line charts of spending habits and advanced export to csv + more to come. User types include
 
-1. Bitcoin or Lightning Network wallet owners who want to use LNbits as a front-end interface for their Lightning Network funds management and accounting. 
-2. Online merchants or service providers who want to accept Lightning Network payments and use LNbits to facilitate payment invoicing and tracking. 
-3. Developers who want to build Lightning Network applications that interact with the LNbits system through its API or plugin architecture. 
-4. Lightning Network node operators who use an LND or c-lightning node and want to integrate their node with the LNbits system for accounting purposes. 
+- Wallet owners who want to use LNbits as an interface for their funds management as well as its extra-features.
+- Online and offline merchants or service providers who want to accept Bitcoin onchain and Lightning Network payments.
+- Developers who want to build Lightning Network applications.
+- Node operators who want to integrate their node with the LNbits system for accounting purposes.
 
 
 Please visit the LNbits Wiki Pages on the right side panel (if you use a desktop browser) or click on the following links:

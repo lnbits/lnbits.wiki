@@ -38,6 +38,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Pay to Comment with Lightning](https://wordpress.org/plugins/wp-lightning-comments/) - Paywalled comment section on your website
 - [Bitcoin Lightning Publisher](https://wordpress.org/plugins/bitcoin-lightning-publisher/) -  A Paywall, Donation and Value 4 Value plugin to accept instant Bitcoin Lightning payments. [Demo](https://twitter.com/LNCheckout/status/1579047324260904960)
 
+### Gaming
+- [StackSats Game](https://www.youtube.com/watch?v=RpIwKoSdISw), spanish Video
+
 ## Hardware Projects
 
 ### Bitcoin Switch
@@ -79,5 +82,3 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Cheese Deli](https://twitter.com/DrShift3/status/1587067907556646912), Switzerland
 - [Bakery](https://twitter.com/lila82bw/status/1622443014642696192), Germany
 
-### Gaming
-- [StackSats Game](https://www.youtube.com/watch?v=RpIwKoSdISw), spanish Video

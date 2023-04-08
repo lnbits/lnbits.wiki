@@ -1288,10 +1288,12 @@ Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/l
 * [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 
 </details>
-
 ## Developing with LNbits
+
 Thanks for contributing :)
-If you need more help you can contact LNbits dev team on [Telegram group](https://t.me/lnbits).
+![proxy-image](https://user-images.githubusercontent.com/63317640/230721765-4a738783-e241-4f1b-9104-02f2bd0222f3.jpg)
+
+If you need help you can contact LNbits dev team on [Telegram group](https://t.me/lnbits).
 <details><summary>Testing</summary>
 This project has unit tests that help prevent regressions. Before you can run the tests, you must install a few dependencies:
 

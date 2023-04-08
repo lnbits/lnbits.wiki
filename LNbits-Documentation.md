@@ -341,7 +341,7 @@ Start LNbits in the terminal window
 ``` 
 $ poetry run lnbits 
 ```
-It will now show you the super user account:
+It will now show you the super user account in your log entries (!):
 
 `SUCCESS | ✔️ Access super user account at: https://127.0.0.1:5000/___wallet?usr=5711d7___..`
 The `/wallet?usr=..` is your super user account. You just have to append it to your normal LNbits web domain.

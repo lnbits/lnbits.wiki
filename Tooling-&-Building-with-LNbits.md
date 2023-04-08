@@ -8,7 +8,7 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 
 **IMPORTANT:**
 - Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp.
-- Make sure to not use a USB-Hub with other devices attached. This can lead to weird effects that are hard to debug (e.g. not starting or stopping).
+- Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
 - Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
 
 <details><summary>NOSTR Signing Device</summary>

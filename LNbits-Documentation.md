@@ -228,6 +228,13 @@ git checkout main && git pull && poetry install
 poetry run lnbits
 ```
 
+
+If you run Raspiblitz you might additionally need a
+``` 
+sudo systemctl restart lnbits
+```
+at the end, because it runs LNbits as a service.
+
 </details>
 
 <details><summary>Optional: Install with PostgreSQL database</summary>

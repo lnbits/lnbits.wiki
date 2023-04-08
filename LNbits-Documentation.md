@@ -1288,6 +1288,7 @@ Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/l
 * [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 
 </details>
+
 ## Developing with LNbits
 
 Thanks for contributing :)

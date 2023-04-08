@@ -15,7 +15,7 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 
 To realize esp projects with a MacOS you will need an **UART Bridge Driver** to write to the esp (see Ressources). If you have problems with the driver, you can find help for the bitcoinSwitch switch [here](https://eventhorizon.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
 Example LNPoS: 
-The hardware wallet or the Nostr signing device use the same TTGO ESP32 display. [That's why these use the same drivers](https://eventhorizont.xyz/lnpos/en/#3_Setting_up_the_LNPoS
+The hardware wallet or the Nostr signing device use the same TTGO ESP32 display. [That's why these use the same drivers](https://eventhorizont.xyz/lnpos/en/#3_Setting_up_the_LNPoS).
 
 
 <details><summary>NOSTR Signing Device</summary>

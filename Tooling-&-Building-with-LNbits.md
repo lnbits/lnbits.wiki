@@ -149,9 +149,10 @@ A few links where you can buy such
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
-* [MakerBits](https://t.me/makerbits) - Telegram support group
 
 # IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP!
+
+If you have checked this docu and your problem is not handled in the links given, come on over and let us help you in the [MakerBits](https://t.me/makerbits) Telegram support group.
 
 ![photo_2023-04-08_14-25-23](https://user-images.githubusercontent.com/63317640/230720965-32db310e-c008-43d1-a80a-da91272d0088.jpg)
 

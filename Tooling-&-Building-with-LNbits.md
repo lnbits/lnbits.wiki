@@ -33,7 +33,7 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 </details>
 
-<details><summary>Archade machine</summary>
+<details><summary>Arcade machine</summary>
 
 Build your own lightning powered arcade console games machine using the LNbits bitcoinSwitch with [this kit from the LNbits shop or build your own](https://shop.lnbits.com/product/lnbits-arcade-console-games-machine-kit-with-bitcoin-lightning-payments).
 

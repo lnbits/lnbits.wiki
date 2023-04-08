@@ -2,15 +2,16 @@
 
 LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
 
-For a few of these esp projects on a MacOS you will need an **UART Bridge Driver** to write to the esp (see Ressources). Make sure you are using CP210x version 11.1.0 and not 11.2.0. If you are using MacOS Big Sur or an Mac with M1 chip, you might encounter the issue A fatal error occurred: Failed to write to target RAM (result was 0107), this is related to the chipsest used by TTGO, you can find the correct driver and more info in this https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/issues/139#issuecomment-904390716
-For the LNpos and TTGO this also applies but you will need different drivers or in the case of Linux update your system, please see [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
-
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
 
 **IMPORTANT:**
 - Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp.
 - Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
 - Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
+
+For a few of these esp projects on a MacOS you will need an **UART Bridge Driver** to write to the esp (see Ressources). Make sure you are using CP210x version 11.1.0 and not 11.2.0. If you are using MacOS Big Sur or an Mac with M1 chip, you might encounter the issue A fatal error occurred: Failed to write to target RAM (result was 0107), this is related to the chipsest used by TTGO, you can find the correct driver and more info in this https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/issues/139#issuecomment-904390716
+For the LNpos and TTGO this also applies but you will need different drivers or in the case of Linux update your system, please see [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
+
 
 <details><summary>NOSTR Signing Device</summary>
 

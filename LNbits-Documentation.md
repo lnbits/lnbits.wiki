@@ -967,7 +967,7 @@ Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](
 <ul>
 <details><summary>Connecting over Tor</summary>
 
-If you want to keep your LN node behind Tor but still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](#basic-installation-procedures).
+If you want to keep your LN node behind Tor but still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#install-options).
 
 Add Tor service on that Linux machine so you could connect to your Tor only LN node.
 

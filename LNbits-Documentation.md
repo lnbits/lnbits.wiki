@@ -287,6 +287,15 @@ For everyone new to this, you will find a step-by-step guide for most options in
 If you are more experienced go on with Additional Guides -> Clearnet after installation.
 
 
+If you need ports or look for folders mentioned here that you cannot find please visit the dedicated channel of your implementation
+> Citadel: https://runcitadel.space
+> Umbrel: https://umbrel.com
+> BitcoinCore: https://bitcoincore.org
+> MyNode: https://mynodebtc.com
+> RoninDojo: https://ronindojo.io
+> RaspiBlitz: https://shop.fulmo.org/raspiblitz
+> RaspiBolt: https://raspibolt.org
+
 
 ### Additional guides
 

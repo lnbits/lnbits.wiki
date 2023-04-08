@@ -936,8 +936,10 @@ Also see this tutorial how to install [LNbits with LightningTipBot via vps](http
 </details>
 
 <details><summary>IBEX HUB</summary>
+
 Register [here](https://ibexpay.ibexmercado.com/onboard) then get your keys/tokens [there](https://ibexpay-api.readme.io/reference/getting-started-with-your-api), endpoint is https://ibexpay-api.ibexmercado.com. 
 More info see [IBEX API-Documentation](https://ibexpay-api.readme.io/reference/getting-started-with-your-api).
+
 </details>
 
 

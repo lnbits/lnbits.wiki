@@ -6,6 +6,11 @@ For a few of these projects on a MacOS you will need an UART Bridge Driver to wr
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
 
+**IMPORTANT: **
+**- Only use certified DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp. **
+**- Make sure to not use a USB-Hub with other devices attached. This would lead to weird effects that are hard to debug (e.g. not starting or stopping).**
+**- Take care to not buy a flip-flop or low-level-trigger relay. They wont work.**  
+
 <details><summary>NOSTR Signing Device</summary>
 
 [This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html). Install it onto your ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/).
@@ -16,11 +21,6 @@ Have a look at [this tweet](https://twitter.com/arcbtc/status/163535842278180864
 Data is sent to/from the Signing Device over webdev Serial, not the most secure data transmission method, but x1000 better than storing the privatekey on a computer. Clients could support sending to the device directly, but using is Nos2X is far more convenient.
 
 <img width="293" alt="Bildschirm­foto 2023-03-17 um 21 17 24" src="https://user-images.githubusercontent.com/63317640/226027224-08ef82c5-2003-410c-af48-3efe06b249a5.png">
-
-**IMPORTANT: **
-**- Only use certified DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp. **
-**- Make sure to not use a USB-Hub with other devices attached. This would lead to weird effects that are hard to debug (e.g. not starting or stopping).**
-**- Take care to not buy a flip-flop or low-level-trigger relay. They wont work.**  
 
 </details>
 

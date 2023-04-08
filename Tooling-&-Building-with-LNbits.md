@@ -10,7 +10,7 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 - Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
 
 To realize esp projects with a MacOS you will need an **UART Bridge Driver** to write to the esp (see Ressources). Make sure you are using CP210x version 11.1.0 and not 11.2.0. If you are using MacOS Big Sur or an Mac with M1 chip, you might encounter the issue A fatal error occurred: Failed to write to target RAM (result was 0107), this is related to the chipsest used by TTGO, you can find the correct driver and more info on this [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/issues/139#issuecomment-904390716).
-Please see more info on which version applies for a TTGO or LNPoS to work - or in case you use Linux which might needs a system update [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
+Please see more info on which version applies for a TTGO or LNPoS to work - or in case you use Linux which might need a system update [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
 
 
 <details><summary>NOSTR Signing Device</summary>

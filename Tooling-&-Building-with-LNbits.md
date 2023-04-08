@@ -149,8 +149,7 @@ A few links where you can buy such
 * [Building with NFC](https://plebtag.com/links/)
 * [MakerBits](https://t.me/makerbits) - Telegram support group
 
-# IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP, YOU GOT THIS !
+# IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP!
 
-![circuit_diagram](https://user-images.githubusercontent.com/63317640/230720612-5df6c0f3-f8d7-42a3-a655-81a039e206e9.png)
-
+![photo_2023-04-08_14-25-23](https://user-images.githubusercontent.com/63317640/230720965-32db310e-c008-43d1-a80a-da91272d0088.jpg)
 

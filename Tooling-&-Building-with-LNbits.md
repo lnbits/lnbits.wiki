@@ -146,7 +146,7 @@ A few links where you can buy such
 * [Direct Download COM Port driver](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip) - Version 11.1 because the newer one is not working!
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
-* [Building with NFC](https://plebtag.com/links/)
+* [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 * [MakerBits](https://t.me/makerbits) - Telegram support group
 
 # IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP!

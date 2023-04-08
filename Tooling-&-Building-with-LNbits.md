@@ -14,8 +14,9 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 - Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
 
 To realize esp projects with a MacOS you will need an **UART Bridge Driver** (see Ressources). If you have problems with the driver on Mac or Linux systems, you can find help for the bitcoinSwitch switch [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
-Example LNPoS: 
-The hardware wallet or the Nostr signing device use the same TTGO ESP32 display. [That's why these use the same drivers](https://ereignishorizont.xyz/lnpos/en/#3_Setting_up_the_LNPoS).
+
+The LNPoS, FOSSA as well as the hardware wallet and the Nostr signing device use the same TTGO ESP32 display. 
+[That's why these use the same drivers](https://ereignishorizont.xyz/lnpos/en/#3_Setting_up_the_LNPoS).
 
 
 <details><summary>NOSTR Signing Device</summary>

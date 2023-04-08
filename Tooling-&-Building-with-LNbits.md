@@ -71,7 +71,7 @@ Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackc
 
 </details>
   
-<details><summary>POS Terminal - an offline terminal for merchants</summary>
+<details><summary>LNPoS Terminal - an offline terminal for merchants</summary>
 
 The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
 It allows:
@@ -82,6 +82,7 @@ It allows:
 
 <img width="249" alt="Bildschirm­foto 2023-02-16 um 15 36 19" src="https://user-images.githubusercontent.com/63317640/219394448-6681c10d-2387-4b0f-b8db-d854b21ba28d.png">
 
+If you are using a T-Display you can [find a tutorial here](https://www.youtube.com/watch?v=rOmO3GhsPts&embeds_euri=https%3A%2F%2Ftwitter.com%2F&feature=emb_logo).
 
 </details>
     

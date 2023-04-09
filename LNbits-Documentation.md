@@ -1025,6 +1025,8 @@ Done, you've just refill that LNbits account.
 
 ## Troubleshooting
 
+<details><summary>Some common errors and solutions</summary>
+
 ![photo_2023-04-08_14-36-13](https://user-images.githubusercontent.com/63317640/230721646-aad3a458-3cb0-4033-bccc-cfd8e32d0f78.png)
 
 <details><summary>Problems installing? Let´s try some common dependencies</summary>
@@ -1220,6 +1222,8 @@ If your LNbits instance is Tor only, you also have to use theose apps with Tor a
 <details><summary>Error "unsupported hash type" when using a ypub in On-chain extension</summary>
 
 If your LNbits instance is using python 3.10 it could be affected by [this issue](https://stackoverflow.com/questions/72409563/unsupported-hash-type-ripemd160-with-hashlib-in-python). Edit the `openssl.cnf` like described in the stackoverflow answer and restart your LNbits.
+
+</details>
 
 </details>
 

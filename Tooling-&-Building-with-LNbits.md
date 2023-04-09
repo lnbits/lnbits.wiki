@@ -152,7 +152,7 @@ A few links where you can buy such
 
 # IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP!
 
-If you have checked this docu and your problem is not handled in the links given, come on over and let us help you in the [MakerBits](https://t.me/makerbits) Telegram support group.
+If you have checked this docu and your problem is not handled in the links given, come on over to the [MakerBits](https://t.me/makerbits) support group.
 
 ![photo_2023-04-08_14-25-23](https://user-images.githubusercontent.com/63317640/230720965-32db310e-c008-43d1-a80a-da91272d0088.jpg)
 

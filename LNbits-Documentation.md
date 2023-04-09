@@ -1314,6 +1314,7 @@ Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/l
 ## Developing with LNbits
 
 <details><summary>Thanks for contributing :)</summary>
+
 General help and a [list of services, libraries and development tools for LNURL can be found here](https://github.com/fiatjaf/lnurl-rfc#services).
 
 As a funding source take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to spin up a Lightning Network dev environment.

@@ -4,6 +4,8 @@
 
 ![image](https://user-images.githubusercontent.com/56997124/213812347-f0013506-70dc-4348-ad28-6c4a8c2b240e.png)
 
+
+
 ## LNbits is an accounting system
 
 LNbits is packed with lots of tools to control and channel your incoming and outgoing funds, connect your webstore or even devices like a hardwarewallet or an ATM that you have built yourself. User types include
@@ -15,12 +17,16 @@ LNbits is packed with lots of tools to control and channel your incoming and out
 
 All of those have different needs. We build LNbits in a modular way so that every user can use our features in a way that suits you best.
 
+***
+
 
 ## LNbits is a wallet manager
 LNbits is a free and open-source accounting system - not a node manager. Channel management is the domain of the Lightning node that is connected to LNbits as a funding source like LND or c-lightning. The Superuser or Admin Users in the LNbits system are responsible for managing the overall accessability and configuration of the accounting features and internal extensions. 
 
 LNbits acts as an interface between the user and the Lightning node, providing a simple, user-friendly way to manage and interact with the payment network.
 
+
+***
 
 
 ## LNbits is a demo platform
@@ -29,8 +35,14 @@ The demo can be found at https://legend.lnbits.com. Its fully functional and can
 Not only are we working on the servers often to test new features but also we would like to encourage you to run your own node and LNbits in a sovereign way. If you think running a node is too much asked for the moment you can connect LNbits to a custodian funding sservice in the cloud like Opennode, Luna or Votage or to the Lightning Tipbot on Telegram just to name some. 
 
 
+***
+
+
 ## List of supporting wallets 
 [Wallets that support LNURL](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)
+
+
+***
 
 
 Please visit the LNbits Wiki Pages on the right side panel (if you use a desktop browser) or click on the following links:

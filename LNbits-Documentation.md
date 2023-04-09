@@ -47,8 +47,10 @@ nano .env
 
 Go to [Funding sources](#funding-sources) to see which parameters you will have to set in the .env file.
 
-# If the secp256k1 build fails do 
+If the secp256k1 build fails do 
+```
 poetry add setuptools wheel
+```
 
 **Running the server**
 

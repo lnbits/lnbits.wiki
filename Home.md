@@ -6,19 +6,23 @@
 
 
 ## LNbits is a free and open-source lightning-network wallet manager
-LNbits is an accounting system rather than a node manager, and as such, the superuser or admin users do not have the ability to manage channels within the system.
-Channels are managed by the Lightning Network node, such as LND or c-lightning, that is connected to the LNbits system. LNbits acts as an interface between the user and the Lightning node, providing a simple, user-friendly way to manage and interact with the payment network.
-Therefore, channel management is the domain of the Lightning node that is connected to LNbits, not the LNbits system itself. Superuser or admin users in the LNbits system are responsible for managing the overall configuration of the system, such as user accounts, wallet settings, and plugins. 
+LNbits is an accounting system rather than a node manager. Channel management is the domain of the Lightning node that is connected to LNbits.
+Channels are managed by the Lightning Network node, such as LND or c-lightning, that is connected to the LNbits system as a so called funding source. The Superuser or Admin Users in the LNbits system are responsible for managing the overall accessability and configuration of the accounting features and internal extensions. 
+
+LNbits acts as an interface between the user and the Lightning node, providing a simple, user-friendly way to manage and interact with the payment network.
+
 
 
 ## LNbits is an accounting system
-LNbits is packed with lots of tools to control and channel your funds, verify your transaction history.
-Line charts of spending habits and advanced export to csv + more to come. User types include
+
+LNbits is packed with lots of tools to control and channel your incoming and outgoing funds, connect your webstore or even devices like a hardwarewallet or an ATM that you have built yourself. User types include
 
 - Wallet owners who want to use LNbits as an interface for their funds management as well as its extra-features.
 - Online and offline merchants or service providers who want to accept Bitcoin onchain and Lightning Network payments.
 - Developers who want to build Lightning Network applications.
 - Node operators who want to integrate their node with the LNbits system for accounting purposes.
+
+All of those have different needs. We build LNbits in a modular way so that every user can use our features in a way that suits you best.
 
 ## List of supporting wallets 
 [List of supporting wallets](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)

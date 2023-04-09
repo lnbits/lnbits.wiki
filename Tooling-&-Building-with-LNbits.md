@@ -6,16 +6,16 @@ Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are intere
 
 <img alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
 
-LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
-
 
 ***
 
 
 **IMPORTANT:**
-- Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp.
-- Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
-- Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
+
+* LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
+* Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp.
+* Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
+* Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
 
 To realize esp projects with a MacOS you will need an **UART Bridge Driver** (see Ressources). If you have problems with the driver on Mac or Linux systems, you can find help [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
 When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip) because the newer one is not working!

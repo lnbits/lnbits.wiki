@@ -488,7 +488,7 @@ The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It 
 First lets unterstand what each user can / not do.
 You will find the .env file in the lnbits/data folder of your installation (most bundle-nodes also).
 
-Please see the detailed guide from [Calle](https://gist.github.com/callebtc) [here](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
+Please see the detailed guide from [Calle](https://gist.github.com/callebtc) on how to activate the Admin UI and register your default extensions and allowed users [here](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
 
 ***
 **Super User**

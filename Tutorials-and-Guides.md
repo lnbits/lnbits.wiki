@@ -14,6 +14,10 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [How to install LNbits on Raspibolt](https://raspibolt.org/guide/bonus/lightning/lnbits.html) | Raspibolt page
 - [LNbits with LightningTipBot](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/) | full setup on a VPS
 
+
+***
+
+
 ## Video Tutorials
 - [In depth video presentation of all LNbits extensions](https://youtu.be/ZTjFalYeOlA) | Youtube demo
 - [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube demo

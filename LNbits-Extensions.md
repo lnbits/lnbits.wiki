@@ -7,6 +7,10 @@ Each extension is from now on pulled from its own repo when you install them exp
 
 Please note that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 
+
+***
+
+
 ## Install Extensions
 
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). From there on the settings from the database instead those of the .env file are used. If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. 
@@ -15,6 +19,8 @@ See [this guide to become admin and define who is allowed to add which extension
 When the AdminUI is opened we can move on. 
 
 **Please be aware that in some cases making use of the new features could mean that the QR of existing QR Codes will change (e.g. in LNURLdevices, LNURLp that especially is the case).**
+
+***
 
 ## Update Extensions
 
@@ -29,6 +35,8 @@ If you reopen the extension now from the left panel you will see the changes, th
 
 **Note that this should only be done to update to a newer version and not to an old one. **
 
+
+***
 
 ## Extensions new repo
 

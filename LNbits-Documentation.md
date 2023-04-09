@@ -10,7 +10,7 @@ Before you install LNbits make sure to have read and understood the following ge
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https). Start with the installation procedure and go on to the additional guides for help on how to https LNbits afterwards.
 
 
-## Install options
+## Install LNbits
 
 <details><summary>Installation procedures</summary>
 
@@ -296,6 +296,180 @@ If you need ports or look for folders mentioned here that you cannot find please
 - RaspiBolt: https://raspibolt.org
 
 </details>
+
+### Funding sources
+
+<details><summary>Have a look at the options</summary>
+
+LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
+
+Take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to rather spin up a Lightning Network dev environment.
+
+<details><summary>Which funding sources can I use for LNbits?</summary>
+LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
+It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can only then flow happily in both directions.
+
+A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file:
+<ul>
+<details><summary>CoreLightning</summary>
+CLN
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **CoreLightningWallet**
+- `CORELIGHTNING_RPC`: /file/path/lightning-rpc
+
+Spark (c-lightning)
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **SparkWallet**
+- `SPARK_URL`: http://10.147.17.230:9737/rpc
+- `SPARK_TOKEN`: secret_access_key
+
+</details>
+
+<details><summary>Lightning Network Daemon</summary>
+
+LND (REST)
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LndRestWallet**
+- `LND_REST_ENDPOINT`: http://10.147.17.230:8080/
+- `LND_REST_CERT`: /file/path/tls.cert
+- `LND_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+
+or
+
+- `LND_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+
+LND (gRPC)
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LndWallet**
+- `LND_GRPC_ENDPOINT`: ip_address
+- `LND_GRPC_PORT`: port
+- `LND_GRPC_CERT`: /file/path/tls.cert
+- `LND_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+
+You can also use an AES-encrypted macaroon (more info) instead by using
+
+- `LND_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+
+To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroon.py`.
+
+</details>
+
+<details><summary>LNbits (another LNbits instance)</summary>
+
+LNbits instance hosted on a cloud server or your own home server
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
+- `LNBITS_ENDPOINT`: https://lnbits.mydomain.com
+- `LNBITS_KEY`: my-lnbits-AdminKey
+
+LNbits Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
+- `LNBITS_ENDPOINT`: https://legend.lnbits.com
+- `LNBITS_KEY`: legend-lnbits-AdminKey
+
+</details>
+
+<details><summary>Lightning TipBot</summary>
+
+To connect your Lightning Tipbot you will need to set the following parameter
+- `LNBITS_BACKEND_WALLET_CLASS`: **LnTipsWallet**
+- `LNBITS_ENDPOINT`: https://ln.tips
+- `LNBITS_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
+
+Also see this tutorial how to install [LNbits with LightningTipBot via vps](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/)
+
+</details>
+
+<details><summary>IBEX HUB</summary>
+
+Register [here](https://ibexpay.ibexmercado.com/onboard) then get your keys/tokens from there, endpoint is https://ibexpay-api.ibexmercado.com. 
+More info see [IBEX API-Documentation](https://ibexpay-api.readme.io/reference/getting-started-with-your-api).
+
+</details>
+
+
+<details><summary>LNPay</summary>
+
+For the invoice listener to work you have a publicly accessible URL in your LNbits and have to set up a [LNPay webhook](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret given. The setting  `https://mylnbits/wallet/webhook` will be the endpoint url that gets notified about any payment.
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
+- `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
+- `LNPAY_API_KEY`: sak_apiKey
+- `LNPAY_WALLET_KEY`: waka_apiKey
+
+</details>
+
+<details><summary>OpenNode</summary>
+
+For the invoice to work, you need to have a publicly accessible URL in your LNbits. The webhook setting is optional.
+
+- `LNBITS_BACKEND_WALLET_CLASS`: **OpenNodeWallet**
+- `OPENNODE_API_ENDPOINT`: https://api.opennode.com/
+- `OPENNODE_KEY`: opennodeAdminApiKey
+
+</details>
+
+<details><summary>Cliche Wallet</summary>
+
+Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](https://github.com/nbd-wtf/cliche)
+
+- `CLICHE_ENDPOINT`: ws://127.0.0.1:12000
+
+</details>
+</ul>
+</details>
+
+<details><summary>Funding source only available via tor (e.g. Umbrel)</summary>
+
+<ul>
+<details><summary>Connecting over Tor</summary>
+
+If you want to keep your LN node behind Tor but still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#install-options).
+
+Add Tor service on that Linux machine so you could connect to your Tor only LN node.
+
+Once you installed LNbits you can use the funding source from your Tor only LN node using the .onion address. See the previous section how to configure in the .env file the funding sources.
+
+In this way you can manage the separate LNbits instance and change the funding source anytime against any other LN node.
+</details>
+
+<details><summary>Connecting over Tailscale</summary>
+
+For a more stable and faster connection with your Tor node, you can use also [Tailscale](https://tailscale.com/). This is a private VPN encrypted connection towards your node. Umbrel and other platforms already have included this app, easy to install.
+
+Once is installed, you will get a private IP like 10.10.1.x for your LN node. Same for your LNbits server.
+
+Now go to your LNbits .env file and edit it with your specific funding source, using that Tailscale IP as host.
+
+</details>
+</ul>
+</details>
+    
+<details><summary>Funding source is in a cloud</summary>
+
+This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. 
+
+Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
+
+</details>
+
+<details><summary>Special guide - how to topup an existing LNbits account</summary>
+
+If you want to add funds to an existing empty LNbits account or just want to refill it with funds from the same LN node linked to your Lnbits, now there's an option in the adminUI ("manage server") section.
+
+If you already activated the adminUI extension (see the previous section "[Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/#additional-guides)"), now you can login using the super user URI account not the regular user account URI.
+
+![lnbits-topup.jpg](https://i.postimg.cc/SNcCfW1h/lnbits-topup.jpg)
+
+Go to the "userManager" extension and look for the walletID you want to refill. Copy the ID.
+Then go to "Manage server" - click on "topup" button, paste the walletID and put the amount you want to refill.
+Keep in mind: DO NOT put more sats then your LN node have in its balance!
+Done, you've just refill that LNbits account.
+
+</details>
+
+</details>
+
 
 ### Additional guides
 
@@ -856,179 +1030,6 @@ If you have a Raspibolt node and want to add LNbits on it, here is a [step by st
 </details>
 
 ***
-
-### Funding sources
-
-<details><summary>Have a look at the options</summary>
-
-LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
-After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
-
-Take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to rather spin up a Lightning Network dev environment.
-
-<details><summary>Which funding sources can I use for LNbits?</summary>
-LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
-It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can only then flow happily in both directions.
-
-A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file:
-<ul>
-<details><summary>CoreLightning</summary>
-CLN
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **CoreLightningWallet**
-- `CORELIGHTNING_RPC`: /file/path/lightning-rpc
-
-Spark (c-lightning)
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **SparkWallet**
-- `SPARK_URL`: http://10.147.17.230:9737/rpc
-- `SPARK_TOKEN`: secret_access_key
-
-</details>
-
-<details><summary>Lightning Network Daemon</summary>
-
-LND (REST)
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **LndRestWallet**
-- `LND_REST_ENDPOINT`: http://10.147.17.230:8080/
-- `LND_REST_CERT`: /file/path/tls.cert
-- `LND_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
-
-or
-
-- `LND_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
-
-LND (gRPC)
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **LndWallet**
-- `LND_GRPC_ENDPOINT`: ip_address
-- `LND_GRPC_PORT`: port
-- `LND_GRPC_CERT`: /file/path/tls.cert
-- `LND_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
-
-You can also use an AES-encrypted macaroon (more info) instead by using
-
-- `LND_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
-
-To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroon.py`.
-
-</details>
-
-<details><summary>LNbits (another LNbits instance)</summary>
-
-LNbits instance hosted on a cloud server or your own home server
-- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
-- `LNBITS_ENDPOINT`: https://lnbits.mydomain.com
-- `LNBITS_KEY`: my-lnbits-AdminKey
-
-LNbits Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
-- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
-- `LNBITS_ENDPOINT`: https://legend.lnbits.com
-- `LNBITS_KEY`: legend-lnbits-AdminKey
-
-</details>
-
-<details><summary>Lightning TipBot</summary>
-
-To connect your Lightning Tipbot you will need to set the following parameter
-- `LNBITS_BACKEND_WALLET_CLASS`: **LnTipsWallet**
-- `LNBITS_ENDPOINT`: https://ln.tips
-- `LNBITS_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
-
-Also see this tutorial how to install [LNbits with LightningTipBot via vps](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/)
-
-</details>
-
-<details><summary>IBEX HUB</summary>
-
-Register [here](https://ibexpay.ibexmercado.com/onboard) then get your keys/tokens from there, endpoint is https://ibexpay-api.ibexmercado.com. 
-More info see [IBEX API-Documentation](https://ibexpay-api.readme.io/reference/getting-started-with-your-api).
-
-</details>
-
-
-<details><summary>LNPay</summary>
-
-For the invoice listener to work you have a publicly accessible URL in your LNbits and have to set up a [LNPay webhook](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret given. The setting  `https://mylnbits/wallet/webhook` will be the endpoint url that gets notified about any payment.
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
-- `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
-- `LNPAY_API_KEY`: sak_apiKey
-- `LNPAY_WALLET_KEY`: waka_apiKey
-
-</details>
-
-<details><summary>OpenNode</summary>
-
-For the invoice to work, you need to have a publicly accessible URL in your LNbits. The webhook setting is optional.
-
-- `LNBITS_BACKEND_WALLET_CLASS`: **OpenNodeWallet**
-- `OPENNODE_API_ENDPOINT`: https://api.opennode.com/
-- `OPENNODE_KEY`: opennodeAdminApiKey
-
-</details>
-
-<details><summary>Cliche Wallet</summary>
-
-Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](https://github.com/nbd-wtf/cliche)
-
-- `CLICHE_ENDPOINT`: ws://127.0.0.1:12000
-
-</details>
-</ul>
-</details>
-
-<details><summary>Funding source only available via tor (e.g. Umbrel)</summary>
-
-<ul>
-<details><summary>Connecting over Tor</summary>
-
-If you want to keep your LN node behind Tor but still want to have a LNbits instance on clearnet (https / domain), you can also install it on a separate machine with Linux OS, in the same LAN as your node or on a VPS remotely, following the normal [install instructions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#install-options).
-
-Add Tor service on that Linux machine so you could connect to your Tor only LN node.
-
-Once you installed LNbits you can use the funding source from your Tor only LN node using the .onion address. See the previous section how to configure in the .env file the funding sources.
-
-In this way you can manage the separate LNbits instance and change the funding source anytime against any other LN node.
-</details>
-
-<details><summary>Connecting over Tailscale</summary>
-
-For a more stable and faster connection with your Tor node, you can use also [Tailscale](https://tailscale.com/). This is a private VPN encrypted connection towards your node. Umbrel and other platforms already have included this app, easy to install.
-
-Once is installed, you will get a private IP like 10.10.1.x for your LN node. Same for your LNbits server.
-
-Now go to your LNbits .env file and edit it with your specific funding source, using that Tailscale IP as host.
-
-</details>
-</ul>
-</details>
-    
-<details><summary>Funding source is in a cloud</summary>
-
-This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. 
-
-Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
-
-</details>
-
-<details><summary>Special guide - how to topup an existing LNbits account</summary>
-
-If you want to add funds to an existing empty LNbits account or just want to refill it with funds from the same LN node linked to your Lnbits, now there's an option in the adminUI ("manage server") section.
-
-If you already activated the adminUI extension (see the previous section "[Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/#additional-guides)"), now you can login using the super user URI account not the regular user account URI.
-
-![lnbits-topup.jpg](https://i.postimg.cc/SNcCfW1h/lnbits-topup.jpg)
-
-Go to the "userManager" extension and look for the walletID you want to refill. Copy the ID.
-Then go to "Manage server" - click on "topup" button, paste the walletID and put the amount you want to refill.
-Keep in mind: DO NOT put more sats then your LN node have in its balance!
-Done, you've just refill that LNbits account.
-
-</details>
-
-</details>
 
 ## Troubleshooting
 

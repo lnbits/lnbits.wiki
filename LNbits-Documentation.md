@@ -1241,7 +1241,7 @@ If your LNbits instance is using python 3.10 it could be affected by [this issue
 
 ## Use cases of LNbits
 
-<details><summary>Merchant</summary>
+<details><summary>LNbits for merchants</summary>
 
 LNbits is a powerful solution for merchants, due to the easy setup with various extensions, that can be used for many scenarios.
 

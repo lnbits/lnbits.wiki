@@ -16,6 +16,7 @@ When the AdminUI is opened we can move on.
 
 Demo video [how to install and activate a new extension](https://www.youtube.com/watch?v=98VYC99s770) or [read here](https://github.com/lnbits/lnbits/blob/main/docs/guide/extension-install.md#install-new-extension).
 
+**Please be aware that in some cases making use of the new features on older entries in that extension could mean that the QR changes, that is bound to it (e.g. in LNURLdevices, LNURLp that especially is the case).**
 
 ## Update Extensions
 
@@ -30,7 +31,6 @@ If you reopen the extension now from the left panel you will see the changes, th
 
 **Note that this should only be done to update to a newer version and not to an old one. **
 
-**In some cases making use of the new features on older entries in that extension could mean that the QR changes, that is bound to it (e.g. in LNURLdevices, LNURLp that especially is the case).**
 
 ## Extensions new repo
 

@@ -70,7 +70,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Hotel Princess Stuttgart](https://twitter.com/PrincessPlo/status/1530199423644585985), Germany
 - [Bitcoin Conference Amsterdam](https://twitter.com/fulmolightning/status/1580156140742410241), The Netherlands
 
-### LNURL NFC Terminals, Cards, Rings & Vouchers
+### NFC Terminals, Cards, Rings & Vouchers
 - [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
 - [HCPP2021 Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge) - Enabling Lightning payments with NFC Badges
 - [Satoshi's Place - UK](https://twitter.com/blackcoffeebtc/status/1571171856123559936?s=19) - Paying with NFC to machines

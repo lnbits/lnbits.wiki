@@ -859,6 +859,8 @@ If you have a Raspibolt node and want to add LNbits on it, here is a [step by st
 
 ### Funding sources
 
+<details><summary>Have a look at the options</summary>
+
 LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
 After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 
@@ -1023,6 +1025,8 @@ Go to the "userManager" extension and look for the walletID you want to refill. 
 Then go to "Manage server" - click on "topup" button, paste the walletID and put the amount you want to refill.
 Keep in mind: DO NOT put more sats then your LN node have in its balance!
 Done, you've just refill that LNbits account.
+
+</details>
 
 </details>
 

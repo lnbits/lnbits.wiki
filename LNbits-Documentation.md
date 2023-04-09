@@ -1310,7 +1310,7 @@ As a funding source take a look at <a href="https://lightningpolar.com/">Polar</
 
 ![proxy-image](https://user-images.githubusercontent.com/63317640/230721765-4a738783-e241-4f1b-9104-02f2bd0222f3.jpg)
 
-If you need help you can contact LNbits dev team on [Telegram group](https://t.me/lnbits).
+If you need help you can contact the LNbits dev team via the LNbits [Telegram group](https://t.me/lnbits).
 <details><summary>Testing</summary>
 This project has unit tests that help prevent regressions. Before you can run the tests, you must install a few dependencies:
 

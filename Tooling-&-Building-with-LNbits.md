@@ -1,11 +1,16 @@
 ## Building hardware tools
 
-LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
+LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! 
+
+Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
 
 
-<img width="538" alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
+<img alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
+
+
+***
 
 
 **IMPORTANT:**
@@ -18,6 +23,10 @@ When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](h
 
 The LNPoS, FOSSA as well as the hardware wallet and the Nostr signing device use the same TTGO ESP32 display. 
 [That's why these use the same driver](https://ereignishorizont.xyz/lnpos/en/#3_Setting_up_the_LNPoS).
+
+
+
+***
 
 
 <details><summary>NOSTR Signing Device</summary>
@@ -141,6 +150,10 @@ A few links where you can buy such
 
 </details>
 
+
+***
+
+
 ## Resources
 
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
@@ -149,6 +162,10 @@ A few links where you can buy such
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
+
+
+***
+
 
 # IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP!
 

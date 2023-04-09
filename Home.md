@@ -24,7 +24,7 @@ LNbits is packed with lots of tools to control and channel your incoming and out
 All of those have different needs. We build LNbits in a modular way so that every user can use our features in a way that suits you best.
 
 ## List of supporting wallets 
-[List of supporting wallets](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)
+[Wallets that support LNURL](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)
 
 
 Please visit the LNbits Wiki Pages on the right side panel (if you use a desktop browser) or click on the following links:

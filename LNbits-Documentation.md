@@ -47,6 +47,9 @@ nano .env
 
 Go to [Funding sources](#funding-sources) to see which parameters you will have to set in the .env file.
 
+# If the secp256k1 build fails do 
+poetry add setuptools wheel
+
 **Running the server**
 
 ```sh
@@ -55,6 +58,9 @@ poetry run lnbits
 # adding --debug in the start-up command above to help your troubleshooting and generate a more verbose output
 # Note that you have to add the line DEBUG=true in your .env file, too. 
 ```
+
+**If your Poetry version is older than 1.2, for `poetry install`, ignore the `--only main` parameter.**
+
 
 </details>
 
@@ -209,32 +215,8 @@ docker run --detach --publish 5000:5000 --name lnbits -e "LNBITS_BACKEND_WALLET_
 ```
 
 Finally you can access your lnbits on your machine at port 5000.
-
 </details>
 
-<details><summary>Update LNbits</summary>
-
-```
-cd lnbits
-## Stop LNbits with `ctrl + x`
-git pull
-## Keep your poetry install up to date, this can be done with
-poetry self update
-poetry install --only main
-## or
-git checkout main && git pull && poetry install
-## Start LNbits with
-poetry run lnbits
-```
-
-
-If you run Raspiblitz you might additionally need a
-``` 
-sudo systemctl restart lnbits
-```
-at the end, because it runs LNbits as a service.
-
-</details>
 
 <details><summary>Optional: Install with PostgreSQL database</summary>
 
@@ -296,6 +278,23 @@ If you need ports or look for folders mentioned here that you cannot find please
 - RaspiBolt: https://raspibolt.org
 
 </details>
+
+<details><summary>Problems installing? Let´s try some common dependencies</summary>
+
+```sh
+sudo apt install pkg-config libffi-dev libpq-dev
+
+# Build essentials for debian/ubuntu
+sudo apt install python3.9-dev gcc build-essential
+
+# If you used venv
+./venv/bin/pip install setuptools wheel
+```
+
+Also you can search for your problem in the Troubleshooting section at the end of [this guide](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made. 
+
+</details>
+
 
 ### Funding sources
 
@@ -858,6 +857,30 @@ sudo systemctl start lnbits.service
 
 </details>
 
+<details><summary>Update LNbits</summary>
+
+```
+cd lnbits
+## Stop LNbits with `ctrl + x`
+git pull
+## Keep your poetry install up to date, this can be done with
+poetry self update
+poetry install --only main
+## or
+git checkout main && git pull && poetry install
+## Start LNbits with
+poetry run lnbits
+```
+
+
+If you run Raspiblitz you might additionally need a
+``` 
+sudo systemctl restart lnbits
+```
+at the end, because it runs LNbits as a service.
+
+</details>
+
 <details><summary>SQLite to PostgreSQL migration</summary>
 
 If you already have LNbits installed and running on an SQLite database we **highly** recommend to migrate to postgres if you are planning to run LNbits on scale.
@@ -1037,31 +1060,7 @@ If you have a Raspibolt node and want to add LNbits on it, here is a [step by st
 
 ![photo_2023-04-08_14-36-13](https://user-images.githubusercontent.com/63317640/230721646-aad3a458-3cb0-4033-bccc-cfd8e32d0f78.png)
 
-<details><summary>Problems installing? Let´s try some common dependencies</summary>
 
-```sh
-sudo apt install pkg-config libffi-dev libpq-dev
-
-# Build essentials for debian/ubuntu
-sudo apt install python3.9-dev gcc build-essential
-
-# If the secp256k1 build fails:
-# If you used poetry
-poetry add setuptools wheel
-
-# If you used venv
-./venv/bin/pip install setuptools wheel
-```
-
-Also you can search for your problem in the Troubleshooting section at the end of [this guide](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made. 
-
-</details>
-
-<details><summary>Error message on poetry install</summary>
-
-If your Poetry version is older than 1.2, for `poetry install`, ignore the `--only main` parameter.
-
-</details>
 
 <details><summary>Funding my LNbits wallet from my node doesn't work.</summary>
 

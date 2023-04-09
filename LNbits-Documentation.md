@@ -263,6 +263,12 @@ If your installed with SQLite and want to change that there is a migration scrip
 
 </details>
 
+<details><summary>How to install LNbits on Raspibolt machine</summary>
+
+If you have a Raspibolt node and want to add LNbits on it, here is a [step by step guide how to install and configure LNBits](https://raspibolt.org/guide/bonus/lightning/lnbits.html) on clearnet and make LNbits accessible via https.
+
+</details>
+
 
 For everyone new to this, you will find a step-by-step guide for most options including getting your LNbits into Clearnet [here](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits).
 If you are more experienced go on with Additional Guides -> Clearnet after installation.
@@ -1043,13 +1049,6 @@ Example:
 <details><summary>Backup and Restore of the database</summary>
 
 Please refer to [this very detailed guide about the backup & restore process](https://ereignishorizont.xyz/lnbits-server/en/#94_LNbits_-_Databases_Backup_Restore)
-</details>
-
-
-<details><summary>How to install LNbits on Raspibolt machine</summary>
-
-If you have a Raspibolt node and want to add LNbits on it, here is a [step by step guide how to install and configure LNBits](https://raspibolt.org/guide/bonus/lightning/lnbits.html) on clearnet and make LNbits accessible via https.
-
 </details>
 
 ***

@@ -6,7 +6,7 @@
 
 
 ## LNbits is a free and open-source lightning-network wallet manager
-LNbits is an accounting system rather than a node manager. Channel management is the domain of the Lightning node that is connected to LNbits.
+LNbits is an accounting system - no a node manager. Channel management is the domain of the Lightning node that is connected to LNbits.
 Channels are managed by the Lightning Network node, such as LND or c-lightning, that is connected to the LNbits system as a so called funding source. The Superuser or Admin Users in the LNbits system are responsible for managing the overall accessability and configuration of the accounting features and internal extensions. 
 
 LNbits acts as an interface between the user and the Lightning node, providing a simple, user-friendly way to manage and interact with the payment network.

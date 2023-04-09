@@ -4,10 +4,9 @@ LNbits has all sorts of open APIs and tools to program and connect to a lot of d
 
 Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
 
-LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
-
-
 <img alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
+
+LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
 
 
 ***

@@ -9,6 +9,8 @@ Before you install LNbits make sure to have read and understood the following ge
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https). Start with the installation procedure and go on to the additional guides for help on how to https LNbits afterwards.
 
+***
+
 
 ## Install LNbits
 
@@ -1235,6 +1237,8 @@ If your LNbits instance is using python 3.10 it could be affected by [this issue
 
 </details>
 
+***
+
 ## Use cases of LNbits
 
 <details><summary>Merchant</summary>
@@ -1312,6 +1316,8 @@ Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/l
 * [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 
 </details>
+
+***
 
 ## Developing with LNbits
 

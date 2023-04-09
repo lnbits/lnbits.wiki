@@ -11,7 +11,9 @@ LNbits works based on the LNURL protocol which requests are valid in two forms: 
 
 
 ## Install options
-### Installation procedures
+
+<details><summary>Installation procedures</summary>
+
 You can choose between the most common package managers like `poetry` and `nix`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.
@@ -293,6 +295,7 @@ If you need ports or look for folders mentioned here that you cannot find please
 - RaspiBlitz: https://shop.fulmo.org/raspiblitz
 - RaspiBolt: https://raspibolt.org
 
+</details>
 
 ### Additional guides
 

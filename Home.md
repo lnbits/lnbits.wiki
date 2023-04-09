@@ -20,6 +20,9 @@ Line charts of spending habits and advanced export to csv + more to come. User t
 - Developers who want to build Lightning Network applications.
 - Node operators who want to integrate their node with the LNbits system for accounting purposes.
 
+## List of supporting wallets 
+[List of supporting wallets](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)
+
 
 Please visit the LNbits Wiki Pages on the right side panel (if you use a desktop browser) or click on the following links:
 

@@ -1,5 +1,10 @@
 This is a list of all kind of projects and solutions that users and merchants came up with and that are using LNbits.
+
 See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) to build your own magic.
+
+
+***
+
 
 ## Software Projects
 
@@ -40,6 +45,10 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 
 ### Gaming
 - [StackSats Game](https://www.youtube.com/watch?v=RpIwKoSdISw), spanish Video
+
+
+***
+
 
 ## Hardware Projects
 

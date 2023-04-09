@@ -1171,18 +1171,17 @@ There are multiple ways to exchange sats from onchain btc to LN btc (resp. to LN
 
 <details><summary>A - Via an external swap service</summary>
 
-If the user do not have full acceess of your LNbits, is just an external user, can use swap services like [Boltz](https://boltz.exchange/), [FixedFloat](https://fixedfloat.com/), [DiamondHands](https://swap.diamondhands.technology/) or [ZigZag](https://zigzag.io/).
+Other users that dont have access to your LNb its can use a swap service like [Boltz](https://boltz.exchange/), [FixedFloat](https://fixedfloat.com/), [DiamondHands](https://swap.diamondhands.technology/) or [ZigZag](https://zigzag.io/).
+This is useful if you provide only LNURL/LN invoices from your LNbits instance, but a payer only has onchain sats so they will have to swap those sats first on their side. 
 
-This is useful if you provide only LNURL/LN invoices from your LNbits instance, but a payer only has onchain sats so they will have to the swap those sats first on their side.
-
-The procedure is simple: user sends onchain btc to the swap service and provides the LNURL / LN invoice from LNbits as destination of the swap.
+The procedure is simple: user sends onchain btc to the swap service and provides the LNURL / LN invoice from LNbits as destination of the swap. 
 
 </details>
-<details><summary>B - Using the Onchain LNbits extension</summary>
+<details><summary>B - Using the Onchain & Boltz LNbits extension</summary>
 
 Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. This leads to more space in your LN channels to be able to receive new fresh sats.
 
-**Procedure:**
+**Procedure for those without a bicoin hardware wallet:**
 
 * Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a safe place.
 * Go to wallet information and copy the xpub.

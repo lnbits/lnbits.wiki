@@ -161,6 +161,7 @@ A few links where you can buy such
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
+* [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller
 
 
 ***

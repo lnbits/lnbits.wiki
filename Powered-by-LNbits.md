@@ -16,6 +16,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [getbitcoin.org](https://www.getbitcoin.org/) - Human Rights Foundation website, bitcoin education
 - [LNbits Link](https://github.com/bitcoincoretech/lnbits-link) - Browser extension for LNbits
 - [LNBits JS API](https://github.com/MiguelMedeiros/lnbits-js) - Add LNBits API to your JS application
+- [LNBits Python API] (https://github.com/lightningames/pylnbits) -  asyncio/aiohttp python library for LNBits API
 - [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNbist server w/ CLI and API. 
 - [Satdress](https://github.com/fiatjaf/satdress) - Federated Lightning Address Server 
 - [Tunnel ⚡️ Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers 

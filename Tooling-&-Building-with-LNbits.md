@@ -158,6 +158,7 @@ A few links where you can buy such
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
 * [Bitcoin Switch sketch from Hannes that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
+* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424)
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more

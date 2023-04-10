@@ -82,7 +82,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Using Bolt Ring - UK](https://nitter.it/BTCGandalf/status/1587071445435383817) - Paying food with NFC Ring
 - [NFC Brrr Machine](https://nfc-brrr.com/) - Batchwise generating Paper Boltcards 
 - ([Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate LN voucher cards w/ and btc paper wallets in batch
-- [Boltcard Provisioning with an esp32 & PN532](https://youtu.be/Iiq4ua5mB2k) - Issue Boltcards with your own device
+- [Bolty - Boltcard Provisioning with an esp32 & PN532](https://youtu.be/Iiq4ua5mB2k) - Issue Boltcards with your own device
 
 ### Offline POS - paying to POS Terminals
 - [Mery Burger Station](https://twitter.com/friecast/status/1578457793035898882), Germany

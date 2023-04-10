@@ -161,6 +161,13 @@ Also you can do a device yourself (based on an esp32) that can write Boltcards.
 It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Ressources.
 
 </details>
+
+<details><ESP32 Miner ⛏️</summary>
+
+[Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) just got a thing 😅
+Expect to find a block within 1 Trillion Years 😂💫
+
+</details>
 ***
 
 

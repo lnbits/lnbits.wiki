@@ -311,7 +311,8 @@ Also you can search for your problem in the Troubleshooting section at the end o
 <details><summary>Have a look at the options</summary>
 
 LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
-After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory to ls -a
+You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 
 Take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to rather spin up a Lightning Network dev environment.
 
@@ -484,9 +485,11 @@ Done, you've just refill that LNbits account.
 
 <details><summary>Activate AdminUI</summary>
 
-The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). **From there on the according settings from the database instead those of the .env file are used.** If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it. When the AdminUI is opened we can move on.
+The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). **From there on the according settings from the database instead those of the .env file are used.** If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. 
+
+On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it. When the AdminUI is opened we can move on.
 First lets unterstand what each user can / not do.
-You will find the .env file in the lnbits/data folder of your installation (most bundle-nodes also).
+You will find the .env file in the lnbits/data folder of your installation (most bundle-nodes also) by extending the command to list files in your directory to ```ls -a```
 
 Please see the detailed guide from [Calle](https://gist.github.com/callebtc) on how to activate the Admin UI and register your default extensions and allowed users [here](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
 
@@ -524,7 +527,7 @@ By defining these users LNbits will no longer be useable by the public. Only def
 
 ```
 $ sudo systemctl stop lnbits.service
-$ cd ~/lnbits-legend
+$ cd ~/lnbits
 $ sudo nano .env
 ```
 -> set: `LNBITS_ADMIN_UI=true`

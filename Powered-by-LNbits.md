@@ -62,15 +62,14 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)
 
 #### Candles BeerTap
-- [Adopting Bitcoin Conference](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador
-- [Bitcoin Amsterdam](https://twitter.com/fulmolightning/status/1580156140742410241), The Netherlands
+- [Adopting Bitcoin 2021](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador 
+- [Adopting Bitcoin 2022](https://twitter.com/BenGWeeks/status/1592744604901998592), El Salvador 
 - [Bitcoin Amsterdam](https://twitter.com/CoinCornerMatt/status/1580172192981008387), The Netherlands
+- [Bitcoin Amsterdam](https://twitter.com/fulmolightning/status/1580156140742410241), The Netherlands
 - [Bitcoin Amsterdam](https://www.zdf.de/politik/auslandsjournal/221207-der-krypto-king-daniel-100.html), The Netherlands
 - [Bitcoin Bar Berlin](https://twitter.com/L0laL33tz/status/1456346866875052034), Germany
 - [BTC22 Innsbruck](https://twitter.com/n1ckler/status/1571183644047298560), Austria
 - [BTCEvent22 Mettmann](https://twitter.com/fulmolightning/status/1553327221686865920), Germany
-- [Adopting Bitcoin 2021](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador 
-- [Adopting Bitcoin 2022] (https://twitter.com/BenGWeeks/status/1592744604901998592), El Salvador 
 - [EMF hacker camp](https://twitter.com/arcbtc/status/1534490835143860225), UK
 - [Hotel Princess Stuttgart](https://twitter.com/PrincessPlo/status/1530199423644585985), Germany
 - [Hotel Princess Stuttgart](https://twitter.com/PrincessPlo/status/1530199423644585985), Germany

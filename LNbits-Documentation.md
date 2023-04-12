@@ -1099,19 +1099,24 @@ RequestHeader set "X-Forwarded-SSL" expr=%{HTTPS}
 
 </details>
 
-<details><summary>Message "https error" or network error" when scanning a LNbits QR</summary>
+<details><summary>"https error", network error" or others when scanning a QR</summary>
 
-Bad news, this is a routing error that might have quite a lot of reasons. Let´s try a few of the most possible problems and their solutions. First choose your setup:
+Bad news, this is a routing error that might have quite a lot of reasons. 
+First check the QR´s LNURL with the [Lightning Decoder](https://lightningdecoder.com/) if you can find anything weird in there.
+
+Let´s try a few of the most possible problems and their solutions. First choose your setup:
 
 <details><summary>LNbits is running via Tor only, you can't open it on a public domain like lnbits.yourdomain.com</summary>
 
 * Given that you want your setup to stay like this open your LNbits wallet using the .onion URI and create it again. In this way the QR is generated to be accessible via this .onion URI so via tor only. Do not generate that QR from a .local URI, because it will not be reachable via internet - only from within your home-LAN.
 * Open your LN wallet app that you used to scan that QR and this time by using tor (see wallet app settings). If the app doesn't offer tor, you can use Orbot (Android) instead. See section Installation-> Clearnet for detailed instructions.
 
+
+
 </details>
 <details><summary>LNbits is running via Tor only, you want to offer public LN services via https</summary>
 
-* For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
+* For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using [caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
 * You can also follow the Apache installation option, explained in the [LNbits installation manual](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides).
 * If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow [this extensive guide](https://github.com/TrezorHannes/vps-lnbits) with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.
 

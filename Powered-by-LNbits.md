@@ -53,12 +53,12 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 
 ## Hardware Projects
 
-### Bitcoin Switch
+### Bitcoin Switch 🎚️
 - [LED powered by Lightning](https://www.rebelmoney.art/day-1) - pay some sats to turn on a song and lights by Rebel Money
 - [Lightning Cats](https://lightningcats.org/) - Send sats to switch on food donations for cats
 - [GP Skull of Satoshi](https://twitter.com/Silexperience/status/1642298430813872137) - Turn on the Skull´s eyes with LN
 
-#### Cocktailtap 
+#### Cocktailtap 🍸
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)
 
 #### 🕯️ BeerTap 🍻 
@@ -77,7 +77,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Oslo Freedom Forum](https://twitter.com/stephanlivera/status/1529579038427209729), Norway
 - [TabConf Atlanta](https://twitter.com/satsie/status/1580974937749135360), USA
 
-### NFC Terminals, Cards, Rings & Vouchers
+### NFC Terminals, Cards, Rings & Vouchers 💳
 - [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
 - [HCPP2021 Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge) - Enabling Lightning payments with NFC Badges
 - [Satoshi's Place - UK](https://twitter.com/blackcoffeebtc/status/1571171856123559936?s=19) - Paying with NFC to machines
@@ -90,7 +90,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - ([Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate LN voucher cards w/ and btc paper wallets in batch
 - [Bolty - Boltcard Provisioning with an esp32 & PN532](https://youtu.be/Iiq4ua5mB2k) - Issue Boltcards with your own device
 
-### Offline POS - paying to POS Terminals
+### Offline POS - paying to POS Terminals 🔢
 - [Mery Burger Station](https://twitter.com/friecast/status/1578457793035898882), Germany
 - [BurgerTruck](https://twitter.com/friecast/status/1555983298240856068), Germany
 - [Barbershop](https://twitter.com/DrShift3/status/1585019957607542784), Germany

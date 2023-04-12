@@ -72,7 +72,6 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [BTCEvent22 Mettmann](https://twitter.com/fulmolightning/status/1553327221686865920), Germany
 - [EMF hacker camp](https://twitter.com/arcbtc/status/1534490835143860225), UK
 - [Hotel Princess Stuttgart](https://twitter.com/PrincessPlo/status/1530199423644585985), Germany
-- [Hotel Princess Stuttgart](https://twitter.com/PrincessPlo/status/1530199423644585985), Germany
 - [Lightning Hackday in Istanbul](https://twitter.com/arcbtc/status/1497188876288417796), Turkey
 - [Lightning Hackday Istanbul](https://twitter.com/arcbtc/status/1497188876288417796), Turkey
 - [Oslo Freedom Forum](https://twitter.com/stephanlivera/status/1529579038427209729), Norway

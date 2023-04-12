@@ -1102,7 +1102,7 @@ RequestHeader set "X-Forwarded-SSL" expr=%{HTTPS}
 <details><summary>"https error", network error" or others when scanning a QR</summary>
 
 Bad news, this is a routing error that might have quite a lot of reasons. 
-First check the QR´s LNURL with the [Lightning Decoder](https://lightningdecoder.com/) if you can find anything weird in there.
+First check the QR´s LNURL with the [Lightning Decoder](https://lightningdecoder.com/) if you can find something weird in there.
 
 Let´s try a few of the most possible problems and their solutions. First choose your setup:
 

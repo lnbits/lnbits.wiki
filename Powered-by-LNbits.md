@@ -61,7 +61,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 #### Cocktailtap 
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)
 
-#### Candles BeerTap
+#### 🕯️ BeerTap 🍻 
 - [Adopting Bitcoin 2021](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador 
 - [Adopting Bitcoin 2022](https://twitter.com/BenGWeeks/status/1592744604901998592), El Salvador 
 - [Bitcoin Amsterdam](https://twitter.com/CoinCornerMatt/status/1580172192981008387), The Netherlands

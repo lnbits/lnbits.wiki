@@ -463,18 +463,17 @@ Payments from your node to LNbits wallets can therefore not be configured in thi
 
 </details>
 
-<details><summary>Special guide - how to topup an existing LNbits account</summary>
+<details><summary>HOW TO topup an existing LNbits account</summary>
 
 If you want to add funds to an existing empty LNbits account or just want to refill it with funds from the same LN node linked to your Lnbits, now there's an option in the adminUI ("manage server") section.
 
-If you already activated the adminUI extension (see the previous section "[Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/#additional-guides)"), now you can login using the super user URI account not the regular user account URI.
+If you already activated the adminUI extension (see the previous section [Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/#additional-guides) or [this guide from Calle](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f), you can login using the super user URI account not the regular user account URI. Also make sure to have ``àllow-circular-rout=1" in the app section(!) of your lnd.conf.
 
 ![lnbits-topup.jpg](https://i.postimg.cc/SNcCfW1h/lnbits-topup.jpg)
 
 Go to the "userManager" extension and look for the walletID you want to refill. Copy the ID.
-Then go to "Manage server" - click on "topup" button, paste the walletID and put the amount you want to refill.
-Keep in mind: DO NOT put more sats then your LN node have in its balance!
-Done, you've just refill that LNbits account.
+Then go to "Manage server" - click on "topup" button, paste the walletID and put the amount you want to refill and press topup. 
+Enjoy!
 
 </details>
 

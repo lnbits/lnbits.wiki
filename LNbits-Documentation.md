@@ -527,7 +527,7 @@ By defining these users LNbits will no longer be useable by the public. Only def
 
 Hints:
 - You will find the .env file in the lnbits/data folder of your installation by extending the command to list files in your directory to ```ls -a```
-- On MyNode, Unbrel and Citadel the .env is named different and located here /apps/lnbits/docker-compose.yml
+- On MyNode, Umbrel and Citadel the .env is named different and located here /apps/lnbits/docker-compose.yml
 -  On MyNode you will find your logs in http://mynode.local/status.  If start up messages have scrolled off, then http://mynode.local/apps and Restart LNbits and you should be able to see the line stating the SuperUser URL. 
 
 

@@ -311,9 +311,9 @@ Also you can search for your problem in the Troubleshooting section at the end o
 <details><summary>Have a look at the options</summary>
 
 LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
-After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory to ls -a
-You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source and its correlating parameters. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory to ```ls -a```
 
+You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 Take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to rather spin up a Lightning Network dev environment.
 
 <details><summary>Which funding sources can I use for LNbits?</summary>

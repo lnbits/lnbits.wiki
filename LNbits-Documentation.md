@@ -487,9 +487,9 @@ Done, you've just refill that LNbits account.
 
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). **From there on the according settings from the database instead those of the .env file are used.** If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. 
 
-On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it. When the AdminUI is opened we can move on.
-First lets unterstand what each user can / not do.
-You will find the .env file in the lnbits/data folder of your installation (most bundle-nodes also) by extending the command to list files in your directory to ```ls -a```
+On restart of LNbits you will find the link to the superuser-AdminUI in your terminal resp. in your logs. Save if good and never share it. When the AdminUI is opened we can move on.
+
+First lfets unterstand what each user can / not do.
 
 Please see the detailed guide from [Calle](https://gist.github.com/callebtc) on how to activate the Admin UI and register your default extensions and allowed users [here](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
 
@@ -524,6 +524,12 @@ By defining these users LNbits will no longer be useable by the public. Only def
 
 ***
 **How to activate**
+
+Hints:
+- You will find the .env file in the lnbits/data folder of your installation by extending the command to list files in your directory to ```ls -a```
+- On MyNode, Unbrel and Citadel the .env is named different and located here /apps/lnbits/docker-compose.yml
+-  On MyNode you will find your logs in http://mynode.local/status.  If start up messages have scrolled off, then http://mynode.local/apps and Restart LNbits and you should be able to see the line stating the SuperUser URL. 
+
 
 ```
 $ sudo systemctl stop lnbits.service

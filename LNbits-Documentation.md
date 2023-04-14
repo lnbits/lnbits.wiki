@@ -577,7 +577,7 @@ Further info on this in the section [Extensions](https://github.com/lnbits/lnbit
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet.
 
-<details><summary>Reverse proxy with automatic https using Caddy (recommend)</summary>
+<details><summary>Reverse proxy for https or nip-05 using Caddy (recommend)</summary>
 
 Caddy is an open-source, HTTP/2-enabled web server that is designed to be simple, fast, and secure. It supports automatic HTTPS encryption, HTTP/2, and other modern web technologies out of the box, with minimal configuration required. Caddy is known for its user-friendly configuration syntax, which is designed to be easy to read and write. It also features a plugin system that allows users to extend its functionality with a wide variety of third-party plugins.
 
@@ -614,6 +614,21 @@ lnbits.yourdomain.com {
 Save and exit `CTRL + x`
 ```
 sudo caddy start
+```
+
+For the Nip05-extension change the Caddyfile to this
+
+```
+my.lnbits.instance {
+    reverse_proxy {your_lnbits} 
+}
+
+nip.5.domain {
+    route /.well-known/nostr.json {
+        rewrite * /nostrnip5/api/v1/domain/{domain_id}/nostr.json
+        reverse_proxy {your_lnbits} 
+    }
+}
 ```
 
 If you feel you want to be guided in doing this AND understand more about your LNbits and SSH in general please refer to the [step-by-step guide on LNbits over Caddy from Axel here](https://ereignishorizont.xyz/lnbits-server/en/)

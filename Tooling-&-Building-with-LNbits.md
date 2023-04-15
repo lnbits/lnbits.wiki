@@ -2,7 +2,7 @@
 
 LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! 
 
-Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you are interested in building or if you need help with a project - we got you!
+When you are new to building start with this [MakerBits presentation of Ben](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) about building gadgets based on LNbits. Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you need help with a project - we got you! 
 
 <img alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
 

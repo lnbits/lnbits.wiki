@@ -22,4 +22,4 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [LNbits YouTube](https://www.youtube.com/playlist?list=PLPj3KCksGbSYG0ciIQUWJru1dWstPHshe) - LNBits Youtube Channel
 - [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube demo
 - [Print custom tipcards with LNbits](https://youtu.be/c5EV9UNgVqk) | Youtube guide (german but easy to follow)
-- [How To Make A NFC Card & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial- [MakerBits YouTube](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) - Ben Arc Video Tutorials Gadgets based on LNbits
+- [How To Make A NFC Card & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial

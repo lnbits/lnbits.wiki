@@ -12,7 +12,6 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [Private Banks over the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 - [How to use LNbits Streamer Copilot](https://darthcoin.substack.com/p/lnbits-streamer-copilot) | Substack post
 - [LNbits with LightningTipBot](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/) | full setup on a VPS
-- [Print custom tipcards with LNbits](https://youtu.be/c5EV9UNgVqk) | Guide (german but easy to follow)
 - [Writing NFC Voucher and Boltcards](https://plebtag.com/write) | Guides and links for beginners and nerds
 
 ***
@@ -20,7 +19,7 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 
 ## Video Tutorials
 - [In depth video presentation of all LNbits extensions](https://youtu.be/ZTjFalYeOlA) | Youtube demo
+- [LNbits YouTube](https://www.youtube.com/playlist?list=PLPj3KCksGbSYG0ciIQUWJru1dWstPHshe) - LNBits Youtube Channel
 - [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube demo
-- [How To Make A NFC Card & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial
-- [LNbits YouTube](https://www.youtube.com/playlist?list=PLPj3KCksGbSYG0ciIQUWJru1dWstPHshe) - LNBits video series
-- [MakerBits YouTube](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) - Ben Arc Video Tutorials Gadgets based on LNbits
+- [Print custom tipcards with LNbits](https://youtu.be/c5EV9UNgVqk) | Youtube guide (german but easy to follow)
+- [How To Make A NFC Card & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial- [MakerBits YouTube](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) - Ben Arc Video Tutorials Gadgets based on LNbits

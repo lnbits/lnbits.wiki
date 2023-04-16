@@ -72,6 +72,8 @@ The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone
 
 <img width="238" alt="Bildschirm­foto 2023-01-22 um 01 54 44" src="https://user-images.githubusercontent.com/63317640/213895787-5e30628f-ee0f-4a9a-b96f-81b5a4fb3c05.png">
 
+It was originally made to use LNTXBOT (which does not exist anylonger) and nobody ever got how to adapt it to BTCpay. So heres a guide on [how to connect the Pocket ATM to a LNbits wallet 🧡 ](https://github.com/AxelHamburch/LightningATM/blob/doc_lnbits_funding/docs/guide/we_need_your_help.md)
+
 Big (FOSSA) ATM : 
 The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware that [the Fossa ATM uses another code base](https://github.com/lnbits/fossa/).
 Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackcoffeexbt/fossa/tree/feature/wt32-sc01-case/3DPrints)

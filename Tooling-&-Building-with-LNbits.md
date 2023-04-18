@@ -111,6 +111,9 @@ We cannot provide a guide for this atm but we can hand you links on where to buy
 <img width="254" alt="Bildschirm­foto 2023-03-31 um 20 01 36" src="https://user-images.githubusercontent.com/63317640/229195810-bffa8be6-af38-47bd-b417-46cac87a3a68.png">
 
 
+**VERY IMPORTANT **
+If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
+
 </details>
 
 

@@ -13,7 +13,7 @@ Please note that any other extension you find on the wild west of the internet m
 
 ## Install Extensions
 
-The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory to  ```ls -a```
+The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). You will find the .env file within your lnbits/ or lnbits/apps/data folder on by extending the command to list files in your directory to  ```ls -a```. On Citadel/Umbrel it is called docker-compose.yml.
 
 From there on the settings from the database instead those of the .env file are used. If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. 
 On restart of LNbits you will find the link to the superuser-AdminUI in your terminal. Save if good and never share it.

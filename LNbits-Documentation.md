@@ -1339,6 +1339,9 @@ Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/l
 * For bigger amounts the Boltcard-Extension should be used. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
 * [Set up your own Boltcard Hub Server](https://www.youtube.com/watch?v=Q5Iw7d6xVGA) to run your Boltcards
 
+**VERY IMPORTANT **
+Do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
+
 **Resources - NFC & LNbits**
 
 * [Coincorner Boltcard](https://www.boltcard.org)

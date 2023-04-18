@@ -1319,6 +1319,12 @@ LNURL-w are strings that represent a faucet-link to a wallet. By scanning it, ev
 * Voucher can as well be printed directly from LNbits. After you created it, click the "eye" next to the link. By pressing the printer-button you print the plain QR but you could as well integrate it into a nice tipping card or voucher template by choosing "Advanced voucher" -> "Use custom voucher design". We collected some designs as well as templates to make your own ones under [this LNbits voucher video-guide](https://youtu.be/c5EV9UNgVqk). You will be able to create and print as much voucher as you like with it. Happy orange pilling!
 * Note that your LNbits needs to be reachable in clearnet to offer vouchers to others.
 
+LNURL has a fallback scheme, so if scanned by a regular QR code reader it can default to a URL. LNbits exploits this to generate an instant wallet using the [LNURL-withdraw](https://github.com/btcontract/lnurl-rfc/blob/master/lnurl-withdraw.md).
+
+![68747470733a2f2f692e696d6775722e636f6d2f4350424b4849762e706e67](https://user-images.githubusercontent.com/63317640/232842916-7ad1b818-7de8-4423-b338-b4be268ead13.png)
+
+Using lnbits.com/?lightning="LNURL-withdraw" will trigger a withdraw that builds an LNbits wallet. Example use would be an ATM, which utilises LNURL, if the user scans the QR with a regular QR code scanner app, they will still be able to access the funds.
+
 </details>
 
 <details><summary>NFC Cards, Badges, Rings etc.</summary>

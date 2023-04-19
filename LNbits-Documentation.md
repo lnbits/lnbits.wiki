@@ -522,7 +522,7 @@ Enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user IDs.
 By defining these users LNbits will no longer be useable by the public. Only defined users and admins can then access the LNbits frontend.
 
 ***
-**How to activate**
+**How to activate manually**
 
 Hints:
 - You will find the .env file in the lnbits/data folder of your installation by extending the command to list files in your directory to ```ls -a```

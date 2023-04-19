@@ -482,7 +482,7 @@ Enjoy!
 
 ### Additional guides
 
-<details><summary>Activate AdminUI</summary>
+<details><summary>Activate AdminUI (aka Manage Server)</summary>
 
 The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). **From there on the according settings from the database instead those of the .env file are used.** If you want to return to those settings you can just set LNBITS_ADMIN_UI=false and restart LNbits to take the .env again. 
 

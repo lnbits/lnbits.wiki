@@ -92,6 +92,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Bolty - Boltcard Provisioning with an esp32 & PN532](https://youtu.be/Iiq4ua5mB2k) - Issue Boltcards with your own device
 
 ### Offline POS - paying to POS Terminals 🔢
+- [12 Plebs paying at a Spar Market](https://www.youtube.com/watch?v=S_T9a6oll4k), Arnhem, Netherlands
 - [BurgerTruck](https://twitter.com/friecast/status/1555983298240856068), Germany
 - [Barbershop](https://twitter.com/DrShift3/status/1585019957607542784), Germany
 - [Burger Station](https://twitter.com/Bblocker21/status/1582758428669145088), Germany

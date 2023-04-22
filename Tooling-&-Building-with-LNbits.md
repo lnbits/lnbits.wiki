@@ -191,7 +191,7 @@ Expect to find a block within 1 Trillion Years 😂💫
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
 
-* [Developing LNbits Software & Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits)
+* [Developing LNbits Software & Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits) - Contribute to LNbits development
 
 ***
 

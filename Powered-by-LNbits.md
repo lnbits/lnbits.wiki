@@ -100,5 +100,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Cheese Deli](https://twitter.com/DrShift3/status/1587067907556646912), Switzerland
 - [Bakery](https://twitter.com/lila82bw/status/1622443014642696192), Germany
 
+***
+
 [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides)
 

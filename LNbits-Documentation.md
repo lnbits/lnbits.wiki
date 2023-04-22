@@ -906,7 +906,7 @@ poetry run lnbits
 ```
 
 
-If you run Raspiblitz you might additionally need a
+If you run Raspiblitz or MyNode you might additionally need a
 ``` 
 sudo systemctl restart lnbits
 ```

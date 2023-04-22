@@ -183,12 +183,12 @@ Expect to find a block within 1 Trillion Years 😂💫
 
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
 * [Bitcoin Switch sketch from Hannes that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
-* [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
 * [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424)
-
-* [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
+
+* [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
+* [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
 
 * [Developing LNbits Software & Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits) - Contribute to LNbits development

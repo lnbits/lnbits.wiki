@@ -23,3 +23,9 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [How to SAFELY Use Your Lightning Node On-The-Go with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube demo
 - [Print custom tipcards with LNbits](https://youtu.be/c5EV9UNgVqk) | Youtube guide (german but easy to follow)
 - [How To Make A NFC Card & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial
+
+***
+
+[LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides)
+
+

@@ -189,7 +189,7 @@ Expect to find a block within 1 Trillion Years 😂💫
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
-* [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects)
+* [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects) - see what others did
 
 * [Developing LNbits software & extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits) - Contribute to LNbits development
 

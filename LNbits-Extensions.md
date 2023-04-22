@@ -39,7 +39,7 @@ Now lets install the new version of a given extension like extensively [describe
 
 If you reopen the extension now from the left panel you will see the changes, that came with the new version. 
 
-**Note that this should only be done to update to a newer version and not to an old one. **
+**Note that this should only be done to update to a newer version and not to an old one.  This could mean loss of data!**
 
 
 ***

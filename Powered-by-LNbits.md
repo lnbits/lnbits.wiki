@@ -58,6 +58,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Lightning Cats](https://lightningcats.org/) - Send sats to switch on food donations for cats
 - [GP Skull of Satoshi](https://twitter.com/Silexperience/status/1642298430813872137) - Turn on the Skull´s eyes with LN
 - [Feed the Shitcoin-Oskar]https://shitcoinoscar.com/ - Feed fishes with LN payments
+- [Plebtab Beertap Solutions](https://twitter.com/BitcoinNewsCom/status/1650205236961615873) - Adapter for 5l netal keks
 
 #### Cocktailtap 🍸
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)

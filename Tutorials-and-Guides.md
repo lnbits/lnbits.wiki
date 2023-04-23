@@ -13,6 +13,8 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [How to use LNbits Streamer Copilot](https://darthcoin.substack.com/p/lnbits-streamer-copilot) | Substack post
 - [LNbits with LightningTipBot](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/) | full setup on a VPS
 - [Writing NFC Voucher and Boltcards](https://plebtag.com/write) | Guides and links for beginners and nerds
+- [Start your NOSTR-Market with LNbits](https://darthcoin.substack.com/p/lnbits-nostr-market) | Substack post
+- [LNbits SaaS – A solution for schools projects and events](https://darthcoin.substack.com/p/lnbits-saas-a-solution-for-schools) | Substack post
 
 ***
 

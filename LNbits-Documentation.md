@@ -20,6 +20,13 @@ You can choose between the most common package managers like `poetry` and `nix`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using these instructions, please have a look at the [Troubleshooting](#troubleshooting) section.
 
+<details><summary>Option 0: LNbits SaaS (recommended)</summary>
+
+When you´re not into the technical stuff and neither want to host your funding source nor your lnbits yourself there is a [LNbits as Software-as-a-service](https://lnbits.com/#) you can use. It is basically like LNbits in a cloud but you can define the funding source (e.g. your Node, a LNbits wallet, the LNtipbot, fakewallet etc) and environmnent variables yourself - which mostly is not the case on other cloud-solutions.
+
+
+</details>
+
 <details><summary>Option 1: poetry (recommended)</summary>
 
 ```sh
@@ -460,6 +467,8 @@ Now go to your LNbits .env file and edit it with your specific funding source, u
 This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. 
 
 Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
+
+We do also run a SaaS LNbits cloud solution, see Installation options ☝️
 
 </details>
 

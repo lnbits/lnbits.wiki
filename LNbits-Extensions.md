@@ -7,7 +7,7 @@ Each extension is from now on pulled from its own repo when you install them exp
 
 Please note that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 
-To make use of all this we introduced a SuperUser, Admin-Users and plain Pleb accounts. We made a whole [chapter about the differences here](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). For those that like to activate them manually via CLI/Terminal this might be enough for you. All others please come back here once you understood those differences and you are ready to take off.
+To make use of all this we introduced a SuperUser, Admin-Users and plain Pleb accounts. We made a whole [chapter about the differences here](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). For those that like to activate them manually via CLI/Terminal this might be enough. All others please come back here once you understood those differences and you are ready to take off.
 
 ***
 

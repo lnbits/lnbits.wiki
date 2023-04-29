@@ -188,6 +188,7 @@ Expect to find a block within 1 Trillion Years 😂💫
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
+* [ESP32 Filesystem Uploader for Arduino](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/) - ESP32 contains a Serial Peripheral Interface Flash File System (SPIFFS)
 
 * [LNbits shop](https://shop.lnbits.com/) - DIY kits and readymade hardware gimmicks from the community
 * [Collection of hardware projects using LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#hardware-projects) - see what others did

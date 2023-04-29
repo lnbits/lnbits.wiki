@@ -23,7 +23,7 @@ When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](h
 The LNPoS, FOSSA as well as the hardware wallet and the Nostr signing device use the same TTGO ESP32 display. 
 [That's why these use the same driver](https://ereignishorizont.xyz/lnpos/en/#3_Setting_up_the_LNPoS).
 
-
+Though it is way more comfortable to use Platform.io (e.g. dependencies are installed automatically) we recommend using Arduino for everyone new to building.
 
 ***
 
@@ -154,14 +154,14 @@ A few links where you can buy such
 
 </details>
 
-<details><summary>Boltcard Provisioning Device</summary>
+<details><summary>Botly - a Boltcard Provisioning Device</summary>
 
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
 Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
 [Watch a video tutorial here](https://youtu.be/Iiq4ua5mB2k)
 
-[Github-Code can be found here](https://github.com/bitcoin-ring/Bolty).
+[Github-Code for Arduino can be found here](https://github.com/bitcoin-ring/Bolty) and [here for platform.io](https://github.com/bitcoin-ring/Bolty/tree/platformio). 
 
 It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Ressources.
 

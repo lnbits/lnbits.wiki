@@ -34,6 +34,7 @@ Though it is way more comfortable to use Platform.io (e.g. dependencies are inst
 For use with the horse browser extension https://github.com/fiatjaf/horse. The extension for Chrome can be downloaded [here](https://chrome.google.com/webstore/detail/horse/ogdjeglchjlenflecdcoonkngmmipcoe)
 
 Have a look at [this tweet](https://twitter.com/arcbtc/status/1635358422781808640) from Ben on how to set it up and use it.
+If you speak german also [this video](https://www.youtube.com/watch?v=pt31XJQuGIE&feature=youtu.be) might help you.
 
 Data is sent to/from the Signing Device over webdev Serial, not the most secure data transmission method, but x1000 better than storing the privatekey on a computer. Clients could support sending to the device directly, but using is Nos2X is far more convenient.
 

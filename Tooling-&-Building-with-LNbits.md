@@ -186,8 +186,8 @@ Expect to find a block within 1 Trillion Years 😂💫
 
 ## Resources
 
-* [Instructions from [Axel](twitter.com/axelhamburch/) for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
-* [Bitcoin Switch sketch from [Hannes](https://t.me/btc_hans) that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version, flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
+* [Instructions for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN from [Axel](twitter.com/axelhamburch/) 
+* [Bitcoin Switch sketch from that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version from [Hannes](https://t.me/btc_hans), flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
 * [Beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) - NFC capable from [Hannes](https://t.me/btc_hans), used for the Perfect Draft 
 * [Beertap on a raspberry pi](https://github.com/satoshiradio/beertap/pulls) - NFC capable from Satoshi Radio
 * [Beertap on an esp32](https://codeberg.org/btchans/LN-Beertap) - no NFC, in Micropython from [Hannes](https://t.me/btc_hans)

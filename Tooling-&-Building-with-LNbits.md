@@ -13,7 +13,7 @@ When you are new to building start with this [MakerBits presentations from Ben A
 **IMPORTANT:**
 
 * LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https).
-* Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp.
+* Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp. You wouldnt be the first if the cable that came with the esp is a power-only one 😅
 * Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
 * Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
 

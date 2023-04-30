@@ -194,7 +194,7 @@ Expect to find a block within 1 Trillion Years 😂💫
 * [Beertap on an esp32](https://codeberg.org/btchans/LN-Beertap) - no NFC, in Micropython from [Hannes](https://t.me/btc_hans)
 * [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - no NFC, Base Code for a Beertap from [Hero](https://t.me/Herovk)
 * [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - no NFC, [PlebTab](https://plebtap.de/) Beertap Code
-* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard
+* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard (BUGGY, the esp32 and NTAG424/Boltcard are no good friends)
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more

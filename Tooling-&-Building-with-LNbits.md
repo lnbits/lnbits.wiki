@@ -133,10 +133,13 @@ Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandit
 
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
 
-Some notes on the beertap that should have NFC: 
-Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) from Hannes or [this code](https://github.com/satoshiradio/beertap/pulls) from Satoshi Radio instead, if you would like to support this payment method as well. It not only offers a display but has some libraries ready for extended NFC support. For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
+Some notes on the beertap: 
+Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) from [Hannes](https://t.me/btc_hans). He also made [one without NFC](https://codeberg.org/btchans/LN-Beertap) that was used for the PerfectDraft Keg-Kit.
+Also there is [this code](https://github.com/satoshiradio/beertap/pulls) from Satoshi Radio, that also supports NFC. 
 
-HINT: In the ressources you will also find a (micropython version of a) bitcoin switch that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
+For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
+
+HINT: In the ressources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
 
 </details>
     

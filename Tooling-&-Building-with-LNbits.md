@@ -134,8 +134,7 @@ Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandit
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
 
 Some notes on the beertap: 
-Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) from [Hannes](https://t.me/btc_hans). He also made [one without NFC](https://codeberg.org/btchans/LN-Beertap) that was used for the PerfectDraft Keg-Kit.
-Also there is [this code](https://github.com/satoshiradio/beertap/pulls) from Satoshi Radio, that also supports NFC. 
+Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi.
 
 For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
 
@@ -189,8 +188,11 @@ Expect to find a block within 1 Trillion Years 😂💫
 
 * [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
 * [Bitcoin Switch sketch from Hannes that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
-* [Beertap Code from Hero](https://github.com/pieterjm/BliksemBier/) - Base Code for a Beertap
+* [Beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) - NFC and Boltcard capable from [Hannes](https://t.me/btc_hans), used for the Perfect Draft 
+* [Beertap on a raspberry pi](https://codeberg.org/btchans/LN-Beertap) - no NFC from [Hannes](https://t.me/btc_hans)
+* [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - Base Code for a Beertap from Hero
 * [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - PlebTab Beertap Code
+* [Beertap on a raspberry pi](https://github.com/satoshiradio/beertap/pulls) - NFC cabable from Satoshi Radio
 * [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr

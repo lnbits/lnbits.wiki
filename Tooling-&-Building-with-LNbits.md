@@ -186,7 +186,7 @@ Expect to find a block within 1 Trillion Years 😂💫
 * [Bitcoin Switch sketch from Hannes that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
 * [Beertap Code from Hero](https://github.com/pieterjm/BliksemBier/) - Base Code for a Beertap
 * [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - PlebTab Beertap Code
-* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424)
+* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more

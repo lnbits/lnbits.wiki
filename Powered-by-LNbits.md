@@ -93,6 +93,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate LN voucher cards w/ and btc paper wallets in batch
 - [Bolty - Boltcard Provisioning with an esp32 & PN532](https://youtu.be/Iiq4ua5mB2k) - Issue Boltcards with your own device
 
+### Nostr Signing Device
+- [German Video](https://www.youtube.com/watch?v=pt31XJQuGIE&feature=youtu.be) - LNbits Nostr Signing Device. See more in Tooling Section
+
 ### Offline POS - paying to POS Terminals 🔢
 - [12 Plebs paying at a Spar Market](https://www.youtube.com/watch?v=S_T9a6oll4k), Arnhem, Netherlands
 - [BurgerTruck](https://twitter.com/friecast/status/1555983298240856068), Germany

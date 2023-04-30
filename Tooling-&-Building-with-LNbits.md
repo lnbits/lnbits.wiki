@@ -186,13 +186,13 @@ Expect to find a block within 1 Trillion Years 😂💫
 
 ## Resources
 
-* [Instructions from Axel for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
-* [Bitcoin Switch sketch from Hannes that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version (flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
+* [Instructions from [Axel](twitter.com/axelhamburch/) for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN
+* [Bitcoin Switch sketch from [Hannes](https://t.me/btc_hans) that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version, flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
 * [Beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) - NFC capable from [Hannes](https://t.me/btc_hans), used for the Perfect Draft 
 * [Beertap on a raspberry pi](https://github.com/satoshiradio/beertap/pulls) - NFC capable from Satoshi Radio
 * [Beertap on an esp32](https://codeberg.org/btchans/LN-Beertap) - no NFC, in Micropython from [Hannes](https://t.me/btc_hans)
-* [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - Base Code for a Beertap from Hero
-* [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - PlebTab Beertap Code
+* [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - Base Code for a Beertap from [Hero](https://t.me/Herovk)
+* [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - [PlebTab](https://plebtap.de/) Beertap Code
 * [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr

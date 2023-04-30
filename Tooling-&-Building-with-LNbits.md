@@ -173,6 +173,8 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
 and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
 
+[Be creative with the casing](https://twitter.com/BitMaker_/status/1652685642768302080) :) 
+
 Expect to find a block within 1 Trillion Years 😂💫
 
 </details>

@@ -1318,8 +1318,6 @@ IMPORTANT:
 
 See this guide for a long description on how [Lightning Prisms](https://bitkarrot.substack.com/p/lightning-prisms-with-lnbits) work.
 
-<img width="756" alt="Bildschirm­foto 2023-03-23 um 20 32 50" src="https://user-images.githubusercontent.com/63317640/227381820-fd14d9cd-b086-4149-95de-38d0626e4996.png">
-
 </details>
 
 <details><summary>Voucher</summary>

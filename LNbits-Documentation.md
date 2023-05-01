@@ -1308,8 +1308,8 @@ Lets say a group of waiters get V4V tips to a common wallet, these payments can 
 Also you could forward it with the Deezy or Boltz extension as onchain btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this one. Boltz even lets you set a threshold, when this swap is done.
 
 IMPORTANT: 
-- If you split to a LNURLp or LNaddress through the LNURLp extension make sure you allow comments ! Split&Scrub add a comment in your transaction - and if it is not allowed, the split/scrub will not take place.
-- Make sure the LNURLp / LNaddress you pay to has its min-Sats very low (1 sat)
+- If you split to a LNURLp or LNaddress through the LNURLp extension make sure your receipients allow comments ! Split&Scrub add a comment in your transaction - and if it is not allowed, the split/scrub will not take place.
+- Make sure the LNURLp / LNaddress of the receipient has its min-Sats very low (1 sat)
 - Yes, there is fees! Please notice that you should not split up to 100% if you send to a wallet that is external (leave 1-2% reserve for routing fees!). 
 
 See this guide for a long description on how [Lightning Prisms](https://bitkarrot.substack.com/p/lightning-prisms-with-lnbits) work.

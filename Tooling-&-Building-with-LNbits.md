@@ -28,7 +28,7 @@ Though it is way more comfortable to use Platform.io (e.g. dependencies are inst
 ***
 
 
-<details><summary>NOSTR Signing Device</summary>
+## <details><summary>NOSTR Signing Device</summary>
 
 [This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html). Install it onto your ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/).
 For use with the horse browser extension https://github.com/fiatjaf/horse. The extension for Chrome can be downloaded [here](https://chrome.google.com/webstore/detail/horse/ogdjeglchjlenflecdcoonkngmmipcoe)
@@ -42,7 +42,7 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 </details>
 
-<details><summary>Arcade machine</summary>
+## <details><summary>Arcade machine</summary>
 
 Build your own lightning powered arcade console games machine using the LNbits bitcoinSwitch with [this kit from the LNbits shop or build your own](https://shop.lnbits.com/product/lnbits-arcade-console-games-machine-kit-with-bitcoin-lightning-payments).
 
@@ -51,7 +51,7 @@ Build your own lightning powered arcade console games machine using the LNbits b
 
 </details>
 
-<details><summary>Gerty - your personal bitcoin assistant</summary>
+## <details><summary>Gerty - your personal bitcoin assistant</summary>
 
 Gerty will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
 Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.
@@ -62,7 +62,7 @@ You can get the kit [from the LNbits shop or build your own](https://shop.lnbits
 </details>
 
 
-<details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
+## <details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
 
 The ATM has two versions, one for coins only and one for coins + papershitcoins. 
 
@@ -98,7 +98,7 @@ If you are using a T-Display you can [find a tutorial here](https://www.youtube.
 
 </details>
     
-<details><summary>POS-Terminal with NFC and a printer</summary>
+## <details><summary>POS-Terminal with NFC and a printer</summary>
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
 
@@ -118,7 +118,7 @@ If you set up a boltcard for this do not, we repeat, do NOT delete your card/.js
 </details>
 
 
-<details><summary>Hardware Wallet- build your own, stack harder</summary>
+## <details><summary>Hardware Wallet- build your own, stack harder</summary>
 
 The hardwarewallet is a very cheap solution for builders. The projects´ [code and installation instructions for the LNbits hardware wallet can be found on github](https://github.com/lnbits/hardware-wallet).
 
@@ -126,7 +126,7 @@ The hardwarewallet is a very cheap solution for builders. The projects´ [code a
 
 </details>
     
-<details><summary>Bitcoin Switch - turn things on with bitcoin</summary>
+## <details><summary>Bitcoin Switch - turn things on with bitcoin</summary>
 
 Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Ressources.
 
@@ -143,7 +143,7 @@ HINT: In the ressources you will also find a (micropython version of a) bitcoin 
 
 </details>
     
-<details><summary>Vending machine (offline)</summary>
+## <details><summary>Vending machine (offline)</summary>
 
 This code works similar to the LNpos. Note that the [setup-video for the vending machine](https://www.youtube.com/watch?v=Fg0UuuzsYXc&t=762s) misses the new way of installing it via the new LNURL device extension. The [vending machine project code resides on github](https://github.com/arcbtc/LNURLVend).
 
@@ -157,7 +157,7 @@ A few links where you can buy such
 
 </details>
 
-<details><summary>Botly - a Boltcard Provisioning Device</summary>
+## <details><summary>Botly - a Boltcard Provisioning Device</summary>
 
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
 Also you can do a device yourself (based on an esp32) that can write Boltcards.
@@ -170,7 +170,7 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 
 </details>
 
-<details><summary>ESP32 Miner aka Nerdminer ⛏️</summary>
+## <details><summary>ESP32 Miner aka Nerdminer ⛏️</summary>
 
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)

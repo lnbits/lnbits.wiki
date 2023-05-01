@@ -28,7 +28,7 @@ Though it is way more comfortable to use Platform.io (e.g. dependencies are inst
 ***
 
 
-## <details><summary>NOSTR Signing Device</summary>
+## NOSTR Signing Device
 
 [This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html). Install it onto your ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/).
 For use with the horse browser extension https://github.com/fiatjaf/horse. The extension for Chrome can be downloaded [here](https://chrome.google.com/webstore/detail/horse/ogdjeglchjlenflecdcoonkngmmipcoe)
@@ -40,18 +40,18 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 <img width="293" alt="Bildschirm­foto 2023-03-17 um 21 17 24" src="https://user-images.githubusercontent.com/63317640/226027224-08ef82c5-2003-410c-af48-3efe06b249a5.png">
 
-</details>
 
-## <details><summary>Arcade machine</summary>
+
+## Arcade machine
 
 Build your own lightning powered arcade console games machine using the LNbits bitcoinSwitch with [this kit from the LNbits shop or build your own](https://shop.lnbits.com/product/lnbits-arcade-console-games-machine-kit-with-bitcoin-lightning-payments).
 
 <img width="299" alt="Bildschirm­foto 2023-03-17 um 21 20 04" src="https://user-images.githubusercontent.com/63317640/226028256-511eb4b9-9790-4f2e-9995-a9253cbede11.png">
 
 
-</details>
 
-## <details><summary>Gerty - your personal bitcoin assistant</summary>
+
+## Gerty - your personal bitcoin assistant
 
 Gerty will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
 Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.
@@ -59,10 +59,9 @@ You can get the kit [from the LNbits shop or build your own](https://shop.lnbits
 
 <img width="495" alt="Bildschirm­foto 2023-03-17 um 21 30 23" src="https://user-images.githubusercontent.com/63317640/226032862-677c3d95-60e0-493b-9c0e-622f03aaf613.png">
 
-</details>
 
 
-## <details><summary>ATM - deposit and withdraw in your shop or at your meetup</summary>
+## ATM - deposit and withdraw in your shop or meetup
 
 The ATM has two versions, one for coins only and one for coins + papershitcoins. 
 
@@ -81,9 +80,9 @@ Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackc
 
 <img width="345" alt="Bildschirm­foto 2023-01-22 um 02 43 37" src="https://user-images.githubusercontent.com/63317640/213896938-610fe4d8-1af1-45e7-845d-ca9084b426ae.png">
 
-</details>
+
   
-<details><summary>LNPoS Terminal - an offline terminal for merchants</summary>
+## LNPoS Terminal - an offline terminal for merchants
 
 The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
 It allows:
@@ -96,9 +95,9 @@ It allows:
 
 If you are using a T-Display you can [find a tutorial here](https://www.youtube.com/watch?v=rOmO3GhsPts&embeds_euri=https%3A%2F%2Ftwitter.com%2F&feature=emb_logo).
 
-</details>
+
     
-## <details><summary>POS-Terminal with NFC and a printer</summary>
+## POS-Terminal with NFC and a printer
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
 
@@ -115,18 +114,18 @@ We cannot provide a guide for this atm but we can hand you links on where to buy
 **VERY IMPORTANT **
 If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
-</details>
 
 
-## <details><summary>Hardware Wallet- build your own, stack harder</summary>
+
+## Hardware Wallet- build your own, stack harder
 
 The hardwarewallet is a very cheap solution for builders. The projects´ [code and installation instructions for the LNbits hardware wallet can be found on github](https://github.com/lnbits/hardware-wallet).
 
 ![lnbits-hw.png](https://i.postimg.cc/J7bSz8GV/lnbits-hw.png)
 
-</details>
+
     
-## <details><summary>Bitcoin Switch - turn things on with bitcoin</summary>
+## Bitcoin Switch - turn things on with bitcoin
 
 Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Ressources.
 
@@ -141,9 +140,9 @@ For a smaller and cheaper version pls see the PlebTap version explained in detai
 
 HINT: In the ressources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
 
-</details>
+
     
-## <details><summary>Vending machine (offline)</summary>
+## Vending machine (offline)
 
 This code works similar to the LNpos. Note that the [setup-video for the vending machine](https://www.youtube.com/watch?v=Fg0UuuzsYXc&t=762s) misses the new way of installing it via the new LNURL device extension. The [vending machine project code resides on github](https://github.com/arcbtc/LNURLVend).
 
@@ -155,9 +154,8 @@ A few links where you can buy such
 - https://www.alibaba.com/product-detail/QR-code-wall-mounted-vending-machine_1600449178118.html?fromMSite=true
 - https://www.alibaba.com/product-detail/24-Hours-Service-Smart-No-Cash_1600260275661.html?fromMSite=true
 
-</details>
 
-## <details><summary>Botly - a Boltcard Provisioning Device</summary>
+## Botly - a Boltcard Provisioning Device
 
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
 Also you can do a device yourself (based on an esp32) that can write Boltcards.
@@ -168,9 +166,8 @@ Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
 It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Ressources.
 
-</details>
 
-## <details><summary>ESP32 Miner aka Nerdminer ⛏️</summary>
+## ESP32 Miner aka Nerdminer ⛏️
 
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
@@ -180,7 +177,6 @@ and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
 
 Expect to find a block within 1 Trillion Years 😂💫
 
-</details>
 
 ***
 

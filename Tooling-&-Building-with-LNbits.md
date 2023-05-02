@@ -74,9 +74,12 @@ This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zer
 
 The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works with LNbits as well based on BTCPay server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from [Fulmo](https://www.Fulmo.org) who also made a [guide](https://blog.fulmo.org/the-lightningatm-pocket-edition/) on it. The code can be found on [the ATM github project page](https://github.com/21isenough/LightningATM) and needs to be run with the extension LNURLdevice->POS.
 
-<img width="238" alt="Bildschirm­foto 2023-01-22 um 01 54 44" src="https://user-images.githubusercontent.com/63317640/213895787-5e30628f-ee0f-4a9a-b96f-81b5a4fb3c05.png">
+![readme_atm_pv](https://user-images.githubusercontent.com/63317640/235766955-a3a0c935-3773-4ae4-8627-b7334b818aa7.png)
 
-It was originally made to use LNTXBOT (which does not exist anylonger) and nobody ever got how to adapt it to BTCpay. So heres a guide on [how to connect the Pocket ATM to a LNbits wallet 🧡 ](https://github.com/AxelHamburch/LightningATM/blob/doc_lnbits_funding/docs/guide/we_need_your_help.md)
+It was originally made to use LNTXBOT (which does not exist anylonger) and nobody ever got how to adapt it to BTCpay. 
+So heres a guide on [how to connect the Pocket ATM to a LNbits wallet 🧡 ](https://github.com/AxelHamburch/LightningATM/blob/doc_lnbits_funding/docs/guide/we_need_your_help.md) or check [the ATM-Telegram Group](https://t.me/lightningatm_building/10115).
+
+
 
 Big (FOSSA) ATM : 
 The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware that [the Fossa ATM uses another code base](https://github.com/lnbits/fossa/).
@@ -84,7 +87,7 @@ Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackc
 
 <img width="345" alt="Bildschirm­foto 2023-01-22 um 02 43 37" src="https://user-images.githubusercontent.com/63317640/213896938-610fe4d8-1af1-45e7-845d-ca9084b426ae.png">
 
-
+If you have questions on building the Fossa please check the github or come to the [makerbits group](https://t.me/makerbits).
   
 ## LNPoS Terminal - an offline terminal for merchants
 
@@ -95,7 +98,7 @@ It allows:
 * OnChain For onchain payments. Generates an address and displays a link for verification
 * LNURLATM Offline Lightning Payouts. Generates LNURLw link to do withdrawals
 
-<img width="249" alt="Bildschirm­foto 2023-02-16 um 15 36 19" src="https://user-images.githubusercontent.com/63317640/219394448-6681c10d-2387-4b0f-b8db-d854b21ba28d.png">
+![LNPoS freigestellt sehr klein](https://user-images.githubusercontent.com/63317640/235766787-482ae461-073e-41ae-9bf4-d7f1ade1bf83.png)
 
 If you are using a T-Display you can [find a tutorial here](https://www.youtube.com/watch?v=rOmO3GhsPts&embeds_euri=https%3A%2F%2Ftwitter.com%2F&feature=emb_logo).
 

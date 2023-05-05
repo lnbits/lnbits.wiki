@@ -110,6 +110,7 @@ If you are using a T-Display you can [find a tutorial here](https://www.youtube.
 ## POS-Terminal with NFC and a printer
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
+We can though hand you the libraries and some general guides linked within [Ressources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).
 
 [AliExpress](https://www.alibaba.com/product-detail/Telpo-Android-11-smart-mobile-takeaway_1600249834480.html?spm=a2700.galleryofferlist.normal_offer.d_title.1dad2a9aIhKBVp&s=p)
 

@@ -190,6 +190,52 @@ Expect to find a block within 1 Trillion Years 😂💫
 
 ***
 
+## More Fun Projects
+
+These do not use LNbits but the same hardware that we use and are incredibly interesting.
+
+### BTClock
+
+<img width="1162" alt="Bildschirm­foto 2023-05-06 um 00 16 48" src="https://user-images.githubusercontent.com/63317640/236577582-e45beed1-772b-4269-9a17-08979ce49358.png">
+
+[Djuri](https://github.com/dsbaars) has build an absolute incredible Clock that shows the blocktime.
+And because he is a badass developer he even included a webUI to configure it and a link to an [STL file on Thingiverse](https://www.thingiverse.com/thing:6009628)..
+
+![photo_2023-05-05_23-57-11](https://user-images.githubusercontent.com/63317640/236575464-ede7e9c8-80f2-4282-a14b-9e8e7798014d.jpg)
+
+What you need
+- 7x 2.13 b/w eInk screens (https://aliexpress.com/item/1005004644515880.html) (the b/w/r don't have fast partial refresh)
+- MCU (I used an ESP32)
+- 3D Printer
+- Soldering Iron (to solder the header pins)
+- Some dupont wires are handy, but if you chain them using the 2x8 pin headers you don't necessarily need them
+
+![photo_2023-05-05_23-57-04](https://user-images.githubusercontent.com/63317640/236576020-392affb2-c978-45bc-adf5-23d637d51d38.jpg)
+![photo_2023-05-05_23-57-07](https://user-images.githubusercontent.com/63317640/236576022-4b34583c-1d4c-4606-aa31-138325a1aa64.jpg)
+![photo_2023-05-05_23-57-09](https://user-images.githubusercontent.com/63317640/236576024-d0371624-28e2-4aa2-8463-15e023a60979.jpg)
+
+The project is still in development. News will be updated here when they are released.
+
+### LoRa and MeshNetworks
+
+A very interesting topic. Have a look at the following introductions, solutions, libraries and guides to look at
+
+![photo_2023-05-06_00-17-49](https://user-images.githubusercontent.com/63317640/236577745-e228ace8-822d-49d4-bcca-18d34eed4cb4.jpg)
+
+[Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
+[Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
+[Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
+[APRS](http://www.aprs.org/) - Automatic Packet Reporting System
+[Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
+[Mix Arduino-Nostr library](https://twitter.com/arcbtc/status/1651195666696138756) - Arduino nostr library + Meshtastic
+[Mix Arduino-Nostr library](https://github.com/espressif/esp-mdf#esp-wifi-mesh-development-framework-%E4%B8%AD%E6%96%87) - Arduino nostr library + espressif library
+
+<img width="235" alt="Bildschirm­foto 2023-05-06 um 00 23 38" src="https://user-images.githubusercontent.com/63317640/236578341-d3e6e0d1-08de-434e-8d61-0d042d8281cd.png">
+
+There have been some pilot projects sending bitcoin via ham radio but no out-of-the-box solutions for lightning atm.
+Come and build with us in the [Makerbits Telegram Group](https://t.me/makerbits).
+
+***
 
 ## Resources
 

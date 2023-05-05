@@ -216,14 +216,14 @@ What you need
 - Soldering Iron (to solder the header pins)
 - Some dupont wires are handy, but if you chain them using the 2x8 pin headers you don't necessarily need them
 
-![photo_2023-05-05_23-57-04](https://user-images.githubusercontent.com/63317640/236576020-392affb2-c978-45bc-adf5-23d637d51d38.jpg)
+![photo_2023-05-05_23-57-04](https://user-images.githubusercontent.com/63317640/236576020-392affb2-c978-45bc-adf5-23d637d51.d38.jpg)
 ![photo_2023-05-05_23-57-09](https://user-images.githubusercontent.com/63317640/236576024-d0371624-28e2-4aa2-8463-15e023a60979.jpg)
 
 The project is still in development. News will be updated here when they are released.
 
 ### LoRa and Mesh Networking
 
-A very interesting topic. Have a look at the following introductions, solutions, libraries and guides to look at
+A very interesting topic. Have a look at the following introductions, solutions, libraries and guides.
 
 ![photo_2023-05-06_00-17-49](https://user-images.githubusercontent.com/63317640/236577745-e228ace8-822d-49d4-bcca-18d34eed4cb4.jpg)
 

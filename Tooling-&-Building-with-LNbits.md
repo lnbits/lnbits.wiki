@@ -163,10 +163,12 @@ A few links where you can buy such
 - https://www.alibaba.com/product-detail/24-Hours-Service-Smart-No-Cash_1600260275661.html?fromMSite=true
 
 
-## Botly - a Boltcard Provisioning Device
+## Bolty - a Boltcard Provisioning Device
 
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
 Also you can do a device yourself (based on an esp32) that can write Boltcards.
+
+<img width="333" alt="Bildschirm­foto 2023-05-06 um 00 26 36" src="https://user-images.githubusercontent.com/63317640/236578647-ab218bbc-df89-4f70-b97f-594bcec11647.png">
 
 [Watch a video tutorial here](https://youtu.be/Iiq4ua5mB2k)
 
@@ -182,6 +184,8 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
 and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
+
+<img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
 
 [Be creative with the casing](https://twitter.com/BitMaker_/status/1652685642768302080) :) 
 

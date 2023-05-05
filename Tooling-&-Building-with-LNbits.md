@@ -215,7 +215,6 @@ What you need
 - Some dupont wires are handy, but if you chain them using the 2x8 pin headers you don't necessarily need them
 
 ![photo_2023-05-05_23-57-04](https://user-images.githubusercontent.com/63317640/236576020-392affb2-c978-45bc-adf5-23d637d51d38.jpg)
-![photo_2023-05-05_23-57-07](https://user-images.githubusercontent.com/63317640/236576022-4b34583c-1d4c-4606-aa31-138325a1aa64.jpg)
 ![photo_2023-05-05_23-57-09](https://user-images.githubusercontent.com/63317640/236576024-d0371624-28e2-4aa2-8463-15e023a60979.jpg)
 
 The project is still in development. News will be updated here when they are released.

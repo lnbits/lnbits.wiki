@@ -64,8 +64,7 @@ Gerty will keep you updated on all things related to the Bitcoin network. Gerty 
 Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.
 You can get the kit [from the LNbits shop or build your own](https://shop.lnbits.com/product/gerty-a-bitcoin-assistant) or build your own.
 
-<img width="495" alt="Bildschirm­foto 2023-03-17 um 21 30 23" src="https://user-images.githubusercontent.com/63317640/226032862-677c3d95-60e0-493b-9c0e-622f03aaf613.png">
-
+![226032862-677c3d95-60e0-493b-9c0e-622f03aaf613](https://user-images.githubusercontent.com/63317640/236645436-5be922b8-ffc0-41f7-93ce-389151caebf4.png)
 
 
 ## ATM - deposit and withdraw in your shop or meetup
@@ -102,7 +101,7 @@ It allows:
 * OnChain For onchain payments. Generates an address and displays a link for verification
 * LNURLATM Offline Lightning Payouts. Generates LNURLw link to do withdrawals
 
-![LNPoS freigestellt sehr klein](https://user-images.githubusercontent.com/63317640/235766787-482ae461-073e-41ae-9bf4-d7f1ade1bf83.png)
+![lnpos](https://user-images.githubusercontent.com/63317640/236645527-b797a43f-d38e-41e2-aa1b-498418b19ee3.png)
 
 If you are using a T-Display you can [find a tutorial here](https://www.youtube.com/watch?v=rOmO3GhsPts&embeds_euri=https%3A%2F%2Ftwitter.com%2F&feature=emb_logo).
 
@@ -133,8 +132,7 @@ If you set up a boltcard for this do not, we repeat, do NOT delete your card/.js
 
 The hardwarewallet is a very cheap solution for builders. The projects´ [code and installation instructions for the LNbits hardware wallet can be found on github](https://github.com/lnbits/hardware-wallet).
 
-![lnbits-hw.png](https://i.postimg.cc/J7bSz8GV/lnbits-hw.png)
-
+![hwwallet](https://user-images.githubusercontent.com/63317640/236645509-c51e8706-1012-45f4-9894-d91b421cf2ee.png)
 
     
 ## Bitcoin Switch - turn things on with bitcoin
@@ -204,12 +202,12 @@ These do not use LNbits but the same hardware that we use and are incredibly int
 
 ### BTClock
 
-<img width="1162" alt="Bildschirm­foto 2023-05-06 um 00 16 48" src="https://user-images.githubusercontent.com/63317640/236577582-e45beed1-772b-4269-9a17-08979ce49358.png">
+![btlcock1](https://user-images.githubusercontent.com/63317640/236645582-44ff4a04-707d-4f34-ae3a-d854910bf44e.png)
 
 [Djuri](https://github.com/dsbaars) has build an absolute incredible Clock that shows the blocktime.
 And because he is a badass developer he even included a webUI to configure it and a link to an [STL file on Thingiverse](https://www.thingiverse.com/thing:6009628)..
 
-![photo_2023-05-05_23-57-11](https://user-images.githubusercontent.com/63317640/236575464-ede7e9c8-80f2-4282-a14b-9e8e7798014d.jpg)
+![btclock2](https://user-images.githubusercontent.com/63317640/236645615-ce41f083-6908-44a7-9488-d3644e155cf7.jpg)
 
 What you need
 - 7x 2.13 b/w eInk screens (https://aliexpress.com/item/1005004644515880.html) (the b/w/r don't have fast partial refresh)
@@ -218,8 +216,7 @@ What you need
 - Soldering Iron (to solder the header pins)
 - Some dupont wires are handy, but if you chain them using the 2x8 pin headers you don't necessarily need them
 
-![photo_2023-05-05_23-57-04](https://user-images.githubusercontent.com/63317640/236576020-392affb2-c978-45bc-adf5-23d637d51.d38.jpg)
-![photo_2023-05-05_23-57-09](https://user-images.githubusercontent.com/63317640/236576024-d0371624-28e2-4aa2-8463-15e023a60979.jpg)
+![btclock3](https://user-images.githubusercontent.com/63317640/236645599-da3d5baa-9bd5-4d31-a1c6-c9bfef09da6a.jpg)
 
 The project is still in development. News will be updated here when they are released.
 
@@ -227,7 +224,7 @@ The project is still in development. News will be updated here when they are rel
 
 A very interesting topic. Have a look at the following introductions, solutions, libraries and guides.
 
-![photo_2023-05-06_00-17-49](https://user-images.githubusercontent.com/63317640/236577745-e228ace8-822d-49d4-bcca-18d34eed4cb4.jpg)
+![lora1](https://user-images.githubusercontent.com/63317640/236645549-7b9fc8b5-c8ef-451f-bb76-c5d85a811ef7.jpg)
 
 [Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
 [Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km

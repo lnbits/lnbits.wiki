@@ -226,13 +226,15 @@ A very interesting topic. Have a look at the following introductions, solutions,
 
 ![lora1](https://user-images.githubusercontent.com/63317640/236645549-7b9fc8b5-c8ef-451f-bb76-c5d85a811ef7.jpg)
 
-[Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
-[Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
-[Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
-[APRS](http://www.aprs.org/) - Automatic Packet Reporting System
-[Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
-[Mix Arduino-Nostr library](https://twitter.com/arcbtc/status/1651195666696138756) - Arduino nostr library + Meshtastic
-[Mix Arduino-Nostr library](https://github.com/espressif/esp-mdf#esp-wifi-mesh-development-framework-%E4%B8%AD%E6%96%87) - Arduino nostr library + espressif library
+
+* [Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
+* [Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
+* [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
+* [APRS](http://www.aprs.org/) - Automatic Packet Reporting System
+* [Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
+* [Mix Arduino-Nostr library](https://twitter.com/arcbtc/status/1651195666696138756) - Arduino nostr library + Meshtastic
+* [Mix Arduino-Nostr library](https://github.com/espressif/esp-mdf#esp-wifi-mesh-development-framework-%E4%B8%AD%E6%96%87) - Arduino nostr library + espressif library
+
 
 <img width="235" alt="Bildschirm­foto 2023-05-06 um 00 23 38" src="https://user-images.githubusercontent.com/63317640/236578341-d3e6e0d1-08de-434e-8d61-0d042d8281cd.png">
 

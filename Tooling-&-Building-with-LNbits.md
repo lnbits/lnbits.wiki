@@ -4,7 +4,8 @@ LNbits has all sorts of open APIs and tools to program and connect to a lot of d
 
 When you are new to building start with this [MakerBits presentations from Ben Arc](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) about building gadgets based on LNbits. Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you need help with a project - we got you! 
 
-<img alt="Bildschirm­foto 2023-04-08 um 14 16 27" src="https://user-images.githubusercontent.com/63317640/230720575-14365092-cbd4-46f7-a24a-3cc85bc81050.png">
+![230720575-14365092-cbd4-46f7-a24a-3cc85bc81050](https://user-images.githubusercontent.com/63317640/236644999-140823cd-816f-4bde-beeb-cfc394e96499.png)
+
 
 ***
 

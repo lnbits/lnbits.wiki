@@ -233,7 +233,7 @@ A very interesting topic. Have a look at the following introductions, solutions,
 * [APRS](http://www.aprs.org/) - Automatic Packet Reporting System
 * [Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
 * [Arduino-Nostr library](https://github.com/lnbits/arduino-nostr) + [Meshtastic](https://meshtastic.org/)
-* [Arduino-Nostr library](https://github.com/lnbits/arduino-nostr) + [espressif librarylibrary](https://github.com/espressif/esp-mdf#esp-wifi-mesh-development-framework-%E4%B8%AD%E6%96%87)
+* [Arduino-Nostr library](https://github.com/lnbits/arduino-nostr) + [espressif library](https://github.com/espressif/esp-mdf#esp-wifi-mesh-development-framework-%E4%B8%AD%E6%96%87)
 
 
 <img width="235" alt="Bildschirm­foto 2023-05-06 um 00 23 38" src="https://user-images.githubusercontent.com/63317640/236578341-d3e6e0d1-08de-434e-8d61-0d042d8281cd.png">

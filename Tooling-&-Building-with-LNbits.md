@@ -218,7 +218,7 @@ What you need
 
 ![btclock3](https://user-images.githubusercontent.com/63317640/236645599-da3d5baa-9bd5-4d31-a1c6-c9bfef09da6a.jpg)
 
-The project is still in development. News will be updated here when they are released.
+The project is still in development but [Djuris codebase so far can be found here](https://github.com/dsbaars/btclock).
 
 ### LoRa and Mesh Networking
 

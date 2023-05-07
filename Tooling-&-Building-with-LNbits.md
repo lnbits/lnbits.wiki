@@ -232,7 +232,7 @@ A very interesting topic. Have a look at the following introductions, solutions,
 * [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
 * [APRS](http://www.aprs.org/) - Automatic Packet Reporting System
 * [Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
-* [Mix Arduino-Nostr library](https://twitter.com/arcbtc/status/1651195666696138756) - Arduino nostr library + Meshtastic
+* [Mix Arduino-Nostr library](https://twitter.com/arcbtc/status/1651195666696138756) + [Meshtastic](https://meshtastic.org/)
 * [Mix Arduino-Nostr library](https://github.com/espressif/esp-mdf#esp-wifi-mesh-development-framework-%E4%B8%AD%E6%96%87) - Arduino nostr library + espressif library
 
 

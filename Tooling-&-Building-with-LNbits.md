@@ -60,7 +60,7 @@ Build your own lightning powered arcade console games machine using the LNbits b
 
 ## Gerty - your personal bitcoin assistant
 
-Gerty will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
+Gerty made by [Black Coffee](https://github.com/blackcoffeexbt) will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
 Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.
 You can get the kit [from the LNbits shop](https://shop.lnbits.com/product/gerty-a-bitcoin-assistant) or build your own.
 
@@ -86,7 +86,7 @@ So heres a guide on [how to connect the Pocket ATM to a LNbits wallet 🧡 ](htt
 
 Big (FOSSA) ATM : 
 The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware that [the Fossa ATM uses another code base](https://github.com/lnbits/fossa/).
-Black Coffee made a [nice enclosure for the Fossa ATM](https://github.com/blackcoffeexbt/fossa/tree/feature/wt32-sc01-case/3DPrints)
+[Black Coffee](https://github.com/blackcoffeexbt) made a [nice enclosure for the Fossa ATM](https://github.com/blackcoffeexbt/fossa/tree/feature/wt32-sc01-case/3DPrints)
 
 <img width="345" alt="Bildschirm­foto 2023-01-22 um 02 43 37" src="https://user-images.githubusercontent.com/63317640/213896938-610fe4d8-1af1-45e7-845d-ca9084b426ae.png">
 

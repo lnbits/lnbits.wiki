@@ -1308,7 +1308,7 @@ Lets say a group of waiters get V4V tips to a common wallet, these payments can 
 Also you could forward it with the Deezy or Boltz extension as onchain btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this one. Boltz even lets you set a threshold, when this swap should be done.
 
 IMPORTANT: 
-- If you split to a LNURLp or LNaddress through the LNURLp extension make sure your receipients allow comments ! Split&Scrub add a comment in your transaction - and if it is not allowed, the split/scrub will not take place.
+- If you split to a LNURLp or LNaddress through the LNURLp extension make sure your receipients allow comments ! Split&Scrub add a comment >30 to your transaction - and if it is not allowed, the split/scrub will not take place. So set them to at least 100
 - Make sure the LNURLp / LNaddress of the receipient has its min-Sats very low (1 sat). If the wallet does not belong to you you can [check with a Decoder](https://lightningdecoder.com/), if that is the case already.
 - Yes, there is fees - internal and external! Updating your own wallets on your own instance will not cost any fees but sending to an external instance will. Please notice that you should therefore not split up to 100% if you send to a wallet that is external (leave 1-2% reserve for routing fees!). External fees are deducted from the individual payment percentage of the receipient, see pics.
 

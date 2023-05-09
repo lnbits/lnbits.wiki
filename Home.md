@@ -38,7 +38,7 @@ Not only are we working on the servers often to test new features but also we wo
 ***
 
 
-## List of supporting wallets 
+## List of supported wallets 
 [Wallets that support LNURL](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)
 
 

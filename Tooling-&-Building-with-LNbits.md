@@ -225,7 +225,8 @@ What you need
 
 Watch a [video of the BTClock in action](https://y.com.sb/watch?v=rNEV0o21Tiw).
 
-Djuris codebase can be found [here](https://github.com/dsbaars/btclock). 
+Djuris codebase can be found [here](https://github.com/dsbaars/btclock). Tick, Tock, next Clock 🕰️
+
 
 ### LoRa and Mesh Networking
 

@@ -214,6 +214,8 @@ What you need
 
 ![btclock3](https://user-images.githubusercontent.com/63317640/236645599-da3d5baa-9bd5-4d31-a1c6-c9bfef09da6a.jpg)
 
+![photo_2023-05-10_18-54-14](https://github.com/lnbits/lnbits/assets/63317640/f8c2222b-4680-40f1-94ee-3c8f9ab70a89)
+
 Watch a [video of the BTClock in action](https://y.com.sb/watch?v=rNEV0o21Tiw).
 
 Djuris codebase can be found [here](https://github.com/dsbaars/btclock).

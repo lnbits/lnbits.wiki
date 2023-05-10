@@ -254,9 +254,7 @@ Come and build with us in the [Makerbits Telegram Group](https://t.me/makerbits)
 
 Make lights not waste !
 
-![](https://user-images.githubusercontent.com/33088785/119272966-9de53c00-bc00-11eb-93fd-9585ae915c1f.gif)
-
-![](https://camo.githubusercontent.com/e858a440f9b20da452bdc77f9d3b1aa4056789cb3bc738cfac844b85c161ebe9/68747470733a2f2f692e696d6775722e636f6d2f715359754531622e6a7067)
+![](https://user-images.githubusercontent.com/33088785/119272966-9de53c00-bc00-11eb-93fd-9585ae915c1f.gif) ![68747470733a2f2f692e696d6775722e636f6d2f715359754531622e6a7067](https://github.com/lnbits/lnbits/assets/63317640/0efc5924-d5e9-436a-aa3a-8d123e441745)
 
 Another awesome project by 🕯️ and Ben [available on github](https://github.com/arcbtc/LED-Matrix-Wall).
 

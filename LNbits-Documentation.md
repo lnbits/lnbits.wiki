@@ -1356,7 +1356,7 @@ Do not, we repeat, do NOT delete your card/.json file or even the complete walle
 
 **Resources - NFC & LNbits**
 
-* [Coincorner Boltcard](https://www.boltcard.org)
+* [FOSS Boltcard](https://www.boltcard.org)
 * [PlebTag (infos, Lasercards, Badges)](https://www.plebtag.com)
 * [Lasercards](https://www.lasereyes.cards)
 * [Bitcoin Ring](https://www.bitcoin-ring.com)

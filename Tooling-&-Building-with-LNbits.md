@@ -100,7 +100,7 @@ It allows:
 
 If you are using a T-Display you can [find a tutorial here](https://www.youtube.com/watch?v=rOmO3GhsPts&embeds_euri=https%3A%2F%2Ftwitter.com%2F&feature=emb_logo).
 
-How is it possible to handle payments offline ? There is a checksum displayed as a pin. This pin can only be viewed by the sender when they have paid. If the buyer reads the seller the pin, it is confirmation that the payment is received by the node. So the trick is, that the Pos can be offline if buyer is online :D
+How is it possible to handle payments offline ? There is a checksum displayed as a pin. This pin can only be viewed by the buyer after he has paid. If the buyer reads the seller´s pin, it is a confirmation that the payment is received by the node. So the trick is, that the Pos can be offline if buyer is online :D
 
     
 ## POS-Terminal with NFC and a printer

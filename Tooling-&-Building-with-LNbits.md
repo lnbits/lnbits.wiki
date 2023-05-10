@@ -104,8 +104,7 @@ If you are using a T-Display you can [find a tutorial here](https://www.youtube.
 
 How is it possible to handle payments offline ? There is a checksum displayed as a pin. This pin can only be viewed by the buyer after he has paid. If the buyer reads the seller´s pin, it is a confirmation that the payment is received by the node. So the trick is, that the Pos can be offline if buyer is online :D
 
-
-### There also is a [version for M5Stack ](https://github.com/arcbtc/M5StackSats).
+There also is a [version for M5Stack](https://github.com/arcbtc/M5StackSats).
 
 ![Bildschirmfoto 2023-05-10 um 21 02 46](https://github.com/lnbits/lnbits/assets/63317640/5caa5a35-b77c-4b60-b67f-abe679863cda)
 

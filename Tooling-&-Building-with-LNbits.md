@@ -242,6 +242,16 @@ A very interesting topic. Have a look at the following introductions, solutions,
 There have been some pilot projects sending bitcoin via ham radio but no out-of-the-box solutions for lightning atm.
 Come and build with us in the [Makerbits Telegram Group](https://t.me/makerbits).
 
+### LED crate/bottle Matrix Wall
+
+Make lights not waste !
+
+https://user-images.githubusercontent.com/33088785/119272966-9de53c00-bc00-11eb-93fd-9585ae915c1f.gif
+
+https://camo.githubusercontent.com/e858a440f9b20da452bdc77f9d3b1aa4056789cb3bc738cfac844b85c161ebe9/68747470733a2f2f692e696d6775722e636f6d2f715359754531622e6a7067
+
+Another awesome project by 🕯️ and Ben [available on github](https://github.com/arcbtc/LED-Matrix-Wall).
+
 ***
 
 ## Resources

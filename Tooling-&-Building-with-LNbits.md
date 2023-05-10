@@ -214,9 +214,10 @@ What you need
 
 ![btclock3](https://user-images.githubusercontent.com/63317640/236645599-da3d5baa-9bd5-4d31-a1c6-c9bfef09da6a.jpg)
 
-[Djuris codebase so far can be found here](https://github.com/dsbaars/btclock).
-
 Watch a [video of the BTClock in action](https://y.com.sb/watch?v=rNEV0o21Tiw).
+
+[Djuris codebase can be found here](https://github.com/dsbaars/btclock).
+
 
 ### LoRa and Mesh Networking
 

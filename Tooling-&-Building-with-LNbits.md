@@ -206,8 +206,8 @@ And because he is a badass developer he even included a webUI to configure it an
 ![btclock2](https://user-images.githubusercontent.com/63317640/236645615-ce41f083-6908-44a7-9488-d3644e155cf7.jpg)
 
 What you need
-- 7x 2.13 b/w eInk screens (https://aliexpress.com/item/1005004644515880.html) (the b/w/r don't have fast partial refresh)
-- MCU (I used an ESP32)
+- 7x 2.13 b/w eInk screens (e.g. from https://aliexpress.com/item/1005004644515880.html or ebay) (the b/w/r don't have fast partial refresh)
+- MCU (preferably an ESP32)
 - 3D Printer
 - Soldering Iron (to solder the header pins)
 - Some dupont wires are handy, but if you chain them using the 2x8 pin headers you don't necessarily need them

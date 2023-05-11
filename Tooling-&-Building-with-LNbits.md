@@ -266,7 +266,7 @@ Another awesome project by 🕯️ and Ben [available on github](https://github.
 
 Guides
 
-* [Instructions for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN from [Axel](https://www.twitter.com/axelhamburch/) 
+* [Instructions for LNpos, Candy Dispenser, Bitcoin Switch, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN from [Axel](https://www.twitter.com/axelhamburch/) 
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 
 Code

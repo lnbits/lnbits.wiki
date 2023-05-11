@@ -8,7 +8,7 @@ Before you install LNbits make sure to have read and understood the following ge
 - [Generate your first wallet on LNbits](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 - [LND Guide](https://docs.lightning.engineering/) | Installing LND
 - [CLN Guide](https://lightning.readthedocs.io/index.html) | Installing CLN
-- [LUDs](https://github.com/lnurl/luds | LNURL Specifications
+- [LUDs](https://github.com/lnurl/luds) | LNURL Specifications
 - [NIPs](https://github.com/nostr-protocol/nips) | Nostr Specifications
 
 LNbits works based on the LNURL protocol which requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits to clearnet (https). Start with the installation procedure and go on to the additional guides for help on how to https LNbits afterwards.

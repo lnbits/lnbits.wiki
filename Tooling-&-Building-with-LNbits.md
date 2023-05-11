@@ -294,8 +294,13 @@ PCB-Design
 
 Other Helpers
 
+* [Arduino](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE) - Arduino, pretty basic must-have
+* [PlatformIO](https://platformio.org/install) - PlatformIO, development platform for more advanced users (CLI based)
+* [Visuino](https://www.visuino.eu/downloads/) - Visually programming Arduino
 * [ESP32 Filesystem Uploader for Arduino](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/) - ESP32 contains a Serial Peripheral Interface Flash File System (SPIFFS)
-* [Visual Studio](https://code.visualstudio.com/Download) - Code editor
+* [Visual Studio](https://code.visualstudio.com/Download) - Code editor (Windows)
+* [Brackets](https://brackets.io/) - Code editor (FOSS, Win & Mac)
+
 * [Setup a pi with one command](https://github.com/Calychas/ansible-pi) - Ansible Pi setup
 
 

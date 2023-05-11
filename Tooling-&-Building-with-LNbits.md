@@ -262,18 +262,44 @@ Another awesome project by 🕯️ and Ben [available on github](https://github.
 
 ## Resources
 
+Guides
+
 * [Instructions for LNpos, Candy Dispenser, PlebTap, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN from [Axel](twitter.com/axelhamburch/) 
+* [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
+
+Code
+
 * [Bitcoin Switch sketch that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version from [Hannes](https://t.me/btc_hans), flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
 * [Beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) - NFC capable from [Hannes](https://t.me/btc_hans), used for the Perfect Draft 
 * [Beertap on a raspberry pi](https://github.com/satoshiradio/beertap/pulls) - NFC capable from [Satoshi Radio](https://t.me/SatoshiRadioROF)
 * [Beertap on an esp32](https://codeberg.org/btchans/LN-Beertap) - no NFC, in Micropython from [Hannes](https://t.me/btc_hans)
 * [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - no NFC, Base Code for a Beertap from [Hero](https://t.me/Herovk)
-* [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 * [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - no NFC, [PlebTab](https://plebtap.de/) Beertap Code
+
+Libraries
+
 * [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard (BUGGY, the esp32 and NTAG424/Boltcard are no good friends)
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
+
+PCB-Design
+
+* [JLCPCB](https://jlcpcb.com/) - Order your own PCB
+* [PCBWAY](https://pcbway.com/) - Order your own PCB
+* [Microchip](https://microchip.com/) - Order your own PCB
+
+
+Other Helpers
+
 * [ESP32 Filesystem Uploader for Arduino](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/) - ESP32 contains a Serial Peripheral Interface Flash File System (SPIFFS)
+* [Visual Studio](https://code.visualstudio.com/Download) - Code editor
+* [Setup a pi with one command](https://github.com/Calychas/ansible-pi) - Ansible Pi setup
+
+
+Web-Development
+
+* [FOSS WYSIWYG Web Builder](https://wysiwyg-web-builder.de.uptodown.com/windows/download) - Uptodown
+
 
 ***
 

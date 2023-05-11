@@ -270,7 +270,7 @@ Guides
 Code
 
 * [Bitcoin Switch sketch that fires on LNURLw vouchers & NFC payments](https://codeberg.org/amiss.widen751/LNurlW-Switch) - Micropython version from [Hannes](https://t.me/btc_hans), flash to esp with [Thonny](https://www.youtube.com/watch?v=BzAo48cFhS8)
-* [Bitcoin Switch sketch that fires two times with delay](https://twitter.com/KanutoTakumi/status/1656677405187252233) - Webinstaller version from [Axel](https://www.twitter.com/axelhamburch/) for [Kanuto](https://www.twitter.com/kanutotakumi/), flash to esp with Webinstaller [Thonny](https://ereignishorizont.xyz/bitcoinSwitch/KanutoSwitch/installer/index.html)
+* [Bitcoin Switch sketch that fires two times with delay](https://twitter.com/KanutoTakumi/status/1656677405187252233) - Webinstaller version from [Axel](https://www.twitter.com/axelhamburch/) for [Kanuto](https://www.twitter.com/kanutotakumi/)
 * [Beertap on a raspberry pi](https://codeberg.org/amiss.widen751/LN-Beertap_pi) - NFC capable from [Hannes](https://t.me/btc_hans), used for the Perfect Draft 
 * [Beertap on a raspberry pi](https://github.com/satoshiradio/beertap/pulls) - NFC capable from [Satoshi Radio](https://t.me/SatoshiRadioROF)
 * [Beertap on an esp32](https://codeberg.org/btchans/LN-Beertap) - no NFC, in Micropython from [Hannes](https://t.me/btc_hans)

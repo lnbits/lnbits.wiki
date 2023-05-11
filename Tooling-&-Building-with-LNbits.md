@@ -46,7 +46,8 @@ Data is sent to/from the Signing Device over webdev Serial, not the most secure 
 
 <img width="293" alt="Bildschirm­foto 2023-03-17 um 21 17 24" src="https://user-images.githubusercontent.com/63317640/226027224-08ef82c5-2003-410c-af48-3efe06b249a5.png">
 
-
+IMPORTANT: The derivation key is according to NIP-06 m/44'1237'/0`/0/0
+As you see we are using the account number 0 (0'). This is very important if you need to restore your account/s.
 
 ## Arcade machine
 

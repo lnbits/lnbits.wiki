@@ -925,6 +925,28 @@ sudo systemctl restart lnbits
 ```
 at the end, because it runs LNbits as a service.
 
+
+<details><summary>Updating to a new version</summary>
+
+UMBREL / CITADEL
+
+```
+sudo cp -r ~/umbrel/app-data/lnbits ~/umbrel/app-data/lnbits-backup
+cd ~/umbrel/app-data/lnbits
+sudo git pull https://github.com/lnbits/
+sudo cp ~/umbrel/app-data/lnbits/config.py ~/config.py.bak
+sudo nano ~/umbrel/docker-compose.yml
+## in the volume-area add
+- ./app-data/lnbits:/lnbits-data
+- ./app-data/lnbits/config.py:/lnbits/config.py
+sudo docker-compose build lnbits
+sudo docker-compose up -d lnbits
+sudo docker-compose logs -f lnbits
+```
+
+note that updating from github is reckless. It should only be  done for versions that your bundle node provider has accessible through their app-store. It you update to a newer version than that things can happen..
+
+
 </details>
 
 <details><summary>SQLite to PostgreSQL migration</summary>

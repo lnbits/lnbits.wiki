@@ -28,6 +28,19 @@ When the AdminUI is opened we can move on.
 
 **Please be aware that in some cases making use of the new features could mean that the QR of existing QR Codes will change (e.g. in LNURLdevices, LNURLp that especially is the case).**
 
+Always make sure that you are on the right path when clicking on "Manage Server" ! 
+
+This indicates you are logged in as superuser :
+
+<img width="1030" alt="Bildschirmfoto 2023-05-14 um 20 54 23" src="https://github.com/lnbits/lnbits/assets/63317640/10a45170-8608-430a-a7dd-4bfa8d0bf9cc">
+
+
+This indicates you are logged in as admin :
+
+<img width="1019" alt="Bildschirmfoto 2023-05-14 um 20 54 01" src="https://github.com/lnbits/lnbits/assets/63317640/c3f5448e-1faf-48e9-889f-94db142808ae">
+
+As an admin you only have available what the superuser installed and allowed you to enable and manage.
+
 ***
 
 ## Update Extensions

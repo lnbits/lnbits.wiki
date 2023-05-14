@@ -201,7 +201,7 @@ and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
 
 Expect to find a block within 1 Trillion Years 😂💫
 
-![photo_2023-05-14_21-37-22](https://github.com/lnbits/lnbits/assets/63317640/8292c5de-fb4c-4c79-ab21-a03b22b91450)
+![photo_2023-05-14_21-37-22](https://github.com/lnbits/lnbits/assets/63317640/ebf072cc-9c53-45e7-bec5-7ceaf3eff476)
 
 ***
 

@@ -107,7 +107,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 
 ### NOSTR Market Stalls
 To consult / shop from these NOSTR stalls, you could open your own LNbits instance (even a local instance) or use the [LNbits demo page](https://legend.lnbits.com/nostrmarket/market) and add the merchant pubkey into the market menu listing.
-- PlebTag NFC cards & tags: pubkey - 9a83779e75080556c656d4d418d02a4d7edbe288a2f9e6dd2b48799ec935184
+- PlebTag NFC cards & tags: pubkey - 9a83779e75080556c656d4d418d02a4d7edbe288a2f9e6dd2b48799ec935184c
 - Junk Wax Bombs Collectibles: pubkey - 27c3d086c54a1862d38bf4f0ffb7c4f1be21a037b8ce3a964b8ed34bb340914f
 
 ***

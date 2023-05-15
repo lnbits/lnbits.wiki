@@ -105,6 +105,10 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Cheese Deli](https://twitter.com/DrShift3/status/1587067907556646912), Switzerland
 - [Bakery](https://twitter.com/lila82bw/status/1622443014642696192), Germany
 
+### NOSTR Market Stalls
+To consult / shop from these NOSTR stalls, you could open your own LNbits instance (even a local instance) or use the [LNbits demo page](https://legend.lnbits.com/nostrmarket/market) and add the merchant pubkey into the market menu listing.
+- Junk Wax Bombs Collectibles: pubkey - 27c3d086c54a1862d38bf4f0ffb7c4f1be21a037b8ce3a964b8ed34bb340914f
+
 ***
 
 [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides)

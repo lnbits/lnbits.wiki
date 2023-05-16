@@ -302,6 +302,7 @@ Other Helpers
 * [ESP32 Filesystem Uploader for Arduino](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/) - ESP32 contains a Serial Peripheral Interface Flash File System (SPIFFS)
 * [Visual Studio](https://code.visualstudio.com/Download) - Code editor (Windows)
 * [Brackets](https://brackets.io/) - Code editor (FOSS, Win & Mac)
+* [Phenomeno QR-Code Printer](https://www.youtube.com/watch?v=RRSF0Ex5Oiw) - Print faucets, LNURLw or LNURLp, ..
 
 * [Setup a pi with one command](https://github.com/Calychas/ansible-pi) - Ansible Pi setup
 

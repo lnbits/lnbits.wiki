@@ -25,7 +25,7 @@ When you are new to building start with this [MakerBits presentations from Ben A
 * Only use DATA-Cables to power your esp32. Not all cables support data in addition to powering the esp. You wouldnt be the first if the cable that came with the esp is a power-only one 😅
 * Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
 * Take care to not buy a flip-flop (works different so guides won´t fit) or low-level-trigger relay (they expect a different voltage).
-* To realize esp projects with a MacOS you will need an **UART Bridge Driver** (see Ressources). If you have problems with the driver on Mac or Linux systems, you can find help [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
+* To realize esp projects with a MacOS you will need an **UART Bridge Driver** (see Resources). If you have problems with the driver on Mac or Linux systems, you can find help [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
 When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip) because the newer one is not working!
 * Though it is way more comfortable to use Platform.io (e.g. dependencies are installed automatically) we recommend using Arduino for everyone new to building.
 * When you use FOSSoftware or FOSGuides pls always link the author. Everyone loves to watch their baby grow and it also initiates a building chain that is quite awesome to watch :)
@@ -118,7 +118,7 @@ https://m5stack.com/products/face
 ## POS-Terminal with NFC and a printer
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
-We can though hand you the libraries and some general guides linked within [Ressources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).
+We can though hand you the libraries and some general guides linked within [Resources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).
 
 [AliExpress](https://www.alibaba.com/product-detail/Telpo-Android-11-smart-mobile-takeaway_1600249834480.html?spm=a2700.galleryofferlist.normal_offer.d_title.1dad2a9aIhKBVp&s=p)
 
@@ -145,7 +145,7 @@ The hardwarewallet is a very cheap solution for builders. The projects´ [code a
     
 ## Bitcoin Switch - turn things on with bitcoin
 
-Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Ressources.
+Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Resources.
 
 [Link to the Github Repo](https://github.com/lnbits/bitcoinSwitch)
 
@@ -154,9 +154,9 @@ Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandit
 Some notes on the beertap: 
 Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi.
 
-For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Ressources
+For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Resources
 
-HINT: In the ressources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
+HINT: In the resources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
 
 
     
@@ -184,7 +184,7 @@ Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
 [Github-Code for Arduino can be found here](https://github.com/bitcoin-ring/Bolty) and [here for platform.io](https://github.com/bitcoin-ring/Bolty/tree/platformio). 
 
-It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Ressources.
+It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Resources.
 
 **VERY IMPORTANT ** If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
@@ -195,7 +195,7 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
 and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
 There also is a german [How-To - Nerdmine Video here](https://youtu.be/G6-vGzs66Kw).
-You can easily flash the esp with esptool (see Ressources 👇🏼). 
+You can easily flash the esp with esptool (see Resources 👇🏼). 
 Make sure to bookmark the IP-address that is shown after installation and opening the webinterface for the first time. This is your future dashboard showing your mining process.
 
 <img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
@@ -328,7 +328,7 @@ Web-Development
 
 # IF YOU ENCOUNTER TROUBLE DO NOT GIVE UP!
 
-If you have checked this docu and your problem is not handled in the links given, come on over to the [MakerBits](https://t.me/makerbits) support group.
+If you have checked this docu and your problem is not handled in the links given, come on over to the [MakerBits](https://t.me/makerbits) or the [german builders group](https://t.me/+hrYnqL4WT_Y1NGY6).
 
 ![photo_2023-04-08_14-25-23](https://user-images.githubusercontent.com/63317640/230720965-32db310e-c008-43d1-a80a-da91272d0088.jpg)
 

@@ -194,10 +194,12 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
 and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
+There also is a german [How-To - Nerdmine Video here](https://youtu.be/G6-vGzs66Kw).
 
 <img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
 
 [Be creative with the casing](https://twitter.com/BitMaker_/status/1652685642768302080) :) 
+
 
 Expect to find a block within 1 Trillion Years 😂💫
 

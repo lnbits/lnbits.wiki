@@ -303,11 +303,12 @@ If you need ports or look for folders mentioned here that you cannot find please
 <details><summary>Problems installing? Let´s try some common dependencies</summary>
 
 ```sh
-sudo apt install pkg-config libffi-dev libpq-dev
 
-# Build essentials for debian/ubuntu
+sudo apt install python3.9 python3.9-distutils
 
 sudo apt install python3.9-dev gcc build-essential
+
+sudo apt install pkg-config libffi-dev libpq-dev
 
 sudo apt-get install curl
 

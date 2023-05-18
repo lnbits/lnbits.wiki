@@ -199,8 +199,11 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
 and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
 There also is a german [How-To - Nerdmine Video here](https://youtu.be/G6-vGzs66Kw).
-You can easily flash the esp with esptool (see Resources 👇🏼). 
-Make sure to bookmark the IP-address that is shown after installation and opening the webinterface for the first time. This is your future dashboard showing your mining process.
+You should in this case flash the esp with [Gesptool]([see Resources 👇🏼](https://espressif.github.io/esptool-js/)) on Chrome or Brave. 
+
+NOTES: 
+- If you get into trouble and it doesnt work properly try flashing the last file first and only afterwards the other three.
+- Make sure to bookmark the IP-address that is shown after installation and opening the webinterface for the first time. This is your future dashboard showing your mining process.
 
 <img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
 
@@ -209,6 +212,7 @@ Make sure to bookmark the IP-address that is shown after installation and openin
 Expect to find a block within 1 Trillion Years 😂💫
 
 ![photo_2023-05-14_21-37-22](https://github.com/lnbits/lnbits/assets/63317640/ebf072cc-9c53-45e7-bec5-7ceaf3eff476)
+
 
 ***
 

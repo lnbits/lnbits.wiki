@@ -306,7 +306,18 @@ If you need ports or look for folders mentioned here that you cannot find please
 sudo apt install pkg-config libffi-dev libpq-dev
 
 # Build essentials for debian/ubuntu
+
 sudo apt install python3.9-dev gcc build-essential
+
+sudo apt-get install curl
+
+sudo apt-get install git
+
+sudo apt install software-properties-common
+
+sudo add-apt-repository ppa:deadsnakes/ppa
+
+sudo apt update
 
 # If you used venv
 ./venv/bin/pip install setuptools wheel

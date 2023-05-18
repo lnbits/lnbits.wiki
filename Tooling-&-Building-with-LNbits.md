@@ -191,6 +191,8 @@ It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇�
 **VERY IMPORTANT ** If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
 
+![photo_2023-05-18_20-29-43](https://github.com/lnbits/lnbits/assets/63317640/5f553d75-f3b6-45a1-b8be-0ea4213b46c4)
+
 ## ESP32 Miner aka Nerdminer ⛏️
 
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅

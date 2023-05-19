@@ -33,20 +33,21 @@ When you´re not into the technical stuff and neither want to host your funding 
 
 <details><summary>Option 1: poetry (recommended)</summary>
 
-```sh
+Mininum poetry version has is ^1.2, but it is recommended to use latest poetry. (including OSX)
+
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
 
-# to make sure python 3.9 is installed, skip if installed. To check your installed version: python3 --version
+# for making sure python 3.9 is installed, skip if installed. To check your installed version: python3 --version
 sudo apt update
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.9 python3.9-distutils
 
 curl -sSL https://install.python-poetry.org | python3 -
-# Once the above poetry install is completed, use the installation path printed to the terminal and replace in the following command
-export PATH="/home/user/.local/bin:$PATH" 
-# Next command, you can exchange with python3.10 or newer versions. 
+# Once the above poetry install is completed, use the installation path printed to terminal and replace in the following command
+export PATH="/home/user/.local/bin:$PATH"
+# Next command, you can exchange with python3.10 or newer versions.
 # Identify your version with python3 --version and specify in the next line
 # command is only needed when your default python is not ^3.9 or ^3.10
 poetry env use python3.9
@@ -54,27 +55,25 @@ poetry install --only main
 
 mkdir data
 cp .env.example .env
-# set funding source among other options
-nano .env 
-```
+# set funding source amongst other options
+nano .env
 
-Go to [Funding sources](#funding-sources) to see which parameters you will have to set in the .env file.
+Running the server
 
-If the secp256k1 build fails do 
-```
-poetry add setuptools wheel
-```
-
-**Running the server**
-
-```sh
 poetry run lnbits
 # To change port/host pass 'poetry run lnbits --port 9000 --host 0.0.0.0'
 # adding --debug in the start-up command above to help your troubleshooting and generate a more verbose output
-# Note that you have to add the line DEBUG=true in your .env file, too. 
-```
+# Note that you have to add the line DEBUG=true in your .env file, too.
 
-**If your Poetry version is older than 1.2, for `poetry install`, ignore the `--only main` parameter.**
+Updating the server
+
+cd lnbits
+# Stop LNbits with `ctrl + x`
+git pull
+# Keep your poetry install up to date, this can be done with `poetry self update`
+poetry install --only main
+# Start LNbits with `poetry run lnbits`
+
 
 
 </details>

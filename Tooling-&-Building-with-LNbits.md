@@ -30,8 +30,8 @@ When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](h
 * Though it is way more comfortable to use Platform.io (e.g. dependencies are installed automatically) we recommend using Arduino for everyone new to building.
 * When you use FOSSoftware or FOSGuides pls always link the author. Everyone loves to watch their baby grow and it also initiates a building chain that is quite awesome to watch :)
 * TT-Go Display S3: The colour of the tab of the screen protector film tells you which controller exactly (ST7735_redtab, ST7735_blacktag, ST7735_greetab, greentab128, ..) has been used to build it. Keep it to be able to debug if you programm yourself and the screen does not display graphics correctly, e.g. colours wrong, mirrored images, or stray pixels at the edges.
-* Always use lowercase lnurl239xx 
-* Adding lightning:lnurl3245löd will create a QR that requests to open the users wallet for this invoice on scan (last installed lightning app on iOS, setting in Android)
+* Always use lowercase ```lnurl239xx``` instead of ```LNURLl239xx```
+* Adding ```lightning:```lnurl3245löd will create a QR that requests to open the users wallet for this invoice on scan (last installed lightning app on iOS, setting in Android)
 
 
 ***

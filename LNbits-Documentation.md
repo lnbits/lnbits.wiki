@@ -35,6 +35,7 @@ When you´re not into the technical stuff and neither want to host your funding 
 
 Mininum poetry version has is ^1.2, but it is recommended to use latest poetry. (including OSX)
 
+```
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
 
@@ -57,23 +58,27 @@ mkdir data
 cp .env.example .env
 # set funding source amongst other options
 nano .env
+```
 
 Running the server
 
+```
 poetry run lnbits
 # To change port/host pass 'poetry run lnbits --port 9000 --host 0.0.0.0'
 # adding --debug in the start-up command above to help your troubleshooting and generate a more verbose output
 # Note that you have to add the line DEBUG=true in your .env file, too.
+```
 
 Updating the server
 
+```
 cd lnbits
 # Stop LNbits with `ctrl + x`
 git pull
 # Keep your poetry install up to date, this can be done with `poetry self update`
 poetry install --only main
 # Start LNbits with `poetry run lnbits`
-
+```
 
 
 </details>
@@ -1617,4 +1622,5 @@ initWs: async function () {
 ***
 
 [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides)
+
 

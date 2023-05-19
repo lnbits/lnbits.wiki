@@ -29,6 +29,8 @@ When you are new to building start with this [MakerBits presentations from Ben A
 When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip) because the newer one is not working!
 * Though it is way more comfortable to use Platform.io (e.g. dependencies are installed automatically) we recommend using Arduino for everyone new to building.
 * When you use FOSSoftware or FOSGuides pls always link the author. Everyone loves to watch their baby grow and it also initiates a building chain that is quite awesome to watch :)
+* TT-Go Display S3: The colour of the tab of the screen protector film tells you which controller has been used to build it. Keep it
+to be able to debug if the screen does not display graphics correctly, e.g. colours wrong, mirrored images, or stray pixels at the edges.
 
 
 ***

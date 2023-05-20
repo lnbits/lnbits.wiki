@@ -308,7 +308,7 @@ If you need ports or look for folders mentioned here that you cannot find please
 
 <details><summary>Problems installing? Let´s try some common dependencies</summary>
 
-```sh
+```
 
 curl -sSL https://install.python-poetry.org | python3 -
 # Once the above poetry install is completed, use the installation path printed to the terminal and replace the path in the following commandPATH="/home/user/.local/bin:$PATH"
@@ -1158,11 +1158,13 @@ Example:
 * Get transactions for a wallet ID
 * User data for a user id
 * Wallet data for a Admin / Invoice key
+
 </details>
 
 <details><summary>Backup and Restore of the database</summary>
 
 Please refer to [this very detailed guide about the backup & restore process](https://ereignishorizont.xyz/lnbits-server/en/#94_LNbits_-_Databases_Backup_Restore)
+
 </details>
 
 ***
@@ -1222,9 +1224,11 @@ Let´s try a few of the most possible problems and their solutions. First choose
 
 <details><summary>LNbits is running via Tor only, you want to offer public LN services via https</summary>
 
-* For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using [caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
-* You can also follow the Apache installation option, explained in the [LNbits installation manual](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides).
-* If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow [this extensive guide](https://github.com/TrezorHannes/vps-lnbits) with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.
+For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using [caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
+
+You can also follow the Apache installation option, explained in the [LNbits installation manual](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides).
+
+If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow [this extensive guide](https://github.com/TrezorHannes/vps-lnbits) with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.
 
 </details>
 
@@ -1233,8 +1237,8 @@ Let´s try a few of the most possible problems and their solutions. First choose
 <details><summary>Can I prevent others from generating wallets on my node?</summary>
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
   <ul>
-   <li>Configure allowed users & extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a></li>
-   <li>Configure allowed users & extensions <a href="https://github.com/lnbits/usermanager">via the Usermanager-Extension</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides">more info about the superuser and the admin in Installation->Additional Guides</a></li>
+   <li>Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a></li>
+   <li>Configure allowed users and extensions <a href="https://github.com/lnbits/usermanager">via the Usermanager-Extension</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides">more info about the superuser and the admin in Installation->Additional Guides</a></li>
   </ul>
   <p>Please note that all entries in the .env file will not be the taken into account once you activated the admin extension.</p>
 </details>
@@ -1299,7 +1303,7 @@ The procedure is simple: user sends onchain btc to the swap service and provides
 
 Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. This leads to more space in your LN channels to be able to receive new fresh sats.
 
-**Procedure for those without a bicoin hardware wallet:**
+*Procedure for those without a bicoin hardware wallet:**
 
 * Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a safe place.
 * Go to wallet information and copy the xpub.
@@ -1410,14 +1414,15 @@ To generate voucher you will need LNbits to be available in clearnet. Please con
 
 LNURL-w are strings that represent a faucet-link to a wallet. By scanning it, everyone will be able to withdraw sats from it. A LNURL-w can be either a QR that leads to a static link or to one that responds with new invoices every time it is scanned (click "no assmilking"). You can create these QR by adding the LNURLw extension and generate the voucher type you need.
 
-* Voucher can as well be printed directly from LNbits. After you created it, click the "eye" next to the link. By pressing the printer-button you print the plain QR but you could as well integrate it into a nice tipping card or voucher template by choosing "Advanced voucher" -> "Use custom voucher design". We collected some designs as well as templates to make your own ones under [this LNbits voucher video-guide](https://youtu.be/c5EV9UNgVqk). You will be able to create and print as much voucher as you like with it. Happy orange pilling!
-* Note that your LNbits needs to be reachable in clearnet to offer vouchers to others.
+Voucher can as well be printed directly from LNbits. After you created it, click the "eye" next to the link. By pressing the printer-button you print the plain QR but you could as well integrate it into a nice tipping card or voucher template by choosing "Advanced voucher" -> "Use custom voucher design". We collected some designs as well as templates to make your own ones under [this LNbits voucher video-guide](https://youtu.be/c5EV9UNgVqk). You will be able to create and print as much voucher as you like with it. Happy orange pilling!
+
+Note that your LNbits needs to be reachable in clearnet to offer vouchers to others.
 
 LNURL has a fallback scheme, so if scanned by a regular QR code reader it can default to a URL. LNbits exploits this to generate an instant wallet using the [LNURL-withdraw](https://github.com/btcontract/lnurl-rfc/blob/master/lnurl-withdraw.md).
 
 ![68747470733a2f2f692e696d6775722e636f6d2f4350424b4849762e706e67](https://user-images.githubusercontent.com/63317640/232842916-7ad1b818-7de8-4423-b338-b4be268ead13.png)
 
-Using lnbits.com/?lightning="LNURL-withdraw" will trigger a withdraw that builds an LNbits wallet. Example use would be an ATM, which utilises LNURL, if the user scans the QR with a regular QR code scanner app, they will still be able to access the funds.
+Using ```lnbits.com/?lightning="LNURL-withdraw``` will trigger a withdraw that builds an LNbits wallet. Example use would be an ATM, which utilises LNURL, if the user scans the QR with a regular QR code scanner app, they will still be able to access the funds.
 
 </details>
 
@@ -1428,22 +1433,25 @@ To generate links for your cards you will need LNbits to be available in clearne
 
 Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/lightning-wallets-comparison?s=r) do also [support boltcard NFC](https://www.boltcard.org/).
 
-* On top to just printing voucher for your wallet you can also [write these LNURLw to a simple NFC card from on NTAG216](https://youtu.be/CQz1ILcK0PY) by not clicking the printer but the NFC symbol on android/chrome and tapping your card against the device. This will enable the cardholder to directly spend those sats at a TPOS, POS or wallet-app another one uses that can handle lightning payments via NFC.
-* If you run an event and want to hand out bigger amounts of cards with simple voucher links on consider this [NFC-brrr batch tool](https://nfc-brrr.com/) as well as using NTAG424 cards, so that your customers can rewrite them later with an own wallet and the boltcard service (see ff).
-* For bigger amounts the Boltcard-Extension should be used. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
-* [Set up your own Boltcard Hub Server](https://www.youtube.com/watch?v=Q5Iw7d6xVGA) to run your Boltcards
+On top to just printing voucher for your wallet you can also [write these LNURLw to a simple NFC card from on NTAG216](https://youtu.be/CQz1ILcK0PY) by not clicking the printer but the NFC symbol on android/chrome and tapping your card against the device. This will enable the cardholder to directly spend those sats at a TPOS, POS or wallet-app another one uses that can handle lightning payments via NFC.
+
+If you run an event and want to hand out bigger amounts of cards with simple voucher links on consider this [NFC-brrr batch tool](https://nfc-brrr.com/) as well as using NTAG424 cards, so that your customers can rewrite them later with an own wallet and the boltcard service (see ff).
+
+For bigger amounts the Boltcard-Extension should be used. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
+
+[Set up your own Boltcard Hub Server](https://www.youtube.com/watch?v=Q5Iw7d6xVGA) to run your Boltcards
 
 **VERY IMPORTANT **
 Do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
-**Resources - NFC & LNbits**
+** Resources - NFC & LNbits **
 
-* [FOSS Boltcard](https://www.boltcard.org)
-* [PlebTag (infos, Lasercards, Badges)](https://www.plebtag.com)
-* [Lasercards](https://www.lasereyes.cards)
-* [Bitcoin Ring](https://www.bitcoin-ring.com)
-* [Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge)
-* [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
+ [FOSS Boltcard](https://www.boltcard.org)
+ [PlebTag (infos, Lasercards, Badges)](https://www.plebtag.com)
+ [Lasercards](https://www.lasereyes.cards)
+ [Bitcoin Ring](https://www.bitcoin-ring.com)
+ [Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge)
+ [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 
 </details>
 

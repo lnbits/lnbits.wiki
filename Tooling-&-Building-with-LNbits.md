@@ -188,14 +188,27 @@ Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
 [Github-Code for Arduino can be found here](https://github.com/bitcoin-ring/Bolty) and [here for platform.io](https://github.com/bitcoin-ring/Bolty/tree/platformio). 
 
-Most people are only able to flash to the esp with Visual Studio Code and Platform.io. But then you need to restart Platformio once so that it offers the "Upload Filesystem Image" (SPIFF) function. Only after you have done that, the Bolty in AP mode shows websites instead of a 404 error when you call the IP.
-
+It is only possible to flash this file to the esp with Visual Studio Code and Platform.io. But then you need to restart Platformio once so that it offers the "Upload Filesystem Image" (SPIFF) function. Only after you have done that, the Bolty in AP mode shows websites instead of a 404 error when you call the IP.
 It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Resources.
 
 **VERY IMPORTANT ** If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
 ![photo_2023-05-18_20-29-43](https://github.com/lnbits/lnbits/assets/63317640/ab2b982a-a1b1-4c7a-b9e0-ebf606d2f6e3)
 
+```
+1. Download bolty_binaries.zip and unzip it
+2. connect ESP32 (TTGO) to the computer
+3. open the page https://espressif.github.io/esptool-js/
+4. select "Connect", set the correct connection / COM port and press "Connect".
+5. select "Choose File" and choose the file 0x1000_bootloader.bin from the folder.
+6. select "Add File", set flash address 0x8000, "Select File" and select 0x8000_partitions.bin
+7. repeat this for the remaining three (firmware, spiffs, boot_app0)
+8. select "Program" => the ESP32 is flashed. "Leaving..." means it is done! 9.
+9. now press the reset button once or remove the ESP32 from the power supply once.
+10. the Bolty is now reachable via Wifi, Access Point = SSID : Bolty / Password : wango123
+11. in the browser enter the IP 192.168.4.1, this should bring up the Bolty website
+12. for the setup it asks for a username and password: "bolty" for both
+```
 
 ## ESP32 Miner aka Nerdminer ⛏️
 

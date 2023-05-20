@@ -36,37 +36,43 @@ When you´re not into the technical stuff and neither want to host your funding 
 Mininum poetry version has is ^1.2, but it is recommended to use latest poetry. (including OSX)
 
 ```
+sudo apt update
+sudo apt upgrade -y
+
+sudo apt-get install curl
+sudo apt-get install git
+sudo apt-get install gnupg
+
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
 
-# for making sure python 3.9 is installed, skip if installed. To check your installed version: python3 --version
 sudo apt update
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
+
+# if you are on ssh connection type this, or else you may loose the connection
+sudo reboot
+
 sudo apt install python3.9 python3.9-distutils
 
 curl -sSL https://install.python-poetry.org | python3 -
-# Once the above poetry install is completed, use the installation path printed to terminal and replace in the following command
-export PATH="/home/user/.local/bin:$PATH"
-# Next command, you can exchange with python3.10 or newer versions.
-# Identify your version with python3 --version and specify in the next line
-# command is only needed when your default python is not ^3.9 or ^3.10
+# Once the above poetry install is completed, use the installation path printed to the terminal and replace in the following command
+export PATH="/home/user/.local/bin:$PATH" 
+
+# check your python installed version:
+python3 --version
+
+# skip next line if python 3.9 already is installed.
 poetry env use python3.9
+
 poetry install --only main
 
 mkdir data
 cp .env.example .env
-# set funding source amongst other options
-nano .env
-```
+# set funding source among other options
+nano .env 
 
-Running the server
-
-```
-poetry run lnbits
-# To change port/host pass 'poetry run lnbits --port 9000 --host 0.0.0.0'
-# adding --debug in the start-up command above to help your troubleshooting and generate a more verbose output
-# Note that you have to add the line DEBUG=true in your .env file, too.
+poetry run lnbits --port 5000 --host 0.0.0.0
 ```
 
 Updating the server

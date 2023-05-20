@@ -1167,6 +1167,8 @@ Please refer to [this very detailed guide about the backup & restore process](ht
 
 </details>
 
+</details>
+
 ***
 
 ## Troubleshooting

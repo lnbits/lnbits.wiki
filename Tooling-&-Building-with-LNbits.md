@@ -311,6 +311,7 @@ PCB-Design
 
 Other Helpers
 
+* [Cable connectors](https://www.amazon.co.uk/dp/B09XJZ8TRB?ref_=cm_sw_r_apan_dp_2EYEC6SRGTQGMRXA6GGF&th=1) - cheaper and easier than wago
 * [Arduino](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE) - Arduino, pretty basic must-have
 * [PlatformIO](https://platformio.org/install) - PlatformIO, development platform for more advanced users (CLI based)
 * [Visuino](https://www.visuino.eu/downloads/) - Visually programming Arduino

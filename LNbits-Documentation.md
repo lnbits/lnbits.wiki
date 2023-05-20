@@ -87,7 +87,7 @@ poetry install --only main
 
 > Note: currently not supported while we make some architectural changes on the path to leave beta
 
-```sh
+```
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
 # Modern debian distros usually include Nix, however you can install it with:
@@ -100,7 +100,7 @@ mkdir data
 
 **Running the server**
 
-```sh
+```
 # .env variables are currently passed when running
 LNBITS_DATA_FOLDER=data LNBITS_BACKEND_WALLET_CLASS=LNbitsWallet LNBITS_ENDPOINT=https://legend.lnbits.com LNBITS_KEY=7b1a78d6c78f48b09a202f2dcb2d22eb ./result/bin/lnbits --port 9000
 ```
@@ -109,7 +109,7 @@ LNBITS_DATA_FOLDER=data LNBITS_BACKEND_WALLET_CLASS=LNbitsWallet LNBITS_ENDPOINT
 
 <details><summary>Option 3: venv (support discontinued!!)</summary>
 
-```sh
+```
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
 # ensure you have virtualenv installed, on debian/ubuntu 'apt install python3.9-venv'
@@ -124,7 +124,7 @@ mkdir data && cp .env.example .env
 
 **Running the server**
 
-```sh
+```
 ./venv/bin/uvicorn lnbits.__main__:app --port 5000
 ```
 
@@ -191,6 +191,7 @@ kill_timeout = 30
 [[services]]
   internal_port = 5000
 ...
+
 ```
 
 Next, create a volume to store the sqlite database of LNbits. Be sure to choose the same region for the volume that you chose earlier.
@@ -241,7 +242,7 @@ Finally you can access your lnbits on your machine at port 5000.
 
 If you want to use LNbits at scale, we recommend using PostgreSQL as the backend database. Install Postgres and setup a database for LNbits:
 
-```sh
+```
 # on debian/ubuntu 'sudo apt-get -y install postgresql'
 # or follow instructions at https://www.postgresql.org/download/linux/
 
@@ -254,11 +255,12 @@ ALTER USER postgres PASSWORD 'myPassword'; # choose whatever password you want
 # on postgres user
 createdb lnbits
 exit
+
 ```
 
 Now we need to edit the `.env` file.
 
-```sh
+```
 # add the database connection string to .env 'nano .env' LNBITS_DATABASE_URL=
 # postgres://<user>:<myPassword>@<host>:<port>/<lnbits> - alter line bellow with your user, password and db name
 LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
@@ -267,7 +269,7 @@ LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost:5432/lnbits"
 
 If you run on a M1/2 you might run into problems (Python-dotenv could not parse statement) that can be overcome with 
 
-```sh
+```
 export DOCKER_DEFAULT_PLATFORM=linux/amd64
 ```
 
@@ -601,7 +603,10 @@ For the process after this [Calle](https://gist.github.com/callebtc) made anothe
 If you experience trouble and your window differs from the documented one try CTRL+F5 to update your browser-cache (yes, seriously!).
 
 If you want to install a bunch/all extensions you need to add this (not recommended!!) to your env
+
+````
 LNBITS_EXTENSIONS_DEFAULT_INSTALL="watchonly,satspay,streamalert,tipjar,lnticket,invoices,boltcards,paywall,subdomains,discordbot,bleskomat,jukebox,splitpayments,withdraw,example,tpos,smtp,livestream,ngrok,events,lndhub,lnurlpayout,diagonalley,copilot,lnurlpos,deezy,lnaddress,satsdice,offlineshop,lnurlp,usermanager,cashu,nostrnip5,gerty,scrub,hivemind,boltz,market,lnurldevice"
+````
 
 Further info on this in the section [Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions)
 </details>
@@ -628,6 +633,7 @@ Create a Caddyfile
 sudo nano Caddyfile
 ```
 Assuming your LNbits is running on port `5000` add:
+
 ```
 lnbits.yourdomain.com {
   handle /api/v1/payments/sse* {
@@ -645,6 +651,7 @@ lnbits.yourdomain.com {
 }
 ```
 Save and exit `CTRL + x`
+
 ```
 sudo caddy start
 ```
@@ -696,19 +703,24 @@ Port-Forwarding in your router
 On your home router forward port 443 and point it to the IP of the device you install nginx + certbot on like e.g. the IP of your Raspberry PI. 
 
 Settings could look like this
+
+````
 Name: LNbits NGINX HTTPS
 IP address: IP RASPBERRY
 Source port/WAN: 443
 Destination port/LAN: 443
 Protocol: TCP
+````
 
 (Just) If your ISP does not allow you to port-forward a standard port such as 443, you may choose another port and change the nginx configuration accordingly and include this in your config
 
+```
 location / {
         proxy_pass $forward_scheme://$server:$port; 
  proxy_set_header Host $http_host;
  proxy_set_header X-Forwarded-Proto $scheme;
 }
+````
 
 Both if you are using 443 or any other port we now move along with the
 
@@ -768,8 +780,10 @@ server {
 
 Now we test and restart our services 
 
+```
 sudo nginx -t
 sudo systemctl reload reverse-proxy.conf
+````
 
 You´re done :) 
 
@@ -778,16 +792,19 @@ You´re done :)
 <details><summary>Running behind an apache2 reverse proxy over https</summary>
 
 Install apache2 and enable apache2 mods
-```sh
+
+```
 apt-get install apache2 certbot
 a2enmod headers ssl proxy proxy-http
 ```
 create a ssl certificate with letsencrypt
-```sh
+
+```
 certbot certonly --webroot --agree-tos --text --non-interactive --webroot-path /var/www/html -d lnbits.org
 ```
 create a apache2 vhost at: /etc/apache2/sites-enabled/lnbits.conf
-```sh
+
+```
 cat <<EOF > /etc/apache2/sites-enabled/lnbits.conf
 <VirtualHost *:443>
   ServerName lnbits.org
@@ -812,7 +829,8 @@ cat <<EOF > /etc/apache2/sites-enabled/lnbits.conf
 EOF
 ```
 restart apache2
-```sh
+
+```
 service restart apache2
 ```
 
@@ -828,28 +846,32 @@ We have to create a self-signed certificate using `mkcert`. Note that this certi
 You can find the installation instructions for `mkcert` [here](https://github.com/FiloSottile/mkcert).
 
 Install mkcert on Ubuntu:
-```sh
+
+```
 sudo apt install libnss3-tools
 curl -JLO "https://dl.filippo.io/mkcert/latest?for=linux/amd64"
 chmod +x mkcert-v*-linux-amd64
 sudo cp mkcert-v*-linux-amd64 /usr/local/bin/mkcert
 ```
+
 **Create certificate**
 To create a certificate, first `cd` into your LNbits folder and execute the following command on Linux:
-```sh
+
+```
 openssl req -new -newkey rsa:4096 -x509 -sha256 -days 3650 -nodes -out cert.pem -keyout key.pem
 ```
 This will create two new files (`key.pem` and `cert.pem `).
 
 Alternatively, you can use mkcert ([more info](https://kifarunix.com/how-to-create-self-signed-ssl-certificate-with-mkcert-on-ubuntu-18-04/)):
-```sh
+
+```
 # add your local IP (192.x.x.x) as well if you want to use it in your local network
 mkcert localhost 127.0.0.1 ::1
 ```
 
 You would want to then pass the certificate files to uvicorn when starting LNbits:
 
-```sh
+```
 ./venv/bin/uvicorn lnbits.__main__:app --host 0.0.0.0 --port 5000 --ssl-keyfile ./key.pem --ssl-certfile ./cert.pem
 ```
 
@@ -916,7 +938,7 @@ WantedBy=multi-user.target
 
 Save the file and run the following commands:
 
-```sh
+```
 sudo systemctl enable lnbits.service
 sudo systemctl start lnbits.service
 ```
@@ -940,6 +962,7 @@ poetry run lnbits
 
 
 If you run Raspiblitz or MyNode you might additionally need a
+
 ``` 
 sudo systemctl restart lnbits
 ```
@@ -975,7 +998,7 @@ If you already have LNbits installed and running on an SQLite database we **high
 
 There's a script included that can do the migration easyly. You need to have Postgres already installed and there should be a password for the user (see Postgres install guide above). Additionally, your LNbits instance needs to run once on postgres to implement the database schema before the migration can work:
 
-```sh
+```
 # STOP LNbits
 
 # add the database connection string to .env 'nano .env' LNBITS_DATABASE_URL=
@@ -994,6 +1017,7 @@ Hopefully now everything works and gets migrated... Launch LNbits again and chec
 </details>
 
 <details><summary>Defining a route with path parameters</summary>
+
 **old:**
 
 ```
@@ -1003,6 +1027,7 @@ python
 ```
 
 **new:**
+
 ```
 python
 # with curly braces: {}
@@ -1047,6 +1072,7 @@ return (
 FastAPI returns `HTTPStatus.OK` by default id no Exception is raised
 
 **new:**
+
 ```
 python
 return {
@@ -1057,6 +1083,7 @@ return {
 ```
 
 To change the default HTTPStatus, add it to the path decorator
+
 ```
 python
 @core_app.post("/api/v1/payments", status_code=HTTPStatus.CREATED)
@@ -1065,7 +1092,9 @@ async def payments():
 ```
 
 **Raise exceptions**
+
 **old:**
+
 ```
 python
 return (
@@ -1089,6 +1118,7 @@ raise HTTPException(
 
 **Extensions**
 **old:**
+
 ```
 python
 from quart import Blueprint
@@ -1099,7 +1129,9 @@ amilk_ext: Blueprint = Blueprint(
 ```
 
 **new:**
-```python
+
+```
+python
 from fastapi import APIRouter
 from lnbits.jinja2_templating import Jinja2Templates
 from lnbits.helpers import template_renderer
@@ -1186,9 +1218,8 @@ Let´s try a few of the most possible problems and their solutions. First choose
 * Given that you want your setup to stay like this open your LNbits wallet using the .onion URI and create it again. In this way the QR is generated to be accessible via this .onion URI so via tor only. Do not generate that QR from a .local URI, because it will not be reachable via internet - only from within your home-LAN.
 * Open your LN wallet app that you used to scan that QR and this time by using tor (see wallet app settings). If the app doesn't offer tor, you can use Orbot (Android) instead. See section Additional Guides -> https your LNbits section for detailed instructions.
 
-
-
 </details>
+
 <details><summary>LNbits is running via Tor only, you want to offer public LN services via https</summary>
 
 * For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using [caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
@@ -1196,6 +1227,7 @@ Let´s try a few of the most possible problems and their solutions. First choose
 * If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow [this extensive guide](https://github.com/TrezorHannes/vps-lnbits) with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.
 
 </details>
+
 </details>
 
 <details><summary>Can I prevent others from generating wallets on my node?</summary>
@@ -1208,10 +1240,12 @@ Let´s try a few of the most possible problems and their solutions. First choose
 </details>
 
 <details><summary>How to customize the invoice expiry timeframe?</summary>
-<p>  <ul>Now you can generate invoices with a custom expiry. Compatible with backends: LndRestWallet, LndWallet, CoreLightningWallet, EclairWallet, LnbitsWallet, SparkWallet so far!</ul>
+<p> 
+    <ul>Now you can generate invoices with a custom expiry. Compatible with backends: LndRestWallet, LndWallet, CoreLightningWallet, EclairWallet, LnbitsWallet, SparkWallet so far!</ul>
   
 You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to change the default value for all invoices. There is also a new field in the /api/v1/payments endpoint where you can set expiry in the JSON data.
 <p>
+    
 </details>
 
 
@@ -1260,7 +1294,8 @@ This is useful if you provide only LNURL/LN invoices from your LNbits instance, 
 The procedure is simple: user sends onchain btc to the swap service and provides the LNURL / LN invoice from LNbits as destination of the swap. 
 
 </details>
-<details><summary>B - Using the Onchain & Boltz LNbits extension</summary>
+
+<details><summary>B - Using the Onchain and Boltz LNbits extension</summary>
 
 Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. This leads to more space in your LN channels to be able to receive new fresh sats.
 
@@ -1274,6 +1309,7 @@ Keep in mind that this is a separate wallet, not the LN btc one that is represen
 * Optional - If you use your LNbits linked to a Wordpress + Woocommerce page, once you create/link a watch-only wallet to your LN btc shop wallet, the customer will have both options to pay on the same screen.
 
 </details>
+
 </details>
    
 <details><summary>Where can I see payment details?</summary>
@@ -1434,24 +1470,28 @@ npm i
 ```
 
 Then to run the tests:
+
 ```
 bash
 make test
 ```
 
 Run formatting:
+
 ```
 bash
 make format
 ```
 
 Run mypy checks:
+
 ```
 bash
 poetry run mypy
 ```
 
 Run everything:
+
 ```
 bash
 make all
@@ -1484,6 +1524,7 @@ Going over the example extension's structure:
 
 If you do not plan to push your extension to LNbits official repo you can just add a manifest.json inside your extensions and add this info to the extension manifests inside your lnbits. 
 
+```
 {
     "repos": [
         {
@@ -1493,10 +1534,14 @@ If you do not plan to push your extension to LNbits official repo you can just a
         }
     ]
 }
+```
 
 If you want to get your extension vetted later on, clone it to lnbits/extensions and work on it there.
 If the naming turns out to be not possible to save (name conflicts) clone the extension repo and create a link like this:
+
+```
    - ln -s /Users/my-user/git-repos/my-extension-repo/ /Users/my-user/git-repos/lnbits/lnbits/extensions/myextension
+````
 
 Each extension has a unique ID. It should be the same as the name of the extension dir and the name that you see in the URL when you are using the extension e.g. http://127.0.0.1:5000/lnurlp/?usr=a2f52f9b396249c7a561f8917a5b2dbd where the ID is a lnurlp.
 It is recommended for the ID to be alphaumeric only (no -, _, . etc).
@@ -1519,7 +1564,6 @@ DO NOT ADD NEW DEPENDENCIES. Try to use the dependencies that are availabe in `p
 If for some reason your extensions must have a new python package to work, and its nees are not met in `pyproject.toml`, you can add a new package using `venv`, or `poerty`:
 
 ```
-sh
 $ poetry add <package>
 # or
 $ ./venv/bin/pip install <package>
@@ -1534,7 +1578,6 @@ LNbits currently supports SQLite and PostgreSQL databases. There is a migration 
 
 **Adding mock data to `mock_data.zip`**
 
-~~`mock_data.zip` contains a few lines of sample SQLite data and is used in automated GitHub test to see whether your migration works in `conv.py`. Run your extension and save a few lines of data into a SQLite `your_extension.sqlite3` file. Unzip `tests/data/mock_data.zip`, add `your_extension.sqlite3`, updated `database.sqlite3` and zip it again. Add the updated `mock_data.zip` to your PR [here](https://github.com/lnbits/). Also please include a readme in the same folder.~~
 
 **Running migration locally**
 
@@ -1559,8 +1602,8 @@ sudo su - postgres -c "psql -c 'CREATE DATABASE migration;'"
 ```
 console
 make test-migration
-```
 sudo su - postgres -c "psql -c 'CREATE ROLE lnbits LOGIN PASSWORD 'lnbits';'"
+````
 
 **Clean migration database afterwards, fails if you try again**
 
@@ -1622,5 +1665,3 @@ initWs: async function () {
 ***
 
 [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides)
-
-

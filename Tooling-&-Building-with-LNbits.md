@@ -104,7 +104,7 @@ It allows:
 * LNURLATM Offline Lightning Payouts. Generates LNURLw link to do withdrawals
 
 You might ask yourself how it is possible to handle payments offline ? 🤯 
-There is a checksum displayed as a pin. This pin is only presented to the buyer after payment. If the buyer reads the seller´s pin, it is a confirmation that the payment has been received by the node. TL:DR: So the trick is, that the PoS can be offline if buyer is online :D
+There is a checksum displayed as a pin. This pin is only presented to the buyer after payment. If the buyer reads the seller´s pin, it is a confirmation that the payment has been received by the node. TL:DR: So the trick is, that the PoS can be offline if the buyer is online :D
 
 ![lnpos](https://user-images.githubusercontent.com/63317640/236645527-b797a43f-d38e-41e2-aa1b-498418b19ee3.png)
 

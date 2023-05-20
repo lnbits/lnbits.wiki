@@ -319,6 +319,8 @@ sudo apt install python3.9-dev gcc build-essential
 
 sudo apt install pkg-config libffi-dev libpq-dev
 
+sudo apt-get install gnupg
+
 sudo apt-get install curl
 
 sudo apt-get install git

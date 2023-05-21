@@ -186,9 +186,9 @@ Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
 [Watch a video tutorial here](https://youtu.be/Iiq4ua5mB2k)
 
-[Github-Code for Arduino can be found here](https://github.com/bitcoin-ring/Bolty) and [here for platform.io](https://ereignishorizont.xyz/bolty/). Please note that the upload via Arduino is not recommended and mostly leads to errors. Try to flash the binaries to the esp with Visual Studio Code or Platform.io. 
-You will need to restart Platformio once so that it offers the "Upload Filesystem Image" (SPIFF) function. Only after you have done that, the Bolty in AP mode shows websites instead of a 404 error when you call the IP.
-It uses the Arduino Library for the NFC Module PN532 which you wiil find 👇🏼 in Resources.
+[Github-Code for Arduino can be found here](https://github.com/bitcoin-ring/Bolty) and [here the binaries](https://ereignishorizont.xyz/bolty/) for the [esptool-js](https://espressif.github.io/esptool-js/). 
+Please note that the upload via Arduino or platform.io is not recommended and will possibly not work. 
+If you can make the Arduino Library work for the NFC Module PN532 which you wiil find 👇🏼 in Resources you´re sort of a hero.
 
 **VERY IMPORTANT ** If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
@@ -295,7 +295,7 @@ Another awesome project by 🕯️ and Ben [available on github](https://github.
 
 Guides
 
-* [Instructions for LNpos, Candy Dispenser, Bitcoin Switch, ATM, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN from [Axel](https://www.twitter.com/axelhamburch/) 
+* [Instructions for LNpos, Candy Dispenser, Bitcoin Switch, ATM, Bolty, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN from [Axel](https://www.twitter.com/axelhamburch/) 
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 
 Code

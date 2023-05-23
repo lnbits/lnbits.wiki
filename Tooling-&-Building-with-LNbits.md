@@ -214,12 +214,12 @@ If you can make the Arduino Library work for the NFC Module PN532 which you wiil
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be)
 and its [GitHub](https://github.com/BitMaker-hub/NerdMiner_v2)
-There also is a german [How-To - Nerdmine Video here](https://youtu.be/G6-vGzs66Kw).
+There also is a [german how-To - Nerdmine Video](https://youtu.be/G6-vGzs66Kw).
 You should in this case flash the esp with [esptool](https://espressif.github.io/esptool-js/) on Chrome or Brave. 
 
 NOTES: 
 - If you get into trouble and it doesnt work properly try flashing the last file first and only afterwards the other three.
-- Make sure to bookmark the IP-address that is shown after installation and opening the webinterface for the first time. This is your future dashboard showing your mining process.
+- Make sure to bookmark the IP-address that is shown after installation when opening the webinterface for the first time. This is your future dashboard showing your mining process.
 
 <img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
 

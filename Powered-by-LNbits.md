@@ -83,6 +83,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 ### NFC Terminals, Cards, Rings & Vouchers 💳
 - [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
 - [HCPP2021 Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge) - Enabling Lightning payments with NFC Badges
+- [BoltCard PoS App](https://play.google.com/store/apps/details?id=org.boltcard.boltcardpos) - Android only PoS app that can handle boltcards and be connected to a LNbits wallet through LNDhub 
 - [Satoshi's Place - UK](https://twitter.com/blackcoffeebtc/status/1571171856123559936?s=19) - Paying with NFC to machines
 - [BitKassa merchants - Belgium](https://twitter.com/BitKassaNL/status/1578822489442222081) - Paying with NFC via WebNFC
 - [BTC Conference Amsterdam - The Netherlands](https://twitter.com/einzie/status/1580140879800852480) - Paying with NFC to machines

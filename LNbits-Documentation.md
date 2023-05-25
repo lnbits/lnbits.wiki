@@ -33,7 +33,7 @@ When you´re not into the technical stuff and neither want to host your funding 
 
 <details><summary>Option 1: poetry (recommended)</summary>
 
-Mininum poetry version has is ^1.2, but it is recommended to use latest poetry. (including OSX)
+Mininum poetry version to have is ^1.2, but it is recommended to use latest poetry. (including OSX)
 
 ```
 sudo apt update

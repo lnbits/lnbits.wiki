@@ -70,6 +70,7 @@ poetry install --only main
 mkdir data
 cp .env.example .env
 # set funding source among other options
+# do not forget to add LNBITS_ADMIN_UI=TRUE
 nano .env 
 
 poetry run lnbits --port 5000 --host 0.0.0.0
@@ -880,7 +881,7 @@ The option is to use [Tailscale](https://tailscale.com) as a private VPN tunnel.
 
 Install Tailscale on your LNbits machine (with the same Tailscale account) and get a private IP for this machine too.
 
-Now, configure your new LNbits instance to point to the Tailscale IP of your Tor node (see the instructions to edit the .env config file). And done! Tailscale will use its tunnel to communicate between both machines.
+Now, configure your new LNbits instance to point to the Tailscale IP of your Tor node (see the instructions to edit the .env config file and please add LNBITS_ADMIN_UI=true if its not given there). And done! Tailscale will use its tunnel to communicate between both machines.
 
 For a documentation on Wireguard please have a look at Hannes Tutorial about how to [setup VPS-LNbits with WireGuard VPN](https://github.com/TrezorHannes/vps-lnbits-wg).
 

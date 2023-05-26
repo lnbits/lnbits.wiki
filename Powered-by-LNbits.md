@@ -94,9 +94,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [NFC Brrr Machine](https://nfc-brrr.com/) - Batchwise generating Paper Boltcards 
 - [Bulk vouchers cards](https://github.com/leesalminen/bulk-boltcards) -  A tool that lets you generate LN voucher cards w/ and btc paper wallets in batch
 - [Bolty - Boltcard Provisioning with an esp32 & PN532](https://youtu.be/Iiq4ua5mB2k) - Issue Boltcards with your own device
-- [Bolt Cards @ CoinCorner](https://www.coincorner.com/BuyTheBoltCard) - Large selection of NTAG424 Bolt cards
-- [Bolt Cards @ LaserEyes](https://lasereyes.cards/buy-now) - Large selection of NTAG424 Bolt cards
-
+- [BoltCards @ CoinCorner](https://www.coincorner.com/BuyTheBoltCard) - Large selection of NTAG424 Bolt cards
+- [BoltCards @ LaserEyes](https://lasereyes.cards/buy-now) - Large selection of NTAG424 Bolt cards
+- [Stickers for BoltCards @ ShopNFC](https://www.shopnfc.com/en/search?controller=search&s=ntag+424#/dfclassic/query=ntag%20424&filter%5Bcategories%5D%5B0%5D=NTAG%20DNA&session_id=a95e10ebbbb0fd81c30159b920abc431&query_name=match_and) - NFC Stickers NTAG424 for BoltCards
 ### Nostr Signing Device
 - [German Video](https://www.youtube.com/watch?v=pt31XJQuGIE&feature=youtu.be) - LNbits Nostr Signing Device. See more in Tooling Section
 

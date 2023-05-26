@@ -18,7 +18,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LNBits JS API](https://github.com/MiguelMedeiros/lnbits-js) - Add LNBits API to your JS application
 - [LNBits Python API](https://github.com/lightningames/pylnbits) -  asyncio/aiohttp python library for LNBits API
 - [LNBits Rust API](https://github.com/0xtlt/lnbits_rust) -  An ergonomic LNBits API Client for Rust.
-- [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNbist server w/ CLI and API. 
+- [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNBits server w/ CLI and API. 
 - [Satdress](https://github.com/fiatjaf/satdress) - Federated Lightning Address Server 
 - [Tunnel ⚡️ Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers 
 - [Lightsats](https://lightsats.com/) - Onboarding newbies to bitcoin using tips (custodian)

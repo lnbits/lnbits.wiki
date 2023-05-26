@@ -113,32 +113,9 @@ LNBITS_DATA_FOLDER=data LNBITS_BACKEND_WALLET_CLASS=LNbitsWallet LNBITS_ENDPOINT
 
 </details>
 
-<details><summary>Option 3: venv (support discontinued!!)</summary>
 
-```
-git clone https://github.com/lnbits/lnbits.git
-cd lnbits
-# ensure you have virtualenv installed, on debian/ubuntu 'apt install python3.9-venv'
-python3.9 -m venv venv
-# If you have problems here, try `sudo apt install -y pkg-config libpq-dev`
-./venv/bin/pip install -r requirements.txt
-# create the data folder and the .env file
-mkdir data && cp .env.example .env
-# build the static files
-./venv/bin/python build.py
-```
 
-**Running the server**
-
-```
-./venv/bin/uvicorn lnbits.__main__:app --port 5000
-```
-
-If you want to host LNbits via clearnet, run with the option `--host 0.0.0.0`.
-
-</details>
-
-<details><summary>Option 4: Fly.io</summary>
+<details><summary>Option 3: Fly.io</summary>
 
 Fly.io is a docker container hosting platform that has a generous free tier. You can host LNbits for free on Fly.io for personal use.
 
@@ -212,7 +189,7 @@ You can use `fly logs` to view the application logs, or `fly ssh console` to get
 
 </details>
 
-<details><summary>Option 5: Docker installation</summary>
+<details><summary>Option 4: Docker installation</summary>
 
 To install using docker you first need to build the docker image as:
 

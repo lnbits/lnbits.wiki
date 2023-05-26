@@ -510,7 +510,7 @@ On restart of LNbits you will find the link to the superuser-AdminUI in your ter
 
 First lfets unterstand what each user can / not do.
 
-Please see the detailed guide from [Calle](https://gist.github.com/callebtc) on how to activate the Admin UI and register your default extensions and allowed users [here](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
+Please see the detailed guide from [Calle](https://gist.github.com/callebtc) on [how to activate the Admin UI and register your default extensions and allowed users here](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f).
 
 ***
 **Super User**

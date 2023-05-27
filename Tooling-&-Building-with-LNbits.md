@@ -188,7 +188,7 @@ Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
 [Github-Code for Arduino can be found here](https://github.com/bitcoin-ring/Bolty) and [here the binaries](https://ereignishorizont.xyz/bolty/) for the [esptool-js](https://espressif.github.io/esptool-js/). 
 Please note that the upload via Arduino or platform.io is not recommended and will possibly not work. 
-If you can make the Arduino Library work for the NFC Module PN532 which you wiil find 👇🏼 in Resources you´re sort of a hero.
+If you can make the Arduino Library work for the NFC Module PN532 which you wiil find 👇🏼 in Resources you´re sort of a hero. Get your Bounty here if you made it https://geyser.fund/project/boltcard
 
 **VERY IMPORTANT ** If you set up a boltcard for this do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 

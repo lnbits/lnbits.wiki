@@ -320,6 +320,9 @@ PCB-Design
 * [PCBWAY](https://pcbway.com/) - Order your own PCB
 * [Microchip](https://microchip.com/) - Order your own PCB
 
+Casing
+* [Generate the template for Lasercuts](https://www.festi.info/boxes.py/) - Wooden Boxes 
+
 
 Other Helpers
 

@@ -19,7 +19,7 @@ The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It 
 On Umbrel it is called docker-compose.yml. 
 Umbrel has made it available in a special way, try this before messing with CLI if you are not firm with it https://apps.umbrel.com/app/lnbits
 
-On Citadel you can fetch it after restart with ```sudo docker restart lnbits-main-1 && sleep 3 && sudo docker logs --tail=100 lnbits-main-1```
+On Citadel you can fetch it with ```sudo docker restart lnbits-main-1 && sleep 3 && sudo docker logs --tail=100 lnbits-main-1```.
 
 On MyNode after you activated the Admin-UI (in your case its in /mnt/hdd/mynode/lnbits/) you should be able to see your superuser-id in the logs at this url http://mynode.local/status or find it in your lnbits directory mentioned above.  If start up messages have scrolled off, use http://mynode.local/apps and restart LNbits with ```sudo systemctl restart lnbits``` and you should be able to see what's happening in the log.
 

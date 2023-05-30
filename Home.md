@@ -47,6 +47,7 @@ Not only are we working on the servers often to test new features but also we wo
 
 ***
 
+## Tip LNbits
 
 If you like this project [send some tip love](https://legend.lnbits.com/paywall/GAqKguK5S8f6w5VNjS9DfK)!
 

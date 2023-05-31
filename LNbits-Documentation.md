@@ -913,6 +913,8 @@ WorkingDirectory=/home/lnbits/lnbits
 ExecStart=/home/lnbits/.local/bin/poetry run lnbits
 # replace with the user that you're running LNbits on
 User=lnbits
+# Making a file masking of denying on reading files to all other users
+UMask=0027
 Restart=always
 TimeoutSec=120
 RestartSec=30

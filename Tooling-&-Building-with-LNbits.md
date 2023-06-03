@@ -156,9 +156,7 @@ Further info see 👇 Resources.
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
 
 Some notes on the beertap: 
-Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi.
-
-For a smaller and cheaper version pls see the PlebTap version explained in detail in 👇 Resources
+Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your [beertap on a raspberry pi (see Code variations and a smaller and cheaper version pls see 👇 Resources
 
 In the resources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
 

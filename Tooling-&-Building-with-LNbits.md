@@ -148,7 +148,8 @@ The hardwarewallet is a very cheap solution for builders. The projects´ [code a
     
 ## Bitcoin Switch - turn things on with bitcoin
 
-Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/cryptoteun/awesome-lnbits). Further info see 👇 Resources.
+Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits). 
+Further info see 👇 Resources.
 
 [Link to the Github Repo](https://github.com/lnbits/bitcoinSwitch)
 

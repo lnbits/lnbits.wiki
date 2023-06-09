@@ -269,7 +269,7 @@ A very interesting topic. Have a look at the following introductions, solutions,
 * [Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
 * [Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
 * [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
-* [LoraCaster](https://github.com/valerio-vaccaro/LoraCaster)
+* [LoraCaster](https://github.com/valerio-vaccaro/LoraCaster) - Lora Caster github
 * [APRS](http://www.aprs.org/) - Automatic Packet Reporting System
 * [Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
 * [Arduino-Nostr library](https://github.com/lnbits/arduino-nostr) + [Meshtastic](https://meshtastic.org/)

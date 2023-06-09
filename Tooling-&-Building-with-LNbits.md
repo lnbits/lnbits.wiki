@@ -12,7 +12,7 @@ When you are new to building start with this [MakerBits presentations from Ben A
 | [Nostr Signing Device](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#nostr-signing-device) | [Archade Machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#arcade-machine) | [Gerty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#gerty---your-personal-bitcoin-assistant) | [ATM](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#atm---deposit-and-withdraw-in-your-shop-or-meetup) | [LNPoS](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lnpos-terminal---an-offline-terminal-for-merchants) | [NFC POS Terminal](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#pos-terminal-with-nfc-and-a-printer) | [Hardware Wallet](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#hardware-wallet--build-your-own-stack-harder) | [Bitcoin Switch](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bitcoin-switch---turn-things-on-with-bitcoin) | [Vending machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#vending-machine-offline) | [Bolty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bolty---a-boltcard-provisioning-device) | [Nerdminer](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#esp32-miner-aka-nerdminer-%EF%B8%8F)
 | 
 
-| [BTClock](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#btclock) | [Lora and Mesh Networking](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lora-and-mesh-networking) | [Bottle LED Wall](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#LED-Bottle-Matrix-Wall) | 
+| [BTClock](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#btclock) | Lora and Mesh Networking](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lora-and-mesh-networking) | [Bottle LED Wall](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#LED-Bottle-Matrix-Wall) | 
 
 | [HELPERS & RESOURCES](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources) | 
 
@@ -269,6 +269,7 @@ A very interesting topic. Have a look at the following introductions, solutions,
 * [Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
 * [Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
 * [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
+* [LoraCaster](https://github.com/valerio-vaccaro/LoraCaster)
 * [APRS](http://www.aprs.org/) - Automatic Packet Reporting System
 * [Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
 * [Arduino-Nostr library](https://github.com/lnbits/arduino-nostr) + [Meshtastic](https://meshtastic.org/)

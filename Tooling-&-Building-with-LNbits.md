@@ -66,16 +66,16 @@ Gerty made by [Black Coffee](https://github.com/blackcoffeexbt) will keep you up
 
 What does Gerty show?
 
-*     Current block height
-*     A list of Satoshi's quotes from bitcointalk.org
-*     Your LNbits wallet balance
-*     An onchain dashboard
-*     A lightning dashboard
-*     A mining dashboard
-*     Current Bitcoin price in your preferred currency
-*     Website status check
-*     Mempool fees [coming soon]
-*     Samourai Whirlpool dashboard [coming soon]
+- Current block height
+- A list of Satoshi's quotes from bitcointalk.org
+- Your LNbits wallet balance
+- An onchain dashboard
+- A lightning dashboard
+- A mining dashboard
+- Current Bitcoin price in your preferred currency
+- Website status check
+- Mempool fees [coming soon]
+- Samourai Whirlpool dashboard [coming soon]
 
 
 Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.

@@ -79,7 +79,7 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 - [Discord Bot](https://github.com/lnbits/discordbot) - Provide LNbits wallets for all your Discord users
 - [DJ Livestream](https://github.com/lnbits/livestream-extension) - DJs receive tips live and split with a producer
 - [Events](https://github.com/lnbits/events) - Sell and register event tickets
-- [Gerty](https://github.com/lnbits/gerty) - Use this extension for your Gerty gadgets
+- [Gerty](https://github.com/lnbits/gerty) - Use this extension for your Gerty gadgets. See Tooling-Section for the HW-requirements.
 - [Hivemind](https://github.com/lnbits/hivemind) - Peer-to-Peer Oracle Protocol which absorbs accurate data into a blockchain so that Bitcoin-users can speculate in on-chain Prediction Markets.
 - [Invoices](https://github.com/lnbits/invoices) - Create invoices that you can send to your client to pay online over Lightning
 - [Jukebox](https://github.com/lnbits/jukebox) - Easily create a jukebox using Spotify/LNbits

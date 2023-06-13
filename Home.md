@@ -37,6 +37,7 @@ Not only are we working on the servers often to test new features but also we wo
 ## Supported wallets 
 
 [Wallets that support LNURL](https://github.com/fiatjaf/lnurl-rfc#lnurl-documents)
+
 [Wallet comparison](https://darthcoin.substack.com/p/lightning-wallets-comparison?s=r)
 
 

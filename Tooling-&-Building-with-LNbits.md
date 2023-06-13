@@ -64,9 +64,9 @@ Build your own lightning powered arcade console games machine using the LNbits [
 
 Gerty made by [Black Coffee](https://github.com/blackcoffeexbt) will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
 
-Hardware-Requirements and setup can be found in a [separate repo](https://github.com/lnbits/gerty-hardware).
 Gerty can run from it’s internal battery or can be powered via a USB-C connection and will update at regular intervals chosen by also you.
 You can get the kit [from the LNbits shop](https://shop.lnbits.com/product/gerty-a-bitcoin-assistant) or build your own.
+Hardware-Requirements and setup can be found in a [separate repo](https://github.com/lnbits/gerty-hardware).
 
 ![226032862-677c3d95-60e0-493b-9c0e-622f03aaf613](https://user-images.githubusercontent.com/63317640/236645436-5be922b8-ffc0-41f7-93ce-389151caebf4.png)
 

@@ -1357,7 +1357,10 @@ If your LNbits instance is using python 3.10 it could be affected by [this issue
 
 LNbits is a powerful solution for merchants, due to the easy setup with various extensions, that can be used for many scenarios.
 
-[Here is an overview of the LNbits tools available for a small restaurant as well as a hotel](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
+If you run a webshop you might want to install the [Woocommerce Plugin](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/). Please note that you also need the SatsPay Server extension installed in the wallet you connect your webshop to. If you would -next to bitcoin via lightning- also like to take onchain btc as a payment method you have to also add the onchain extension. You can find all repos and their setup guides/repos in the extensions section.
+
+
+[Also find the LNbits tools available for a small restaurant as well as a hotel described here by DarthCoin](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
 
 </details>
 

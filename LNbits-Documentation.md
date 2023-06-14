@@ -475,7 +475,7 @@ Now go to your LNbits .env file and edit it with your specific funding source, u
     
 <details><summary>Funding source is in a cloud</summary>
 
-This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) lnd.conf cannot be edited. 
+This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) config-files like lnd.conf or the .env cannot be edited. 
 
 Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
 

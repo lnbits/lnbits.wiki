@@ -200,7 +200,7 @@ A few links where you can buy such
 
 These do not use LNbits but the same hardware that we use and are incredibly interesting.
 
-## Bolty - a Boltcard Provisioning Device
+### Bolty - a Boltcard Provisioning Device
 
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
 Also you can do a device yourself (based on an esp32) that can write Boltcards.
@@ -232,7 +232,7 @@ If you can make the Arduino Library work for the NFC Module PN532 which you wiil
 12. for the setup it asks for a username and password: "bolty" for both
 ```
 
-## ESP32 Miner aka Nerdminer ⛏️
+### ESP32 Miner aka Nerdminer ⛏️
 
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be) and also [this still from v1 though](https://www.youtube.com/watch?v=cI0fCBFyQok)

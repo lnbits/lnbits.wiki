@@ -193,6 +193,13 @@ A few links where you can buy such
 - https://www.alibaba.com/product-detail/24-Hours-Service-Smart-No-Cash_1600260275661.html?fromMSite=true
 
 
+
+***
+
+## More Fun Projects
+
+These do not use LNbits but the same hardware that we use and are incredibly interesting.
+
 ## Bolty - a Boltcard Provisioning Device
 
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
@@ -245,12 +252,6 @@ Expect to find a block within 1 Trillion Years 😂💫
 
 ![photo_2023-05-14_21-37-22](https://github.com/lnbits/lnbits/assets/63317640/ebf072cc-9c53-45e7-bec5-7ceaf3eff476)
 
-
-***
-
-## More Fun Projects
-
-These do not use LNbits but the same hardware that we use and are incredibly interesting.
 
 ### BTClock
 

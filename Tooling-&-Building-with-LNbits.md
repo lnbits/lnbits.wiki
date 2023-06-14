@@ -359,9 +359,10 @@ Other Helpers
 * [Setup a pi with one command](https://github.com/Calychas/ansible-pi) - Ansible Pi setup
 
 
-Web-Development
+Web-Page needed and no plan ?
 
 * [FOSS WYSIWYG Web Builder](https://wysiwyg-web-builder.de.uptodown.com/windows/download) - Uptodown
+* [Hocoos Page-Builder](https://hocoos.com/) - AI WYSIWYG tool
 
 
 ***

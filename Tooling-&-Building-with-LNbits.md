@@ -253,6 +253,8 @@ Expect to find a block within 1 Trillion Years 😂💫
 ![photo_2023-05-14_21-37-22](https://github.com/lnbits/lnbits/assets/63317640/ebf072cc-9c53-45e7-bec5-7ceaf3eff476)
 
 
+There now also is a [solar-powered version](https://twitter.com/Silexperience/status/1669080686953652231) :P
+
 ### BTClock
 
 ![btlcock1](https://user-images.githubusercontent.com/63317640/236645582-44ff4a04-707d-4f34-ae3a-d854910bf44e.png)

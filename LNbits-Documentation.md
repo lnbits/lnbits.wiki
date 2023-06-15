@@ -301,7 +301,7 @@ sudo apt install python3.9 python3.9-distutils
 
 sudo apt install python3.9-dev gcc build-essential
 
-sudo apt install pkg-config libffi-dev libpq-dev
+sudo apt install pkg-config libffi-dev libpq-dev libssl-dev
 
 sudo apt-get install gnupg
 

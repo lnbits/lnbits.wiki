@@ -62,6 +62,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Feed the Shitcoin-Oskar](https://shitcoinoscar.com/) - Feed fishes with LN payments
 - [Plebtab Beertap Solutions](https://twitter.com/BitcoinNewsCom/status/1650205236961615873) - Adapter for 5l netal keks
 - [LNFeed.me](https://lnfeed.me/) - Candy dispenser in online mode
+- [Tanglesheep](https://www.tanglesheep.com/) - Feeding sheep via LN
+- [Feeding Birds](https://www.youtube.com/live/1wVxmdBk6ww?feature=share) - Rooftop installation
+
 
 #### Cocktailtap 🍸
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)

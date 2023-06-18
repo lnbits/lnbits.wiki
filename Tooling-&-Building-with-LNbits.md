@@ -367,6 +367,9 @@ Web-Page needed and no plan ?
 * [FOSS WYSIWYG Web Builder](https://wysiwyg-web-builder.de.uptodown.com/windows/download) - Uptodown
 * [Hocoos Page-Builder](https://hocoos.com/) - AI WYSIWYG tool
 
+Grafical QR Codes 
+* [Nicer QR-Code](https://twitter.com/brandonstlucas/status/1670224050860195841) - generated with AI, payable with bicoin via LN
+
 
 ***
 

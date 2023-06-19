@@ -1,5 +1,7 @@
 
-![photo_2023-02-23_23-51-23](https://user-images.githubusercontent.com/63317640/221048729-50f91506-0e04-4843-9e07-924092c0b206.jpg)
+![decentralize](https://github.com/lnbits/lnbits/assets/63317640/fc75f80e-ce2e-4e5e-991a-da07e27f20cb)
+
+
 
 Installable Extensions and their decentralization came to life thanks to incredible [motorina0](https://github.com/motorina0).
 Like WordPress, we will maintain a vetted collection of extensions, but each user is also free to install existing 3rd party ones - and to [create own LNbits extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits). The extension manifest is on a public repo anyone can submit to. 

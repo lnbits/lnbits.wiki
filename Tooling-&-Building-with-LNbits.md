@@ -110,6 +110,10 @@ The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware t
 
 If you have questions on building the Fossa please check the github or come to the [makerbits group](https://t.me/makerbits).
   
+### The Bat-ATM 🦇
+Not ready yet, but [check this out](https://twitter.com/cutthepretence/status/1656982319067013123)
+Leigh has made this fun ATM and is working on it as you read this.
+
 ## LNPoS Terminal - an offline terminal for merchants
 
 The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 

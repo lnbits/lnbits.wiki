@@ -1489,6 +1489,15 @@ bash
 make format
 ```
 
+Precommit hooks
+=====
+
+This ensures that all commits adhere to the formatting and linting rules.
+
+```bash
+make install-pre-commit-hook
+```
+
 Run mypy checks:
 
 ```

@@ -368,7 +368,7 @@ Other Helpers
 
 Web-Page needed and no plan ?
 
-* [FOSS WYSIWYG Web Builder](https://wysiwyg-web-builder.de.uptodown.com/windows/download) - Uptodown
+* [FOSS WYSIWYG Web Builder](https://www.ambiera.com/rocketcake/de/download.html) - RocketCake
 * [Hocoos Page-Builder](https://hocoos.com/) - AI WYSIWYG tool
 
 Grafical QR Codes 

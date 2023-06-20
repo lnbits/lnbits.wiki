@@ -64,6 +64,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LNFeed.me](https://lnfeed.me/) - Candy dispenser in online mode
 - [Tanglesheep](https://www.tanglesheep.com/) - Feeding sheep via LN
 - [Feeding Birds](https://www.youtube.com/live/a-6y4feM4mM) - Rooftop installation
+- [Memebox](https://youtube.com/shorts/WnGgTNs6b8E?feature=share4) - vocal memes and light on payments 
 
 
 #### Cocktailtap 🍸

@@ -63,7 +63,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Plebtab Beertap Solutions](https://twitter.com/BitcoinNewsCom/status/1650205236961615873) - Adapter for 5l netal keks
 - [LNFeed.me](https://lnfeed.me/) - Candy dispenser in online mode
 - [Tanglesheep](https://www.tanglesheep.com/) - Feeding sheep via LN
-- [Feeding Birds](https://www.youtube.com/live/1wVxmdBk6ww?feature=share) - Rooftop installation
+- [Feeding Birds](https://www.youtube.com/live/a-6y4feM4mM) - Rooftop installation
 
 
 #### Cocktailtap 🍸

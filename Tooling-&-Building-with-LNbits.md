@@ -374,6 +374,8 @@ Web-Page needed and no plan ?
 Grafical QR Codes 
 * [Nicer QR-Code](https://twitter.com/brandonstlucas/status/1670224050860195841) - generated with AI, payable with bicoin via LN
 
+Bitcoin Sounds
+* [Music and Vocals](https://www.myinstants.com/de/search/?name=Bitcoin) - originally build by Bencore for the [Memebox](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#bitcoin-switch-%EF%B8%8F)
 
 ***
 

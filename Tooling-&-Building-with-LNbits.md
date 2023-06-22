@@ -1,6 +1,6 @@
 ## Building hardware tools
 
-LNbits has all sorts of open APIs and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! 
+LNbits has all sorts of [open APIs](https://legend.lnbits.com/docs) and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! 
 
 When you are new to building start with this [MakerBits presentations from Ben Arc](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) about building gadgets based on LNbits. Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you need help with a project - we got you! 
 

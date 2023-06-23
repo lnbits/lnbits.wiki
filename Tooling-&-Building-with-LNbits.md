@@ -89,7 +89,8 @@ Hardware-Requirements and setup can be found in a [separate repo](https://github
 
 The ATM has two versions, one for coins only and one for coins + papershitcoins. 
 
-Coins only ATM: 
+### Coins only ATM
+ 
 This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zero), a coin acceptor, a display, a 3D printed case, and a Bitcoin Lightning wallet as a funding source. It exchanges fiat coins for valuable Bitcoin Lightning ⚡ Satoshis. 
 
 The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone wallet. It works with LNbits as well based on BTCPay server, LNTXBOT is not longer an option. You can get the components as individual parts and build the case yourself e.g. from [Fulmo](https://www.Fulmo.org) who also made a [guide](https://blog.fulmo.org/the-lightningatm-pocket-edition/) on it. The code can be found on [the ATM github project page](https://github.com/21isenough/LightningATM) and needs to be run with the extension LNURLdevice->POS.
@@ -102,7 +103,8 @@ So heres a guide on [how to connect the Pocket ATM to a LNbits wallet 🧡 ](htt
 
 
 
-Big (FOSSA) ATM : 
+### Big (FOSSA) ATM 
+
 The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware that [the Fossa ATM uses another code base](https://github.com/lnbits/fossa/).
 [Black Coffee](https://github.com/blackcoffeexbt) made a [nice enclosure for the Fossa ATM](https://github.com/blackcoffeexbt/fossa/tree/feature/wt32-sc01-case/3DPrints)
 

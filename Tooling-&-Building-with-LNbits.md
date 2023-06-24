@@ -38,7 +38,7 @@ When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](h
 
 ## NOSTR Signing Device
 
-[This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html). Install it onto your ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/). For connection to a Mac make sure to have a UART Bridge installed (see Important section).
+[This very cheap off the shelf nostr signing device](https://github.com/lnbits/nostr-signing-device) is designed to work with Lilygos [Tdisplay](https://www.aliexpress.com/item/33048962331.html). Install it onto your ESP32 with [this installer](https://lnbits.github.io/nostr-signing-device/installer/). For connection to a Mac make sure to have a UART Bridge installed (see Important section ☝️).
 
 For use with the horse browser extension https://github.com/fiatjaf/horse. The extension for Chrome can be downloaded [here](https://chrome.google.com/webstore/detail/horse/ogdjeglchjlenflecdcoonkngmmipcoe)
 

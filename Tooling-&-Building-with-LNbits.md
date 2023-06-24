@@ -45,7 +45,7 @@ For use with the horse browser extension https://github.com/fiatjaf/horse. The e
 Have a look at [this tweet](https://twitter.com/arcbtc/status/1635358422781808640) from Ben on how to set it up and use it.
 If you speak german also [this video](https://www.youtube.com/watch?v=pt31XJQuGIE&feature=youtu.be) might help you.
 
-Data is sent to/from the Signing Device over webdev Serial, not the most secure data transmission method, but x1000 better than storing the privatekey on a computer. Clients could support sending to the device directly, but using is Nos2X is far more convenient.
+Data is sent to/from the Signing Device over webdev Serial, not the most secure data transmission method, but x1000 better than storing the privatekey on a computer. Clients could support sending to the device directly.
 
 <img width="293" alt="Bildschirm­foto 2023-03-17 um 21 17 24" src="https://user-images.githubusercontent.com/63317640/226027224-08ef82c5-2003-410c-af48-3efe06b249a5.png">
 

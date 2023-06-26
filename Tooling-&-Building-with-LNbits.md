@@ -31,7 +31,7 @@ When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](h
 * TT-Go Display S3: The colour of the tab of the screen protector film tells you which controller exactly (ST7735_redtab, ST7735_blacktag, ST7735_greetab, greentab128, ..) has been used to build it. Keep it to be able to debug if you programm yourself and the screen does not display graphics correctly, e.g. colours wrong, mirrored images, or stray pixels at the edges. If you ever need to do this, there is an epic guide on [adjusting for different displays](https://github.com/lnbits/fossa/tree/main/libraries/TFT_eSPI)
 * Always use lowercase ```lnurl239xx``` instead of ```LNURLl239xx```
 * Adding ```lightning:```lnurl1234xyz will create a QR that requests to open the users wallet for this invoice on scan (last installed lightning app on iOS, setting in Android)
-* If you are [flashing an esp32 via web it will only work with these browsers](https://caniuse.com/web-serial) (TL:DR Chrome, Edge & Opera).
+* If you are [flashing an esp32 via web will only work with these browsers](https://caniuse.com/web-serial) (TL:DR Chrome, Edge & Opera).
 
 
 ***

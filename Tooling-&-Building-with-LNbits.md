@@ -133,6 +133,8 @@ There is a checksum displayed as a pin. This pin is only presented to the buyer 
 
 If you are using a T-Display you can [find a tutorial here](https://www.youtube.com/watch?v=rOmO3GhsPts&embeds_euri=https%3A%2F%2Ftwitter.com%2F&feature=emb_logo).
 
+Have a look also at the [TinyPoS solution](https://github.com/ccadic/LN-TinyPOS) - a LNPoS on a keychain :)
+
 There also is a [version](https://github.com/arcbtc/M5StackSats) for the [M5Stack](https://m5stack.com/products/face).
 
 ![Bildschirmfoto 2023-05-10 um 21 02 46](https://github.com/lnbits/lnbits/assets/63317640/5caa5a35-b77c-4b60-b67f-abe679863cda)
@@ -315,6 +317,13 @@ Make lights not waste !
 
 Another awesome project by 🕯️ and Ben [available on github](https://github.com/arcbtc/LED-Matrix-Wall).
 
+### LED Price Ticker
+
+[A lamp](https://github.com/Egge7/BitcoinPriceLED) whichs colour represents the btc price.
+
+
+
+
 ***
 
 ## Resources
@@ -341,6 +350,9 @@ Libraries
 * [Platform.io Nostr library](https://registry.platformio.org/libraries/blackcoffeexbt/Nostr) - Platform.io library for Nostr
 
 _Concerning Nostr and LoRa also see LoRa section for a lib_
+
+Hardware
+* [dev board with a built-in, high-resolution, IPS-color display](https://www.crowdsupply.com/morpheans/morphesp-240#products) - Morpheus esp32
 
 PCB-Design
 

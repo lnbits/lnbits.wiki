@@ -45,12 +45,12 @@ sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.9 python3.9-distutils
 curl -sSL https://install.python-poetry.org | python3 -
 # Once the above poetry install is completed, use the installation path printed to the terminal and replace in the following command
-export PATH="/home/user/.local/bin:$PATH" 
-poetry env use python3.9
+export PATH="/home/user/.local/bin:$PATH"
 
 # Fetch and install LNbits
 git clone https://github.com/lnbits/lnbits.git
 cd lnbits
+poetry env use python3.9
 poetry install --only main
 mkdir data
 cp .env.example .env

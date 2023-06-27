@@ -38,41 +38,26 @@ Mininum poetry version to have is ^1.2, but it is recommended to use latest poet
 ```
 sudo apt update
 sudo apt upgrade -y
+sudo apt install gnupg git curl software-properties-common
 
-sudo apt-get install curl
-sudo apt-get install git
-sudo apt-get install gnupg
-
-git clone https://github.com/lnbits/lnbits.git
-cd lnbits
-
-sudo apt update
-sudo apt install software-properties-common
+# Install python 3.9
 sudo add-apt-repository ppa:deadsnakes/ppa
-
-# if you are on ssh connection type this, or else you may loose the connection
-sudo reboot
-
 sudo apt install python3.9 python3.9-distutils
-
 curl -sSL https://install.python-poetry.org | python3 -
 # Once the above poetry install is completed, use the installation path printed to the terminal and replace in the following command
 export PATH="/home/user/.local/bin:$PATH" 
-
-# check your python installed version:
-python3 --version
-
-# skip next line if python 3.9 already is installed.
 poetry env use python3.9
 
+# Fetch and install LNbits
+git clone https://github.com/lnbits/lnbits.git
+cd lnbits
 poetry install --only main
-
 mkdir data
 cp .env.example .env
-# set funding source among other options
-# do not forget to add LNBITS_ADMIN_UI=TRUE
-nano .env 
 
+nano .env # set funding source among other options, to access admin UI use LNBITS_ADMIN_UI=TRUE
+
+# Run LNbits
 poetry run lnbits --port 5000 --host 0.0.0.0
 ```
 

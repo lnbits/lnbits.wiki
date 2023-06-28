@@ -1652,6 +1652,8 @@ initWs: async function () {
 },
 ```
 
+You can also find a [webhook-library / examples here](https://github.com/blakejakopovic/lightning_rs_webhook/tree/master/examples/lnbits)
+
 </details>
 
 <details><summary>API reference</summary>

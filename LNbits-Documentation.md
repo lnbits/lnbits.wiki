@@ -1335,8 +1335,12 @@ You can find all extension repos and their setup guides/repos in the extensions 
 
 You can import the wallet to an app like Zeus or BlueWallet by scanning the invoice or admin QR from the LNDhub extension to see what is happening as you go or save the url to to the LNbits wallet your mobile homescreen. 
 
+Have a look at this video walk-through on how to [set yourself up as a merchant](https://www.youtube.com/watch?v=nzSizjXli1U).
 
-[You can also find the LNbits tools available for a small restaurant as well as a hotel described here by DarthCoin](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
+
+You can also find the LNbits [tools available for a small restaurant as well as a hotel described here by DarthCoin](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
+
+
 
 </details>
 

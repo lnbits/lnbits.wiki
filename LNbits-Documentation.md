@@ -1151,7 +1151,7 @@ Please refer to [this very detailed guide about the backup & restore process](ht
 
 
 
-<details><summary>Funding my LNbits wallet from my node doesn't work.</summary>
+<details><summary>Funding my LNbits wallet from my node doesn't work</summary>
 
 If you want to send sats from the same node that is the funding source of your LNbits, you will need to edit the lnd.conf file. The parameters to be included are:
 
@@ -1196,7 +1196,7 @@ Let´s try a few of the most possible problems and their solutions. First choose
 
 </details>
 
-<details><summary>Can I prevent others from generating wallets on my node?</summary>
+<details><summary>Prevent others from generating wallets on my lnbits</summary>
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
 >Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Extensions">more info about the superuser and the admin in Installation->Additional Guides</a></li>
   <p>Please note that all entries in the .env file will not be the taken into account anylonger once you activated the admin extension.</p>
@@ -1232,7 +1232,7 @@ You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to cha
     </ul>
 </details>
 
-<details><summary>LNURL for a lightning-address vice versa ?</summary>
+<details><summary>LNURL for a lightning-address vice versa</summary>
 
 Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com)
 
@@ -1247,7 +1247,7 @@ Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](
 
 </details>
 
-<details><summary>Deposit onchain BTC to LNbits ?</summary>
+<details><summary>Deposit onchain BTC to LNbits</summary>
 
 There are multiple ways to exchange sats from onchain btc to LN btc (resp. to LNbits).
 
@@ -1277,7 +1277,7 @@ Keep in mind that this is a separate wallet, not the LN btc one that is represen
 
 </details>
    
-<details><summary>See payment details?</summary>
+<details><summary>Payment details</summary>
 When you receive a payment in LNbits, the transaction log will display only a resumed type of the transaction. 
 
 ![lnbits-tx-log](https://i.postimg.cc/gk2FMFG9/lnbits-tx-log.png)

@@ -116,7 +116,8 @@ If you have questions on building the Fossa please check the github or come to t
   
 Be creative with the casing !
 
-![photo_2023-06-29_00-37-05](https://github.com/lnbits/lnbits/assets/63317640/8438d49e-ecf7-4a1f-ba39-5e164f2d37c7)
+
+![photo_2023-06-29_00-37-05](https://github.com/lnbits/lnbits/assets/63317640/0e200b2b-50f9-401d-a6f4-4f85f80b5b35)
 
 https://github.com/lnbits/lnbits/assets/63317640/a05e7cc7-be30-4d2c-bd99-cd979c937630
 

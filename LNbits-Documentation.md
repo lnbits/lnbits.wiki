@@ -1202,7 +1202,9 @@ Let´s try a few of the most possible problems and their solutions. First choose
   <p>Please note that all entries in the .env file will not be the taken into account anylonger once you activated the admin extension.</p>
 </details>
 
-<details><summary>Customize the invoice expiry timeframe?</summary>
+</details>
+
+<details><summary>Customize the invoice expiry timeframe</summary>
 <p> 
     <ul>Now you can generate invoices with a custom expiry. Compatible with backends: LndRestWallet, LndWallet, CoreLightningWallet, EclairWallet, LnbitsWallet, SparkWallet so far!</ul>
   

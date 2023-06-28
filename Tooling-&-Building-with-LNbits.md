@@ -114,6 +114,13 @@ The Fossa needs to be run with the extension LNURLdevice->ATM. Please be aware t
 
 If you have questions on building the Fossa please check the github or come to the [makerbits group](https://t.me/makerbits).
   
+Be creative with the casing !
+
+![photo_2023-06-29_00-37-05](https://github.com/lnbits/lnbits/assets/63317640/8438d49e-ecf7-4a1f-ba39-5e164f2d37c7)
+
+https://github.com/lnbits/lnbits/assets/63317640/a05e7cc7-be30-4d2c-bd99-cd979c937630
+
+
 ### The Bat-ATM 🦇
 Not ready yet, but [check this out](https://twitter.com/cutthepretence/status/1656982319067013123)
 Leigh has made this fun ATM and is working on it as you read this.

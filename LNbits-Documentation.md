@@ -1196,28 +1196,13 @@ Let´s try a few of the most possible problems and their solutions. First choose
 
 </details>
 
-<details><summary>LNbits is running via Tor only, you want to offer public LN services via https</summary>
-
-For this we need to partially open LNbits to a clearnet (domain/IP) through a https SSL certificate. Follow the instructions from LNbits using [caddy installation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). You need to have a domain and to be able to configure a CNAME for your DNS record as well as generate a subdomain dedicated to your LNbits instance like eg. lnbits.yourdomain.com. You also need access to your internet router to open the https port (usually 443) and forward it your LNbits IP within your LAN (usually 80). The ports might depend on your node implementation if those ports do not work please ask for them in a help group of your node supplier.
-
-You can also follow the Apache installation option, explained in the [LNbits installation manual](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides).
-
-If you run LNbits from a bundle node (Umbrel, myNode, Embassy, Raspiblitz etc), you can follow [this extensive guide](https://github.com/TrezorHannes/vps-lnbits) with many options to switch your Tor only LNbits into a clearnet LNbits. For Citadel there is a HTTPS Option in your manual to activate https for LNbits in the newest version.
-
-</details>
-
-</details>
-
 <details><summary>Can I prevent others from generating wallets on my node?</summary>
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
-  <ul>
-   <li>Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a></li>
-   <li>Configure allowed users and extensions <a href="https://github.com/lnbits/usermanager">via the Usermanager-Extension</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides">more info about the superuser and the admin in Installation->Additional Guides</a></li>
-  </ul>
-  <p>Please note that all entries in the .env file will not be the taken into account once you activated the admin extension.</p>
+>Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Extensions">more info about the superuser and the admin in Installation->Additional Guides</a></li>
+  <p>Please note that all entries in the .env file will not be the taken into account anylonger once you activated the admin extension.</p>
 </details>
 
-<details><summary>How to customize the invoice expiry timeframe?</summary>
+<details><summary>Customize the invoice expiry timeframe?</summary>
 <p> 
     <ul>Now you can generate invoices with a custom expiry. Compatible with backends: LndRestWallet, LndWallet, CoreLightningWallet, EclairWallet, LnbitsWallet, SparkWallet so far!</ul>
   
@@ -1227,7 +1212,7 @@ You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to cha
 </details>
 
 
-<details><summary>Wallet-URL deleted, are my funds safu ?</summary>
+<details><summary>Wallet-URL deleted</summary>
     <ul>
       <li>
         <details><summary>Wallet on demo server legend.lnbits</summary>
@@ -1245,7 +1230,7 @@ You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to cha
     </ul>
 </details>
 
-<details><summary>Where can I find the LNURL for a lightning-address vice versa ?</summary>
+<details><summary>LNURL for a lightning-address vice versa ?</summary>
 
 Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com)
 
@@ -1260,7 +1245,7 @@ Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](
 
 </details>
 
-<details><summary>Can I deposit onchain BTC to LNbits ?</summary>
+<details><summary>Deposit onchain BTC to LNbits ?</summary>
 
 There are multiple ways to exchange sats from onchain btc to LN btc (resp. to LNbits).
 
@@ -1277,7 +1262,7 @@ The procedure is simple: user sends onchain btc to the swap service and provides
 
 Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. This leads to more space in your LN channels to be able to receive new fresh sats.
 
-*Procedure for those without a bicoin hardware wallet:**
+*Procedure for those without a bitcoin hardware wallet:**
 
 * Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a safe place.
 * Go to wallet information and copy the xpub.
@@ -1290,7 +1275,7 @@ Keep in mind that this is a separate wallet, not the LN btc one that is represen
 
 </details>
    
-<details><summary>Where can I see payment details?</summary>
+<details><summary>See payment details?</summary>
 When you receive a payment in LNbits, the transaction log will display only a resumed type of the transaction. 
 
 ![lnbits-tx-log](https://i.postimg.cc/gk2FMFG9/lnbits-tx-log.png)
@@ -1301,7 +1286,7 @@ If you click on those arrows, a details popup shows attached messages as well as
 
 </details>
  
-<details><summary>Can I configure a name to the payments I make?</summary>
+<details><summary>Configure a name to appear within payments</summary>
 
 In LNbits this is currently not possible to do - but to receive. This is only possible if the sender's LN wallet supports [LUD-18](https://github.com/lnurl/luds) (nameDesc) like e.g. [Open Bitcion Wallet - OBW](https://darthcoin.substack.com/p/obw-open-bitcoin-wallet) or [Blixt node](https://darthcoin.substack.com/p/getting-started-with-blixt-mobile) does. 
 
@@ -1312,15 +1297,14 @@ You will then see an alias/pseudonym in the details section of your LNbits trans
 </details>
 
 
-<details><summary>How to import your LNbits wallet in an app</summary>
+<details><summary>Import your LNbits wallet in an app</summary>
 
 Open your LNbits with the account / wallet you want to use, go to "manage extensions" and activate the LNDHUB extension.
 Open the LNDHUB extension, choose the wallet you want to use and scan either the "admin" or "invoice only" QR, depending on the security level you want for that wallet.
 
 You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a lndhub account whereby BW supports more than one such wallet. 
 
-When doing we recommend to as well set the LN network URI to the one of your own node. 
-
+When doing this we recommend to as well set the LN network URI to the one of your own node. 
 If your LNbits instance is Tor only, you also have to use theose apps with Tor activated. Also in this case you need to open the LNbits page through your Tor .onion address.
 
 </details>

@@ -1644,6 +1644,20 @@ initWs: async function () {
 
 You can also find a [webhook-library / examples here](https://github.com/blakejakopovic/lightning_rs_webhook/tree/master/examples/lnbits)
 
+    register_killswitch() and unregister_killswitch(): These functions are responsible for starting and stopping a background task called killswitch_task(). The task periodically checks the LNbits status manifest for a killswitch signal and switches to the VoidWallet if the killswitch is triggered.
+
+    register_watchdog() and unregister_watchdog(): These functions are responsible for starting and stopping a background task called watchdog_task(). The task monitors the LNbits balance and node balance and switches to the VoidWallet if a specific balance delta is reached.
+
+    register_task_listeners(): This function registers an invoice listener queue for core tasks. Incoming payments in this queue trigger signals sent to other extensions and fulfill other core tasks, such as dispatching webhooks.
+
+    wait_for_paid_invoices(): This function is an infinite loop that waits for paid invoices in the invoice_paid_queue. It dispatches events to all extensions, sends webhooks, and handles balance notifications.
+
+    dispatch_api_invoice_listeners(): This function emits events to invoice listeners subscribed from the API. It sends invoice paid events to the specified channels.
+
+    dispatch_webhook(): This function dispatches a webhook to the specified webhook URL using the httpx library. It sends a POST request with payment data as JSON and marks the webhook status based on the response.
+
+    mark_webhook_sent(): This function updates the webhook status of a payment in the database.
+
 </details>
 
 <details><summary>API reference</summary>

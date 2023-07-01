@@ -153,7 +153,7 @@ There also is a [version](https://github.com/arcbtc/M5StackSats) for the [M5Stac
 
 
     
-## POS-Terminal with NFC and printer
+### POS-Terminal with NFC and printer
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
 We can though hand you the libraries and some general guides linked within [Resources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).

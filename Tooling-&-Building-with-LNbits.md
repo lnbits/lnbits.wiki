@@ -375,7 +375,7 @@ _Concerning Nostr and LoRa also see LoRa section for a lib_
 
 Bots
 
-* [Nostr Bot to control your BoltCard](https://github.com/ponthief/nostr_boltcard_bot/)
+* [Nostr Bot](https://github.com/ponthief/nostr_boltcard_bot/) -  control your BoltCard with a Nostr Bot
 
 
 Hardware

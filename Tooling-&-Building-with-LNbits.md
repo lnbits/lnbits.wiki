@@ -9,10 +9,10 @@ When you are new to building start with this [MakerBits presentations from Ben A
 
 ***
 
-| [Nostr Signing Device](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#nostr-signing-device) | [Archade Machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#arcade-machine) | [Gerty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#gerty---your-personal-bitcoin-assistant) | [ATM](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#atm---deposit-and-withdraw-in-your-shop-or-meetup) | [LNPoS](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lnpos-terminal---an-offline-terminal-for-merchants) | [NFC POS Terminal](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#pos-terminal-with-nfc-and-a-printer) | [Hardware Wallet](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#hardware-wallet--build-your-own-stack-harder) | [Bitcoin Switch](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bitcoin-switch---turn-things-on-with-bitcoin) | [Vending machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#vending-machine-offline) | 
+| [Nostr Signing Device](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#nostr-signing-device) | [Archade Machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#arcade-machine) | [Gerty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#gerty) | [ATM](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#atm) | [LNPoS](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lnpos-terminal) | [NFC POS Terminal](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#pos-terminal-with-nfc-and-printer) | [Hardware Wallet](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#hardware-wallet) | [Bitcoin Switch](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bitcoin-switch) | [Vending machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#vending-machine-offline) | 
 
-| [Bolty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bolty---a-boltcard-provisioning-device) | [Nerdminer](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#esp32-miner-aka-nerdminer-%EF%B8%8F)
-| [BTClock](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#btclock) | [Lora and Mesh Networking](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lora-and-mesh-networking) | [Bottle LED Wall](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#LED-Bottle-Matrix-Wall) | 
+| [Bolty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bolty) | [Nerdminer](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#Nerdminer)
+| [BTClock](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#btclock) | [Lora and Mesh Networking](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lora) | [Bottle LED Wall](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#LED-Bottle-Matrix) | 
 
 | [HELPERS & RESOURCES](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources) | 
 
@@ -62,8 +62,9 @@ Build your own lightning powered arcade console games machine using the LNbits [
 
 
 
-## Gerty - your personal bitcoin assistant
+## Gerty 
 
+Your personal bitcoin assistant!
 Gerty made by [Black Coffee](https://github.com/blackcoffeexbt) will keep you updated on all things related to the Bitcoin network. Gerty is connected to your own LNbits or the [demo LNbits instance](http://legend.lnbits.com/) and displays what you configured it to show in the [Gerty extension](https://github.com/lnbits/gerty).
 
 What does Gerty show?
@@ -87,8 +88,9 @@ Hardware-Requirements and setup can be found in a [separate repo](https://github
 ![226032862-677c3d95-60e0-493b-9c0e-622f03aaf613](https://user-images.githubusercontent.com/63317640/236645436-5be922b8-ffc0-41f7-93ce-389151caebf4.png)
 
 
-## ATM - deposit and withdraw in your shop or meetup
+## ATM 
 
+Deposit and withdraw in your shop or meetup!
 The ATM has two versions, one for coins only and one for coins + papershitcoins. 
 
 ### Coins only ATM
@@ -126,8 +128,9 @@ https://github.com/lnbits/lnbits/assets/63317640/a05e7cc7-be30-4d2c-bd99-cd979c9
 Not ready yet, but [check this out](https://twitter.com/cutthepretence/status/1656982319067013123)
 Leigh has made this fun ATM and is working on it as you read this.
 
-## LNPoS Terminal - an offline terminal for merchants
+## LNPoS Terminal
 
+An offline terminal for merchants!
 The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
 It allows:
 * LNPoS Online interactive Lightning payments
@@ -150,7 +153,7 @@ There also is a [version](https://github.com/arcbtc/M5StackSats) for the [M5Stac
 
 
     
-## POS-Terminal with NFC and a printer
+## POS-Terminal with NFC and printer
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
 We can though hand you the libraries and some general guides linked within [Resources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).
@@ -171,15 +174,17 @@ If you set up a boltcard for this do not, we repeat, do NOT delete your card/.js
 
 
 
-## Hardware Wallet- build your own, stack harder
+## Hardware Wallet
 
+Build your own, stack harder!
 The hardwarewallet is a very cheap solution for builders. The projects´ [code and installation instructions for the LNbits hardware wallet can be found on github](https://github.com/lnbits/hardware-wallet).
 
 ![hwwallet](https://user-images.githubusercontent.com/63317640/236645509-c51e8706-1012-45f4-9894-d91b421cf2ee.png)
 
     
-## Bitcoin Switch - turn things on with bitcoin
+## Bitcoin Switch 
 
+Turn things on with bitcoin!
 Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits). 
 Further info see 👇 Resources.
 
@@ -216,8 +221,9 @@ A few links where you can buy such
 
 These do not use LNbits but the same hardware that we use and are incredibly interesting.
 
-### Bolty - a Boltcard Provisioning Device
+### Bolty 
 
+A Boltcard Provisioning Device!
 You can write your card either with the Bolt Card Wallet or the Bolt Card App.
 Also you can do a device yourself (based on an esp32) that can write Boltcards.
 
@@ -248,7 +254,7 @@ If you can make the Arduino Library work for the NFC Module PN532 which you wiil
 12. for the setup it asks for a username and password: "bolty" for both
 ```
 
-### ESP32 Miner aka Nerdminer ⛏️
+### Nerdminer
 
 [Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be) and also [this still from v1 though](https://www.youtube.com/watch?v=cI0fCBFyQok)
@@ -297,9 +303,9 @@ Watch a [video of the BTClock in action](https://www.youtube.com/watch?v=rNEV0o2
 Djuris codebase can be found [here](https://github.com/dsbaars/btclock). Tick, Tock, next Clock 🕰️
 
 
-### LoRa and Mesh Networking
+### LoRa 
 
-A very interesting topic. Have a look at the following introductions, solutions, libraries and guides.
+Lora and Mesh Networking also is a very interesting topic. Have a look at the following introductions, solutions, libraries and guides.
 
 ![lora1](https://user-images.githubusercontent.com/63317640/236645549-7b9fc8b5-c8ef-451f-bb76-c5d85a811ef7.jpg)
 
@@ -321,7 +327,7 @@ A very interesting topic. Have a look at the following introductions, solutions,
 There have been some pilot projects sending bitcoin via ham radio but no out-of-the-box solutions for lightning atm.
 Come and build with us in the [Makerbits Telegram Group](https://t.me/makerbits).
 
-### LED Bottle Matrix Wall
+### LED Bottle Matrix
 
 Make lights not waste !
 

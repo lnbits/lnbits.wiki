@@ -35,43 +35,27 @@ When you´re not into the technical stuff and neither want to host your funding 
 
 Mininum poetry version to have is ^1.2, but it is recommended to use latest poetry. (including OSX)
 
-```
-sudo apt update
-sudo apt upgrade -y
-sudo apt install gnupg git curl software-properties-common
 
-# Install python 3.9
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt install python3.9 python3.9-distutils
+apt update
+apt upgrade
+apt install gnupg git curl software-properties-common python3-cffi python3-cffi-backend libffi-dev python3-distutils python3-distutils-extra libtool libpq-dev
+
+
+Create a user for the package and install rust and poetry for only that user.
+
+adduser --system --home /var/lib/lnbits --disabled-password lnbits
+su -s /bin/bash - lnbits
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+source "$HOME/.cargo/env"
+export PATH=${PATH}:${HOME}/.local/bin
+echo 'export PATH=${PATH}:${HOME}/.local/bin' >> ~/.profile
 curl -sSL https://install.python-poetry.org | python3 -
-# Once the above poetry install is completed, use the installation path printed to the terminal and replace in the following command
-export PATH="/home/user/.local/bin:$PATH"
-
-# Fetch and install LNbits
 git clone https://github.com/lnbits/lnbits.git
-cd lnbits
+cd lnbits/
 poetry env use python3.9
 poetry install --only main
-mkdir data
-cp .env.example .env
 
-nano .env # set funding source among other options, to access admin UI use LNBITS_ADMIN_UI=TRUE
-
-# Run LNbits
-poetry run lnbits --port 5000 --host 0.0.0.0
-```
-
-Updating the server
-
-```
-cd lnbits
-# Stop LNbits with `ctrl + x`
-git pull
-# Keep your poetry install up to date, this can be done with `poetry self update`
-poetry install --only main
-# Start LNbits with `poetry run lnbits`
-```
-
+You may ned to 'pip3 install' a few python packages from the lnbits user.
 
 </details>
 

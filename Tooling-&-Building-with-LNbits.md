@@ -391,11 +391,11 @@ PCB-Design
 
 
 Casing
+
 * [Generate the template for Lasercuts](https://www.festi.info/boxes.py/) - Wooden Boxes 
 
 
 Other Helpers
-
 * [Cable connectors](https://www.amazon.co.uk/dp/B09XJZ8TRB?ref_=cm_sw_r_apan_dp_2EYEC6SRGTQGMRXA6GGF&th=1) - cheaper and easier than wago
 * [Arduino](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE) - Arduino, pretty basic must-have
 * [PlatformIO](https://platformio.org/install) - PlatformIO, development platform for more advanced users (CLI based)
@@ -405,7 +405,6 @@ Other Helpers
 * [Visual Studio](https://code.visualstudio.com/Download) - Code editor (Windows)
 * [Brackets](https://brackets.io/) - Code editor (FOSS, Win & Mac)
 * [Phenomeno QR-Code Printer](https://www.youtube.com/watch?v=RRSF0Ex5Oiw) - Print faucets, LNURLw or LNURLp, ..
-
 * [Setup a pi with one command](https://github.com/Calychas/ansible-pi) - Ansible Pi setup
 
 

@@ -192,7 +192,7 @@ NOTE: Make sure to read the important section ☝️ at the beginning of this pa
 
 Some notes on building a NFC capable switch: 
 Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your beertap on a raspberry pi (see code-variations of the switch in 👇 Resources.
-In the resources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824)
+In the resources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824) 
 
 
     
@@ -340,10 +340,12 @@ Another awesome project by 🕯️ and Ben [available on github](https://github.
 
 ## Resources
 
+
 Guides
 
 * [Instructions for LNpos, Candy Dispenser, Bitcoin Switch, ATM, Bolty, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN 
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
+
 
 Code
 
@@ -355,6 +357,7 @@ Code
 * [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - no NFC, Base Code for a Beertap from [Hero](https://t.me/Herovk)
 * [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - no NFC, [PlebTab](https://plebtap.de/) Beertap Code
 
+
 Libraries
 
 * [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard (from the Bolty, pls see the chapter for the Bolty for hints on how to use it because it is otherwise hard to install, the esp32 and NTAG424/Boltcard are no good friends. 
@@ -363,14 +366,23 @@ Libraries
 
 _Concerning Nostr and LoRa also see LoRa section for a lib_
 
+
+Bots
+
+* [Nostr Bot to control your BoltCard](https://github.com/ponthief/nostr_boltcard_bot/)
+
+
 Hardware
+
 * [dev board with a built-in, high-resolution, IPS-color display](https://www.crowdsupply.com/morpheans/morphesp-240#products) - Morpheus esp32
+
 
 PCB-Design
 
 * [JLCPCB](https://jlcpcb.com/) - Order your own PCB
 * [PCBWAY](https://pcbway.com/) - Order your own PCB
 * [Microchip](https://microchip.com/) - Order your own PCB
+
 
 Casing
 * [Generate the template for Lasercuts](https://www.festi.info/boxes.py/) - Wooden Boxes 

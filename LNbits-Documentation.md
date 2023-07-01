@@ -37,7 +37,9 @@ Mininum poetry version to have is ^1.2, but it is recommended to use latest poet
 
 
 apt update
+
 apt upgrade
+
 apt install gnupg git curl software-properties-common python3-cffi python3-cffi-backend libffi-dev python3-distutils python3-distutils-extra libtool libpq-dev
 
 

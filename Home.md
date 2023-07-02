@@ -40,18 +40,17 @@ We are very happy to announce our first flyer for everyone to use.
 
 #### LNbits for builders
 
-![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2f50830d-694f-47c9-8e66-961c0ede248e) ![LNbits for builders - UK - inside(1)](https://github.com/lnbits/lnbits/assets/63317640/8cdd6ea6-a332-4e78-aba8-d34e67715567)
+![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/0c5a333c-96c6-4710-8606-270f5b0a7b3a) ![LNbits for builders - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/9ce17f37-e546-4b62-a658-a31ca514675c)
 
-* [ENGLISH VERSION](https://drive.google.com/file/d/16riYlbYLXhJbX9gq0LK-77PkboKYgM6x/view?usp=drive_link)
+* [ENGLISH VERSION](https://drive.google.com/file/d/10CFYH_W9_9FDiJXMetWtaxlkX-XfO65p/view?usp=drive_link)
 
 
 #### LNbits for merchants
 
-![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/1662a7d8-b366-4bf6-a7c2-dbd88900d732) 
-![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/003035fe-7be7-434c-977a-4ed212051f6d)
+![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2501165d-4230-48d8-904f-7589f9f2e56d) ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/6f811a67-6a10-4876-b79a-07698086c1bd)
 
-* [ENGLISH VERSION](https://drive.google.com/file/d/1Ext2EaSXbQMEQxKE1GSOaluSFn0xXmas/view?usp=drive_link)
-* [GERMAN VERSION](https://drive.google.com/file/d/1O0s-QVccVswWGkcQILq8QXCifzXsdiUy/view?usp=drive_link)
+* [ENGLISH VERSION](https://drive.google.com/file/d/1nsBKye6iQ3Iz9DJ2Lz5q8Dkd9hjkIP0e/view?usp=drive_link)
+* [GERMAN VERSION](https://drive.google.com/file/d/1cTQ-BLqM_7e2u1q5h3hCRjh3N1uFHZ1j/view?usp=drive_link)
 
 
 Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).

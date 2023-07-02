@@ -1355,6 +1355,12 @@ Have a look at this video walk-through on how to [set yourself up as a merchant]
 
 You can also find the LNbits [tools available for a small restaurant as well as a hotel described here by DarthCoin](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
 
+Flyer **LNbits for merchants**
+
+* [LNbits for merchants.EN.pdf](https://github.com/lnbits/lnbits/files/11929740/LNbits.for.merchants.EN.pdf)
+* [LNbits für Händler.DE.pdf](https://github.com/lnbits/lnbits/files/11929741/LNbits.fur.Handler.DE.pdf)
+
+Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).
 
 
 </details>

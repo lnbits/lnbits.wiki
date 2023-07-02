@@ -1362,7 +1362,6 @@ We are very happy to announce our [flyer for everyone to use](https://github.com
 
 </details>
 
-****
 
 <details><summary>Swapping ⚡️LN BTC to a 🧡BTC address</summary>
 

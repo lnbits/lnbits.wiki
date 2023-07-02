@@ -163,7 +163,7 @@ We can though hand you the libraries and some general guides linked within [Reso
 
 [Amazon](https://www.amazon.co.uk/HUIOP-Terminal-Handheld-Communication-Touchscreen/dp/B0BVLM8SHM)
 
-[Here you can see it in action](https://nitter.it/BitcoinBeachBR/status/1588256248369057792)
+[Here you can see it in action](https://twitter.com/onthebrinkie/status/1582778857261654018)
 
 
 <img width="254" alt="Bildschirm­foto 2023-03-31 um 20 01 36" src="https://user-images.githubusercontent.com/63317640/229195810-bffa8be6-af38-47bd-b417-46cac87a3a68.png">

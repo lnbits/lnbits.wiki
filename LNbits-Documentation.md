@@ -1225,7 +1225,7 @@ sqlite3 database.sqlite3
 The output will look smth like this 
 
 ```
-INSERT INTO wallets VALUES('f8a43fc363ea428db5c53b3559935f1f','Der lesbare Name','1280ff5910a9c485a782a2376f338b6c','33b95b099ce848e3b484124373f681e5','2cca208ae6d94d438227b9487ff216f9');
+INSERT INTO wallets VALUES('f8a43fc363ea428db5c53b3559935f1f','NAME OF WALLET','1280ff5910a9c485a782a2376f338b6c','33b95b099ce848e3b484124373f681e5','2cca208ae6d94d438227b9487ff216f9');
 ```
 
 and you want to put these values into a url like this

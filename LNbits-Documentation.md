@@ -1235,10 +1235,7 @@ https://your.lnbits.com/wallet?usr=1280ff5910a9c485a782a2376f338b6c&wal=f8a43fc3
 ```
 
 Whereby you replace f8a43fc363ea428db5c53b3559935f1f with the value that comes before the name (in our example f8a43fc363ea428db5c53b3559935f1f) and 1280ff5910a9c485a782a2376f338b6c is your user and should become the value shown after the name.
-
-```
-to quit sqlite3 put in 
-```
+To quit sqlite3 put in 
 
 ```
 .quit

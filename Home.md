@@ -58,7 +58,7 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 
 ⚡️ Thank you ⚡️
 
-These printables have been made possible so far thanks to the very much appreciated help of 
+These printables have been made possible so far thanks to the very much appreciated support of 
 
 [Yvette](https://github.com/arbadacarbaYK), [MoonEpic](https://github.com/moonepic/), [SatoshiSamourai](https://t.me/SatoshiSamourai), [Axel](https://github.com/AxelHamburch), [Plebtap](https://plebtap.de/)
 

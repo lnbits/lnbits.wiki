@@ -33,7 +33,7 @@ Not only are we working on the servers often to test new features but also we wo
 
 ***
 
-### NEW LNbits flyer for merchants & builders
+### NEW! LNbits flyer for merchants & builders
 
 LNbits for builders
 

@@ -50,7 +50,7 @@ We are very happy to announce our first flyer for everyone to use.
 ![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/1662a7d8-b366-4bf6-a7c2-dbd88900d732) 
 ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/003035fe-7be7-434c-977a-4ed212051f6d)
 
-* [ENGLISH VERISON](https://drive.google.com/file/d/1Ext2EaSXbQMEQxKE1GSOaluSFn0xXmas/view?usp=drive_link)
+* [ENGLISH VERSION](https://drive.google.com/file/d/1Ext2EaSXbQMEQxKE1GSOaluSFn0xXmas/view?usp=drive_link)
 * [GERMAN VERSION](https://drive.google.com/file/d/1nFWVHeYuBcxrvC1EK5lHg4ZeqxD9iYqq/view?usp=drive_link)
 
 

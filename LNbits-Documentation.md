@@ -1363,6 +1363,15 @@ We are very happy to announce our [flyer for everyone to use](https://github.com
 </details>
 
 
+<details><summary>LNbits as an eduction tool in schools</summary>
+
+There is a [beautiful student workbook](https://drive.google.com/file/d/1EPOIlq9wECGIpoOjD_Y4rCMDtFMlauLX/view?usp=drive_link) from [MiPrimer Bitcoin](https://twitter.com/MyfirstBitcoin_) that can be used to teach bitcoin theory. 
+
+The practical part could be the second part of your course. You can use the [Powered by LNbits section](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) to get inspired and also have a look at the [Tooling & Building Section](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits).
+
+</details>
+
+
 <details><summary>Swapping ⚡️LN BTC to a 🧡BTC address</summary>
 
 LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/boltz-extension) and [Deezy](https://github.com/lnbits/deezy)

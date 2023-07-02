@@ -18,6 +18,22 @@ When you are new to building start with this [MakerBits presentations from Ben A
 
 ***
 
+# LNbits flyer for merchants & builders
+
+We lately started [LNbits flyer for the two main use cases of LNbits](https://drive.google.com/drive/folders/1eZfbAL15BXUcQWeIqEDiY5h_6i6d5phw?usp=sharing). 
+
+LNbits for builders
+
+* [LNbits for builders EN.pdf](https://github.com/lnbits/lnbits/files/11929739/LNbits.for.builders.EN.pdf)
+
+LNbits for merchants
+
+* [LNbits for merchants.EN.pdf](https://github.com/lnbits/lnbits/files/11929740/LNbits.for.merchants.EN.pdf)
+* [LNbits für Händler.DE.pdf](https://github.com/lnbits/lnbits/files/11929741/LNbits.fur.Handler.DE.pdf)
+
+Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).
+
+***
 
 **IMPORTANT:**
 

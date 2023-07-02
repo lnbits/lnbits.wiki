@@ -40,8 +40,8 @@ We are very happy to announce our first flyer for everyone to use.
 
 #### LNbits for builders
 
-![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2f50830d-694f-47c9-8e66-961c0ede248e) 
-![LNbits for builders - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/b2e10cdf-47fb-4e51-8693-e3c9b8fdabcf)
+![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2f50830d-694f-47c9-8e66-961c0ede248e) ![LNbits for builders - UK - inside(1)](https://github.com/lnbits/lnbits/assets/63317640/8cdd6ea6-a332-4e78-aba8-d34e67715567)
+
 
 * [LNbits for builders EN.pdf](https://github.com/lnbits/lnbits/files/11929739/LNbits.for.builders.EN.pdf)
 

@@ -1151,8 +1151,8 @@ NOTE: It is recommended to instead use the new adminUI extension with the "TopUp
 
 </details>
 
-<details><summary>I got the error: "lnurl need to be delivered over publically accessible https domain or tor. 426 upgrade required"</summary>
-This error usually is because your LNbits behind a ngnix tunnel is not forwarding correctly the LNURL address.
+<details><summary>I got the error: "lnurl needs to be delivered over publically accessible https domain or tor. 426 upgrade required"</summary>
+This error usually is because your LNbits behind a ngnix tunnel is not forwarding the LNURL address correct.
 Stop your LNbits and edit the .env file adding this line:
 
 ```
@@ -1212,7 +1212,39 @@ You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to cha
         <p>Always save a copy of your wallet-URL, Export2phone-QR or LNDhub for your own wallets in a safe place. 
            You can find all LNbits users and wallet-IDs in your LNbits user manager extension or in your sqlite database. 
            To edit or read the LNbits database, go to the LNbits /data folder and look for the file called sqlite.db. 
-           You can open and edit it with excel or with a dedicated SQL-Editor like <a href="https://sqlitebrowser.org/">SQLite browser</a>.</p>
+           You can open and edit it with excel or with a dedicated SQL-Editor like <a href="https://sqlitebrowser.org/">SQLite browser</a>.
+
+Also you can dump the wallets via cli and view every wallet within your database.
+
+```
+cd ~/app-data/lnbits/data
+sqlite3 database.sqlite3
+.dump wallets
+```
+
+The output will look smth like this 
+
+```
+INSERT INTO wallets VALUES('f8a43fc363ea428db5c53b3559935f1f','Der lesbare Name','1280ff5910a9c485a782a2376f338b6c','33b95b099ce848e3b484124373f681e5','2cca208ae6d94d438227b9487ff216f9');
+```
+
+and you want to put these values into a url like this
+
+```
+https://your.lnbits.com/wallet?usr=1280ff5910a9c485a782a2376f338b6c&wal=f8a43fc363ea428db5c53b3559935f1f
+```
+
+Whereby you replace f8a43fc363ea428db5c53b3559935f1f with the value that comes before the name (in our example f8a43fc363ea428db5c53b3559935f1f) and 1280ff5910a9c485a782a2376f338b6c is your user and should become the value shown after the name.
+
+```
+to quit sqlite3 put in 
+```
+
+```
+.quit
+```
+
+</p>
         </details>
       </li>
     </ul>

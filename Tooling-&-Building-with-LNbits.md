@@ -18,7 +18,7 @@ When you are new to building start with this [MakerBits presentations from Ben A
 
 ***
 
-# NEW LNbits flyer for merchants & builders
+# NEW! LNbits flyer for merchants & builders
 
 LNbits for builders
 

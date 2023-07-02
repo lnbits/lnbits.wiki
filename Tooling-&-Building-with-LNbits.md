@@ -156,6 +156,7 @@ There also is a [version](https://github.com/arcbtc/M5StackSats) for the [M5Stac
 ### POS-Terminal with NFC and printer
 
 We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
+All that is for sure is you need an app for the printing function and chrome browser (for web-nfc).
 We can though hand you the libraries and some general guides linked within [Resources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).
 
 [AliExpress](https://www.alibaba.com/product-detail/Telpo-Android-11-smart-mobile-takeaway_1600249834480.html?spm=a2700.galleryofferlist.normal_offer.d_title.1dad2a9aIhKBVp&s=p)

@@ -33,9 +33,7 @@ Not only are we working on the servers often to test new features but also we wo
 
 ***
 
-### LNbits flyer for merchants & builders
-
-We lately started LNbits flyer for the two main use cases of LNbits. 
+### NEW LNbits flyer for merchants & builders
 
 LNbits for builders
 

@@ -34,21 +34,21 @@ To use LNbits as a demo server for your education courses in schools and for wor
 
 ***
 
-### NEW! LNbits flyer for merchants & builders
+## NEW! LNbits flyer for merchants & builders
 
 Want to hand over some basic info to a merchant or a building friend of yours ? 
 We are very happy to announce our first flyer for everyone to use.
 The size is a globally typical flyerformat with 6 pages (2 folds) and a width of 3508 and a height of 2480px.
 
 
-#### LNbits for builders
+### LNbits for builders
 
 ![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/0c5a333c-96c6-4710-8606-270f5b0a7b3a) ![LNbits for builders - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/9ce17f37-e546-4b62-a658-a31ca514675c)
 
 * [ENGLISH VERSION](https://drive.google.com/file/d/10CFYH_W9_9FDiJXMetWtaxlkX-XfO65p/view?usp=drive_link)
 
 
-#### LNbits for merchants
+### LNbits for merchants
 
 ![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2501165d-4230-48d8-904f-7589f9f2e56d) ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/6f811a67-6a10-4876-b79a-07698086c1bd)
 

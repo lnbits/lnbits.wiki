@@ -51,7 +51,7 @@ We are very happy to announce our first flyer for everyone to use.
 ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/003035fe-7be7-434c-977a-4ed212051f6d)
 
 * [ENGLISH VERSION](https://drive.google.com/file/d/1Ext2EaSXbQMEQxKE1GSOaluSFn0xXmas/view?usp=drive_link)
-* [GERMAN VERSION](https://drive.google.com/file/d/1nFWVHeYuBcxrvC1EK5lHg4ZeqxD9iYqq/view?usp=drive_link)
+* [GERMAN VERSION](https://drive.google.com/file/d/1O0s-QVccVswWGkcQILq8QXCifzXsdiUy/view?usp=drive_link)
 
 
 Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).

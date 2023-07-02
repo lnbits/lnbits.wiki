@@ -1355,20 +1355,10 @@ Have a look at this video walk-through on how to [set yourself up as a merchant]
 
 You can also find the LNbits [tools available for a small restaurant as well as a hotel described here by DarthCoin](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
 
-### NEW! LNbits flyer for merchants & builders
+### NEW! LNbits flyer for merchants 
 
-Want to hand over some basic info to a merchant or a building friend of yours ? 
+Want to hand over some basic info to a merchant ? 
 We are very happy to announce our first flyer for everyone to use.
-
-#### LNbits for builders
-
-![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2f50830d-694f-47c9-8e66-961c0ede248e) 
-![LNbits for builders - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/b2e10cdf-47fb-4e51-8693-e3c9b8fdabcf)
-
-* [LNbits for builders EN.pdf](https://github.com/lnbits/lnbits/files/11929739/LNbits.for.builders.EN.pdf)
-
-
-#### LNbits for merchants
 
 ![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/1662a7d8-b366-4bf6-a7c2-dbd88900d732) 
 ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/003035fe-7be7-434c-977a-4ed212051f6d)

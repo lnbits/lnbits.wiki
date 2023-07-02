@@ -20,7 +20,7 @@ When you are new to building start with this [MakerBits presentations from Ben A
 
 # LNbits flyer for merchants & builders
 
-We lately started [LNbits flyer for the two main use cases of LNbits](https://drive.google.com/drive/folders/1eZfbAL15BXUcQWeIqEDiY5h_6i6d5phw?usp=sharing). 
+We lately started LNbits flyer for the two main use cases of LNbits. 
 
 LNbits for builders
 

@@ -30,6 +30,7 @@ LNbits acts as an interface between the user and the Lightning node, providing a
 The demo can be found at https://legend.lnbits.com. Its fully functional and can be used to learn about the Lightning Network and features of LNbits and LNURL in general. Though we cannot prevent you from it we would like to ask you to not use it for your production setup. 
 Not only are we working on the servers often to test new features but also we would like to encourage you to run your own node and LNbits in a sovereign way. If you think running a node is too much asked for the moment you can connect LNbits to a custodian funding sservice in the cloud like Opennode, Luna or Votage or to the Lightning Tipbot on Telegram just to name some. 
 
+To use LNbits as a demo server for your education courses in schools and for workshops have a look at the info collected [here](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#use-cases-of-lnbits).
 
 ***
 

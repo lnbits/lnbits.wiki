@@ -37,7 +37,7 @@ Not only are we working on the servers often to test new features but also we wo
 
 Want to hand over some basic info to a merchant or a building friend of yours ? 
 We are very happy to announce our first flyer for everyone to use.
-The size is a globally typical flyerformat with 6 pages (2 folds) and a width of 3508 and a heigght of 2480px.
+The size is a globally typical flyerformat with 6 pages (2 folds) and a width of 3508 and a height of 2480px.
 
 
 #### LNbits for builders

@@ -35,7 +35,7 @@ Not only are we working on the servers often to test new features but also we wo
 
 ### LNbits flyer for merchants & builders
 
-We lately started [LNbits flyer for the two main user cases of LNbits](https://drive.google.com/drive/folders/1eZfbAL15BXUcQWeIqEDiY5h_6i6d5phw?usp=sharing). 
+We lately started [LNbits flyer for the two main use cases of LNbits](https://drive.google.com/drive/folders/1eZfbAL15BXUcQWeIqEDiY5h_6i6d5phw?usp=sharing). 
 
 LNbits for builders
 

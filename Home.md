@@ -42,8 +42,7 @@ We are very happy to announce our first flyer for everyone to use.
 
 ![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2f50830d-694f-47c9-8e66-961c0ede248e) ![LNbits for builders - UK - inside(1)](https://github.com/lnbits/lnbits/assets/63317640/8cdd6ea6-a332-4e78-aba8-d34e67715567)
 
-
-* [LNbits for builders EN.pdf](https://github.com/lnbits/lnbits/files/11929739/LNbits.for.builders.EN.pdf)
+* ENGLISH VERSION https://drive.google.com/file/d/16riYlbYLXhJbX9gq0LK-77PkboKYgM6x/view?usp=drive_link
 
 
 #### LNbits for merchants
@@ -51,8 +50,9 @@ We are very happy to announce our first flyer for everyone to use.
 ![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/1662a7d8-b366-4bf6-a7c2-dbd88900d732) 
 ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/003035fe-7be7-434c-977a-4ed212051f6d)
 
-* [LNbits for merchants.EN.pdf](https://github.com/lnbits/lnbits/files/11929740/LNbits.for.merchants.EN.pdf)
-* [LNbits für Händler.DE.pdf](https://github.com/lnbits/lnbits/files/11929741/LNbits.fur.Handler.DE.pdf)
+* ENGLISH VERISON https://drive.google.com/file/d/1Ext2EaSXbQMEQxKE1GSOaluSFn0xXmas/view?usp=drive_link
+* GERMAN VERSION https://drive.google.com/file/d/1nFWVHeYuBcxrvC1EK5lHg4ZeqxD9iYqq/view?usp=drive_link
+
 
 Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).
 

@@ -41,6 +41,8 @@ LNbits for builders
 
 LNbits for merchants
 
+![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/97062d9b-cf12-46ab-b890-1cf59328023c)
+
 * [LNbits for merchants.EN.pdf](https://github.com/lnbits/lnbits/files/11929740/LNbits.for.merchants.EN.pdf)
 * [LNbits für Händler.DE.pdf](https://github.com/lnbits/lnbits/files/11929741/LNbits.fur.Handler.DE.pdf)
 

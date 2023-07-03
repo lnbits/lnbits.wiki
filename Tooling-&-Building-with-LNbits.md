@@ -389,6 +389,7 @@ Bots
 Hardware
 
 * [dev board with a built-in, high-resolution, IPS-color display](https://www.crowdsupply.com/morpheans/morphesp-240#products) - Morpheus esp32
+* [Phenomeno QR-Code Printer](https://www.youtube.com/watch?v=RRSF0Ex5Oiw) - Print faucets, LNURLw or LNURLp, ..
 
 
 PCB-Design
@@ -412,7 +413,6 @@ Other Helpers
 * [Flashing an esp32 with esptool-js](https://espressif.github.io/esptool-js/) - very basic but working quite well
 * [Visual Studio](https://code.visualstudio.com/Download) - Code editor (Windows)
 * [Brackets](https://brackets.io/) - Code editor (FOSS, Win & Mac)
-* [Phenomeno QR-Code Printer](https://www.youtube.com/watch?v=RRSF0Ex5Oiw) - Print faucets, LNURLw or LNURLp, ..
 * [Setup a pi with one command](https://github.com/Calychas/ansible-pi) - Ansible Pi setup
 
 

@@ -222,7 +222,6 @@ A few links where you can buy such
 - https://www.alibaba.com/product-detail/24-Hours-Service-Smart-No-Cash_1600260275661.html?fromMSite=true
 
 
-
 ***
 
 ## More Fun Projects
@@ -286,6 +285,9 @@ Expect to find a block within 1 Trillion Years 😂💫
 There now also is a [solar-powered version](https://twitter.com/Silexperience/status/1669080686953652231) 
 and a [19" 1U Mining RACK PCB](https://www.tindie.com/products/electronictrik/rack-1u-nerdminer/).
 
+### e-Paper Bitcoin Ticker
+
+[In this repo](https://github.com/v0l/BitClock) you can find an e-Paper Bitcoin trading/stats display.
 
 
 ### BTClock

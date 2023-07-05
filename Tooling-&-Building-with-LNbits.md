@@ -262,7 +262,7 @@ If you can make the Arduino Library work for the NFC Module PN532 which you wiil
 
 ### Nerdminer
 
-[Mining on an ESP32](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
+[Mining on an TTGO T-Display S3](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
 [Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be) and also [this still from v1 though](https://www.youtube.com/watch?v=cI0fCBFyQok)
 and the [GitHub of the newest v1.5](https://github.com/BitMaker-hub/NerdMiner_v2/tree/master).
 There also is a [german how-To - Nerdmine Video](https://youtu.be/G6-vGzs66Kw).

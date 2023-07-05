@@ -723,7 +723,6 @@ server {
     location / {
 	proxy_pass http://10.13.37.5:5000 # Change this to point to your LNbits private IP:port (localhost if bundle node or at-home installation or from your VPS or even cloud supplier where LNbits runs on)
 	proxy_set_header Upgrade $http_upgrade;
-	proxy_set_header Connection 'upgrade';
 	proxy_set_header X-Forwarded-Proto https;
 	proxy_set_header Host $host;
         proxy_http_version 1.1; # Ensures that replies are re-written to lnbits.yourdomain.com (as opposed to the private IP or .onion) 
@@ -732,12 +731,6 @@ server {
     ssl_certificate /etc/letsencrypt/live/lnbits.yourdomain.com/fullchain.pem; # Point to the fullchain.pem 
     ssl_certificate_key /etc/letsencrypt/live/lnbits.yourdomain.com/privkey.pem; # Point to the private key
 ```
-
-If you have trouble starting LNbits with this config, try deleting the row
-```
-	proxy_set_header Connection 'upgrade';
-```
-and restart to check, if if works without.
 
 
 Now we test and restart our services 

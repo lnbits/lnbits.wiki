@@ -482,6 +482,8 @@ You can now opt-in for warnings and/or to take direct action. when a vulnerabili
 
 <img width="981" alt="Bildschirmfoto 2023-07-05 um 20 53 39" src="https://github.com/lnbits/lnbits/assets/63317640/0b696d4c-872e-4ca1-8f6b-2bfea5f4ae6b">
 
+If switched to void-wallet you will see a yellow banner where you would normally find the "LNbits is in Beta" notice - and is the most obvious hint, that something happend. Have a look at your new server-tab highlighted in green in the left part of the window.
+
 How does it work ? 
 When the killswitch is enabled, a secret github repository only available to the LNbits core team will be checked at an interval of X minutes (which can be specified). If a vulnerable bug is published in this repository, it serves as a signal that triggers the killswitch on all installations that subscribed and transitions your lnbits instance to use the void wallet. If the clouds have cleared and you have installed the security update you can set your funding source to your node, wallet or whatever you are using again also via the Manage Server section.
 This wiki has a section about [switching funding sources](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#funding-sources) if you do not know what to configure.

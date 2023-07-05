@@ -733,6 +733,12 @@ server {
     ssl_certificate_key /etc/letsencrypt/live/lnbits.yourdomain.com/privkey.pem; # Point to the private key
 ```
 
+If you have trouble starting LNbits with this config, try deleting the row
+```
+	proxy_set_header Connection 'upgrade';
+```
+and restart to check, if if works without.
+
 
 Now we test and restart our services 
 

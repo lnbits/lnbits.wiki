@@ -309,7 +309,9 @@ You might also need to install additional packages or perform additional setup s
 LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
 It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can only then flow happily in both directions.
 
-A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file:
+A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file or within your superuser account under Manage-Server section.
+
+If you would like to use the .env version you can find the parameters here
 <ul>
 <details><summary>CoreLightning</summary>
 CLN

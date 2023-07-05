@@ -928,6 +928,16 @@ sudo systemctl restart lnbits
 at the end, because it runs LNbits as a service.
 
 
+On Umbrel/Citadel the commands would be
+
+``` 
+cd ~/apps/lnbits
+git pull upstream main
+sudo ~/scripts/app start lnbits
+``` 
+
+
+
 <details><summary>Updating LNBITSto the github version</summary>
 
 UMBREL / CITADEL

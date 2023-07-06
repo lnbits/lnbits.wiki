@@ -263,14 +263,15 @@ If you can make the Arduino Library work for the NFC Module PN532 which you wiil
 ### Nerdminer
 
 [Mining on an TTGO T-Display S3](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
-[Nerdminer v2 YT Video](https://www.youtube.com/watch?v=POUT2R_opDs&feature=youtu.be) and also [this still from v1 though](https://www.youtube.com/watch?v=cI0fCBFyQok)
-and the [GitHub of the newest v1.5](https://github.com/BitMaker-hub/NerdMiner_v2/tree/master).
+You can find the [GitHub of the newest version here](https://github.com/BitMaker-hub/NerdMiner_v2/tree/master).
 There also is a [german how-To - Nerdmine Video](https://youtu.be/G6-vGzs66Kw).
-You should in this case flash the esp with [esptool](https://espressif.github.io/esptool-js/) on Edge, Chrome or Opera. Try Edge first when you are on iOS. If all doesnt work you can also try [this tool](https://valerio-vaccaro.github.io/diyflasher/).
+You should in this case flash the esp with [esptool](https://espressif.github.io/esptool-js/) on Edge, Chrome or Opera. Try Edge first when you are on iOS. 
 
 NOTES: 
 - If you get into trouble and it doesnt work properly try flashing the last file first and only afterwards the other three.
 - Make sure to bookmark the IP-address that is shown after installation when opening the webinterface for the first time. This is your future dashboard showing your mining process.
+- If the esptool flashing website doesnt work you can also try [this tool](https://valerio-vaccaro.github.io/diyflasher/)
+- If this also doesnt work please joing the [Nerdminer Telegram Group of Bitmaker for Troubleshooting](https://t.me/+nnMS3L_DJWZhMTg0)
 
 <img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
 

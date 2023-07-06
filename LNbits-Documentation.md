@@ -1720,6 +1720,8 @@ You can also find a [webhook-library / examples here](https://github.com/blakeja
 
 </details>
 
+LNbits is beta, for responsible disclosure of any concerns please contact [lnbits@pm.me](mailto:lnbits@pm.me)
+
 </details>
 
 ***

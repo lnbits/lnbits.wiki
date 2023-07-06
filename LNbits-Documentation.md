@@ -1323,7 +1323,7 @@ When you receive a payment in LNbits, the transaction log will display only a re
 
 ![lnbits-tx-log](https://i.postimg.cc/gk2FMFG9/lnbits-tx-log.png)
 
-In your transaction overview you will find a little green arrow for received and a red arrow for sended funds.
+In your transaction overview you will find a little green arrow for received and a red arrow for the funds that are sent.
 
 If you click on those arrows, a details popup shows attached messages as well as the sender´s name if given.
 

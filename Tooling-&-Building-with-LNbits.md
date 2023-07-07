@@ -225,7 +225,7 @@ A few links where you can buy such
 
 ## More Fun Projects
 
-These do not use LNbits but the same hardware that we use and are incredibly interesting.
+These do not use LNbits but the same hardware that we use and are incredibly interesting. If you wonder, if you can use another esp-type please check this [comparison table of different esps](https://gist.github.com/sekcompsci/2bf39e715d5fe47579fa184fa819f421)
 
 ### Bolty 
 

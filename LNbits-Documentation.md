@@ -1487,7 +1487,7 @@ Do not, we repeat, do NOT delete your card/.json file or even the complete walle
 
 ## Developing with LNbits
 
-<details><summary>Thanks for contributing :)</summary>
+<details><summary>Topics on developing with and for lnbits</summary>
 
 General help and a [list of services, libraries and development tools for LNURL can be found here](https://github.com/fiatjaf/lnurl-rfc#services).
 

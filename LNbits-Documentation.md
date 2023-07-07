@@ -3,6 +3,7 @@
 Before you install LNbits make sure to have read and understood the following general guides about what LNbits is and which possibilities it unleashes for you.
 
 * [LND Guide](https://docs.lightning.engineering/) | Installing LND
+* [LND Config Example](https://github.com/lightningnetwork/lnd/blob/master/sample-lnd.conf) | Check all options you have
 * [CLN Guide](https://lightning.readthedocs.io/index.html) | Installing CLN
 * [LUDs](https://github.com/lnurl/luds) | LNURL Specifications
 * [NIPs](https://github.com/nostr-protocol/nips) | Nostr Specifications

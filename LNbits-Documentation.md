@@ -621,6 +621,7 @@ lnbits.yourdomain.com {
   }
   reverse_proxy 0.0.0.0:5000 {
     header_up X-Forwarded-Host lnbits.yourdomain.com
+    header_up X-Forwarded-Proto https
   }
 }
 ```

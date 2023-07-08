@@ -1488,8 +1488,6 @@ Do not, we repeat, do NOT delete your card/.json file or even the complete walle
 
 ## Developing with LNbits
 
-<details><summary>Topics on developing with and for lnbits</summary>
-
 General help and a [list of services, libraries and development tools for LNURL can be found here](https://github.com/fiatjaf/lnurl-rfc#services).
 
 As a funding source take a look at <a href="https://lightningpolar.com/">Polar</a> if you want to spin up a Lightning Network dev environment.
@@ -1724,7 +1722,7 @@ You can also find a [webhook-library / examples here](https://github.com/blakeja
 
 LNbits is beta, for responsible disclosure of any concerns please contact [lnbits@pm.me](mailto:lnbits@pm.me)
 
-</details>
+
 
 ***
 

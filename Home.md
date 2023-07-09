@@ -47,6 +47,7 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [ENGLISH VERSION](https://drive.google.com/file/d/10CFYH_W9_9FDiJXMetWtaxlkX-XfO65p/view?usp=drive_link)
 * 🇩🇪 [GERMAN VERSION](https://drive.google.com/file/d/1zW0JqHhcfBKZ_x4Vy3hJVzTiD2ecav1m/view?usp=drive_link)
+* 🇮🇹 [ITALIAN VERSION](https://drive.google.com/file/d/1v4lgMlxqpYI20r9HFCCqF2y5DloHCQPA/view?usp=drive_link)
 
 
 ### LNbits for merchants

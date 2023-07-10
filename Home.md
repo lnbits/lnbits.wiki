@@ -49,7 +49,6 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 * 🇩🇪 [GERMAN VERSION](https://drive.google.com/file/d/1zW0JqHhcfBKZ_x4Vy3hJVzTiD2ecav1m/view?usp=drive_link)
 * 🇮🇹 [ITALIAN VERSION](https://drive.google.com/file/d/1v4lgMlxqpYI20r9HFCCqF2y5DloHCQPA/view?usp=drive_link)
 
-
 ### LNbits for merchants
 
 ![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2501165d-4230-48d8-904f-7589f9f2e56d) ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/6f811a67-6a10-4876-b79a-07698086c1bd)
@@ -57,12 +56,13 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [ENGLISH VERSION](https://drive.google.com/file/d/1nsBKye6iQ3Iz9DJ2Lz5q8Dkd9hjkIP0e/view?usp=drive_link)
 * 🇩🇪 [GERMAN VERSION](https://drive.google.com/file/d/1cTQ-BLqM_7e2u1q5h3hCRjh3N1uFHZ1j/view?usp=drive_link)
 * 🇮🇹 [ITALIAN VERSION](https://drive.google.com/file/d/1wrFG5YqssGUMS9Sy3t4OPR8WKgRa0hRL/view?usp=drive_link)
+* 🇵🇱 [POLISH VERSION](https://drive.google.com/file/d/1oBkvbYSGsCrtZ047G2ZQdWoHVoFC7ZM3/view?usp=drive_link)
 
 ⚡️ Thank you ⚡️
 
 These printables have been made possible so far thanks to the very much appreciated support of 
 
-🇩🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Yvette](https://github.com/arbadacarbaYK), 🇮🇹 [trentunofebbraio](https://t.me/trentunofebbraio), 🎨 [MoonEpic](https://github.com/moonepic/), 📸 [SatoshiSamourai](https://t.me/SatoshiSamourai), 👀 [Calle](https://github.com/callebtc), 📸 [Ben](https://github.com/arcbtc/), 📸 [Axel](https://github.com/AxelHamburch), 📸  [BitMaker](https://github.com/BitMaker-hub/NerdMiner_v2), 📸 [Plebtap](https://plebtap.de/), 📸 [Djuri](https://github.com/dsbaars), 📸 [BTCmap](https://btcmap.org/)
+🇩🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Yvette](https://github.com/arbadacarbaYK), 🇮🇹 [trentunofebbraio](https://t.me/trentunofebbraio), 🇵🇱 [şelale malkaçoğlu](https://t.me/aza_21m) 🎨 [MoonEpic](https://github.com/moonepic/), 📸 [SatoshiSamourai](https://t.me/SatoshiSamourai), 👀 [Calle](https://github.com/callebtc), 📸 [Ben](https://github.com/arcbtc/), 📸 [Axel](https://github.com/AxelHamburch), 📸  [BitMaker](https://github.com/BitMaker-hub/NerdMiner_v2), 📸 [Plebtap](https://plebtap.de/), 📸 [Djuri](https://github.com/dsbaars), 📸 [BTCmap](https://btcmap.org/)
 
 Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).
 

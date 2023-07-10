@@ -62,7 +62,8 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 
 These printables have been made possible so far thanks to the very much appreciated support of 
 
-🇩🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Yvette](https://github.com/arbadacarbaYK), 🇮🇹 [trentunofebbraio](https://t.me/trentunofebbraio), 🇵🇱 [şelale malkaçoğlu](https://t.me/aza_21m) 🎨 [MoonEpic](https://github.com/moonepic/), 📸 [SatoshiSamourai](https://t.me/SatoshiSamourai), 👀 [Calle](https://github.com/callebtc), 📸 [Ben](https://github.com/arcbtc/), 📸 [Axel](https://github.com/AxelHamburch), 📸  [BitMaker](https://github.com/BitMaker-hub/NerdMiner_v2), 📸 [Plebtap](https://plebtap.de/), 📸 [Djuri](https://github.com/dsbaars), 📸 [BTCmap](https://btcmap.org/)
+🇩🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Yvette](https://github.com/arbadacarbaYK), 🇮🇹 [trentunofebbraio](https://t.me/trentunofebbraio), 🇵🇱 [şelale malkaçoğlu](https://t.me/aza_21m) 🎨 [MoonEpic](https://github.com/moonepic/), 📸 [SatoshiSamourai](https://t.me/SatoshiSamourai), 👀 [Calle](https://github.com/callebtc), 📸 [Ben](https://github.com/arcbtc/), 
+📸 [Axel](https://github.com/AxelHamburch), 📸  [BitMaker](https://github.com/BitMaker-hub/NerdMiner_v2), 📸 [Plebtap](https://plebtap.de/), 📸 [Djuri](https://github.com/dsbaars), 📸 [BTCmap](https://btcmap.org/)
 
 Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).
 

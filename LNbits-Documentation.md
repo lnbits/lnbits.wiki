@@ -19,8 +19,6 @@ LNbits works based on the LNURL protocol which means that requests are valid in 
 
 ## Install LNbits
 
-<details><summary>Installation procedures</summary>
-
 You can choose between the most common package managers like `poetry` and `nix`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load (see guide below).
 If you have problems installing LNbits using [these instructions](https://github.com/lnbits/lnbits/blob/main/docs/guide/installation.md), please have a look at the Troubleshooting section.
@@ -33,7 +31,6 @@ LNbits SaaS (recommended)
 When you´re not into the technical stuff and neither want to host your funding source nor your lnbits yourself there is a [LNbits as Software-as-a-service](https://lnbits.com/#) you can use. It is basically like LNbits in a cloud but you can define the funding source (e.g. your Node, a LNbits wallet, the LNtipbot, fakewallet etc) and environmnent variables yourself - which mostly is not the case on other cloud-solutions.
 
 
-
 If you need ports or look for folders mentioned here that you cannot find please visit the dedicated channel of your implementation
 - Citadel: https://runcitadel.space
 - Umbrel: https://umbrel.com
@@ -43,41 +40,8 @@ If you need ports or look for folders mentioned here that you cannot find please
 - RaspiBlitz: https://shop.fulmo.org/raspiblitz
 - RaspiBolt: https://raspibolt.org
 
-</details>
 
-<details><summary>Problems installing? Let´s try some common dependencies</summary>
 
-```
-
-curl -sSL https://install.python-poetry.org | python3 -
-# Once the above poetry install is completed, use the installation path printed to the terminal and replace the path in the following commandPATH="/home/user/.local/bin:$PATH"
-
-sudo apt install python3.9 python3.9-distutils
-
-sudo apt install python3.9-dev gcc build-essential
-
-sudo apt install pkg-config libffi-dev libpq-dev libssl-dev
-
-sudo apt-get install gnupg
-
-sudo apt-get install curl
-
-sudo apt-get install git
-
-sudo apt install software-properties-common
-
-sudo add-apt-repository ppa:deadsnakes/ppa
-
-sudo apt update
-
-# If you used venv
-./venv/bin/pip install setuptools wheel
-
-```
-
-Also you can search for your problem in the Troubleshooting section at the end of [this guide](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made. 
-
-</details>
 
 
 ### Funding sources

@@ -6,10 +6,10 @@
 Installable Extensions and their decentralization came to life thanks to incredible [motorina0](https://github.com/motorina0).
 Like WordPress, we will maintain a vetted collection of extensions, but each user is also free to install existing 3rd party ones - and to [create own LNbits extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#developing-with-lnbits). The extension manifest is on a public repo anyone can submit to. 
 Each extension is from now on pulled from its own repo when you install them explicitely (rather than all being packaged into LNbits core), for a slim and more secure LNbits. [All vetted extensions](https://github.com/lnbits/lnbits-extensions) are verified by a hash checksum.
+To understand the differences between the SuperUser, Admin-Users and plain Pleb accounts we made a whole [chapter about them here](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). 
 
 Please note, that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 
-To understand the differences between the SuperUser, Admin-Users and plain Pleb accounts we made a whole [chapter about them here](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). 
 ***
 
 

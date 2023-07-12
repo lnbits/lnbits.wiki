@@ -171,7 +171,7 @@ This means that you might not have access to some files which would allow certai
 
 Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
 
-We do also run a SaaS LNbits cloud solution, see Installation options ☝️
+We do also run a SaaS LNbits cloud solution, see Installation ☝️
 
 </details>
 
@@ -732,7 +732,7 @@ The practical part could be the second part of your course. You can use the [Pow
 </details>
 
 
-<details><summary>Swapping ⚡️LN BTC to a 🧡BTC address</summary>
+<details><summary>Swapping LN BTC to a BTC address</summary>
 
 LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/boltz-extension) and [Deezy](https://github.com/lnbits/deezy)
 

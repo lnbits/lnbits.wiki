@@ -35,7 +35,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 ### Lightning Bots
 - [LightningTipBot](https://github.com/LightningTipBot/LightningTipBot) - A tip bot and Lightning wallet on Telegram
 - [BitcoinVoucherBot](https://t.me/BitcoinVoucherBot) - A service for purchasing LN Vouchers in Telegram
-- [Laisee bot](https://github.com/bitkarrot/laiseebot) - 🧧Little red envelopes with money
+- [Laisee bot](https://github.com/bitkarrot/laiseebot) - Little red envelopes with money
 - [LN Watchbot](https://t.me/lightningwatchbot) - Bot on TG that informs you about your node status
 - [Jukebox Telegram Bot](https://t.me/NoderunnersRadio) - NodrunnersFM Jukebox
 

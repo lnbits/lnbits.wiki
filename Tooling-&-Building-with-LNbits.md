@@ -260,9 +260,9 @@ If you can make the Arduino Library work for the NFC Module PN532 which you wiil
 ### Nerdminer
 
 [Mining on an TTGO T-Display S3](https://twitter.com/bitdov/status/1645170631317630976) is a thing 😅
-You can find the [GitHub of the newest version here](https://github.com/BitMaker-hub/NerdMiner_v2/tree/master).
+You can find the [GitHub of the newest version from Bitmaker](https://github.com/BitMaker-hub/NerdMiner_v2/tree/master).
 There also is a [german how-To - Nerdmine Video](https://youtu.be/G6-vGzs66Kw).
-You should in this case flash the esp with [esptool](https://espressif.github.io/esptool-js/) on Edge, Chrome or Opera. Try Edge first when you are on iOS. 
+You should in this case flash the esp with [Bitmakers own web-flasher](https://bitmaker-hub.github.io/diyflasher/) on Edge, Chrome or Opera. Try Edge first when you are on iOS. 
 
 NOTES: 
 - If you get into trouble and it doesnt work properly try flashing the last file first and only afterwards the other three.

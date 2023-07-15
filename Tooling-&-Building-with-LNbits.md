@@ -1,23 +1,23 @@
-## Building hardware tools
+LNbits has all sorts of [open APIs](https://legend.lnbits.com/docs) and tools to program and connect to a lot of different devices for a gazillion of use-cases. 
 
-LNbits has all sorts of [open APIs](https://legend.lnbits.com/docs) and tools to program and connect to a lot of different devices for a gazillion of use-cases. Let us know what you did with it! 
+When you are new to building start with this [MakerBits presentations from Ben Arc](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) about building gadgets based on LNbits. 
 
-When you are new to building start with this [MakerBits presentations from Ben Arc](https://www.youtube.com/channel/UCZhKfzK6_KWZ-CFC2wXQVBw/videos) about building gadgets based on LNbits. Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you need help with a project - we got you! 
+Come to the [Makerbits Telegram Group](https://t.me/makerbits) if you need help with a project - we got you! 
 
 ![230720575-14365092-cbd4-46f7-a24a-3cc85bc81050](https://user-images.githubusercontent.com/63317640/236644999-140823cd-816f-4bde-beeb-cfc394e96499.png)
 
 
 ***
 
-| [Nostr Signing Device](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#nostr-signing-device) | [Archade Machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#arcade-machine) | [Gerty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#gerty) | [ATM](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#atm) | [LNPoS](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lnpos-terminal) | [NFC POS Terminal](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#pos-terminal-with-nfc-and-printer) | [Hardware Wallet](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#hardware-wallet) | [Bitcoin Switch](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bitcoin-switch) | [Vending machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#vending-machine-offline) | 
+| [Nostr Signing Device](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#nostr-signing-device) | [Archade Machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#arcade-machine) | [Gerty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#gerty) | [ATM](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#atm) | [LNPoS](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lnpos-terminal) | [Hardware Wallet](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#hardware-wallet) | [Bitcoin Switch](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bitcoin-switch) | [Vending machine](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#vending-machine) | 
 
-| [Bolty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bolty) | [Nerdminer](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#Nerdminer) | [Bitcoin Ticker](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#e-paper-bitcoin-ticker) | [BTClock](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#btclock) | [Lora and Mesh Networking](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lora) | [Bottle LED Wall](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#LED-Bottle-Matrix) | 
+| [Bolty](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bolty) | [Nerdminer](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#Nerdminer) | [Bitcoin Ticker](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#bitcoin-ticker) | [BTClock](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#btclock) | [Lora and Mesh Networking](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#lora) | [Bottle LED Wall](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#LED-Bottle-Matrix) | 
 
 | [HELPERS & RESOURCES](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources) | 
 
 ***
 
-### NEW! LNbits flyer for merchants & builders
+NEW! LNbits flyer for merchants & builders
 
 Want to hand over some basic info to a merchant or a building friend of yours ? 
 We are very happy to announce our [flyer for everyone to use](https://github.com/lnbits/lnbits/wiki#new-lnbits-flyer-for-merchants--builders)
@@ -99,7 +99,7 @@ Hardware-Requirements and setup can be found in a [separate repo](https://github
 Deposit and withdraw in your shop or meetup!
 The ATM has two versions, one for coins only and one for coins + papershitcoins. 
 
-### Coins only ATM
+### Coins only
  
 This is a do-it-yourself project consisting of a mini-computer (Raspberry Pi Zero), a coin acceptor, a display, a 3D printed case, and a Bitcoin Lightning wallet as a funding source. It exchanges fiat coins for valuable Bitcoin Lightning ⚡ Satoshis. 
 
@@ -136,8 +136,7 @@ Leigh has made this fun ATM and is working on it as you read this.
 
 ## LNPoS Terminal
 
-An offline terminal for merchants!
-The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery, WLAN, DIY. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
+There are a few devices for this section. Let´s start with the offline terminal. The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery and WLAN. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
 It allows:
 * LNPoS Online interactive Lightning payments
 * LNURLPoS Offline Lightning Payments. Passive interaction, sharing a secret as evidence
@@ -157,11 +156,10 @@ There also is a [version](https://github.com/arcbtc/M5StackSats) for the [M5Stac
 
 ![Bildschirmfoto 2023-05-10 um 21 02 46](https://github.com/lnbits/lnbits/assets/63317640/5caa5a35-b77c-4b60-b67f-abe679863cda)
 
-
     
-### POS-Terminal with NFC and printer
+### POS with NFC 
 
-We cannot provide a guide for this atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
+We cannot provide a guide for this online-PoS version atm but we can hand you links on where to buy the right model (pls also look yourself for other vendors)
 All that is for sure is you need an app for the printing function and chrome browser (for web-nfc).
 We can though hand you the libraries and some general guides linked within [Resources](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits#resources).
 
@@ -208,9 +206,9 @@ In the resources you will also find a (micropython version of a) bitcoin switch 
 
 
     
-## Vending machine (offline)
+## Vending machine 
 
-This code works similar to the LNpos. Note that the [setup-video for the vending machine](https://www.youtube.com/watch?v=Fg0UuuzsYXc&t=762s) misses the new way of installing it via the new LNURL device extension. The [vending machine project code resides on github](https://github.com/arcbtc/LNURLVend).
+This code works similar to the LNpos (offline). Note that the [setup-video for the vending machine](https://www.youtube.com/watch?v=Fg0UuuzsYXc&t=762s) misses the new way of installing it via the new LNURL device extension. The [vending machine project code resides on github](https://github.com/arcbtc/LNURLVend).
 
 <img width="750" alt="Bildschirm­foto 2023-02-16 um 15 38 00" src="https://user-images.githubusercontent.com/63317640/219394902-49e56280-4bb8-487b-a110-595fad102d83.png">
 
@@ -285,9 +283,11 @@ Expect to find a block within 1 Trillion Years !
 There now also is a [solar-powered version](https://twitter.com/Silexperience/status/1669080686953652231) 
 and a [19" 1U Mining RACK PCB](https://www.tindie.com/products/electronictrik/rack-1u-nerdminer/).
 
-### e-Paper Bitcoin Ticker
+### Bitcoin Ticker
 
 [In this repo](https://github.com/v0l/BitClock) you can find an e-Paper Bitcoin trading/stats display.
+
+[Egge also made a lamp](https://github.com/Egge7/BitcoinPriceLED) that changes the colour on change of "the btc price".
 
 
 ### BTClock
@@ -337,21 +337,6 @@ Lora and Mesh Networking also is a very interesting topic. Have a look at the fo
 There have been some pilot projects sending bitcoin via ham radio but no out-of-the-box solutions for lightning atm.
 Come and build with us in the [Makerbits Telegram Group](https://t.me/makerbits).
 
-### LED Bottle Matrix
-
-Make lights not waste !
-
-![](https://user-images.githubusercontent.com/33088785/119272966-9de53c00-bc00-11eb-93fd-9585ae915c1f.gif) ![68747470733a2f2f692e696d6775722e636f6d2f715359754531622e6a7067](https://github.com/lnbits/lnbits/assets/63317640/0efc5924-d5e9-436a-aa3a-8d123e441745)
-
-Another awesome project by 🕯️ and Ben [available on github](https://github.com/arcbtc/LED-Matrix-Wall).
-
-### LED Price Ticker
-
-[A lamp](https://github.com/Egge7/BitcoinPriceLED) whichs colour represents the btc price.
-
-
-
-
 ***
 
 ## Resources
@@ -359,7 +344,7 @@ Another awesome project by 🕯️ and Ben [available on github](https://github.
 
 Guides
 
-* [Instructions for LNpos, Candy Dispenser, Bitcoin Switch, ATM, Bolty, BTCticker](https://ereignishorizont.xyz/) - guides in DE & EN 
+* [Instructions for LNpos, Candy Dispenser, Bitcoin Switch, ATM](https://ereignishorizont.xyz/) - in DE & EN 
 * [Building with NFC](https://plebtag.com/links/) - Pos-Terminals, Beertaps and more
 
 

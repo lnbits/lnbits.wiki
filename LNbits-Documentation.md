@@ -44,8 +44,8 @@ If you need ports or look for folders mentioned here that you cannot find please
 
 ### Funding sources
 
-LNbits is not a node management software but a ⚡️LN only accounting system on top of a funding source.
-After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source go to your super-user-URL shown in the logs and select a funding source within "Manage Server" or edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source if you do not use the superuser/did set adminUI=TRUE in the .env. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory by```ls -a```
+LNbits is not a node management software but a LN only accounting system on top of a funding source.
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source go to your super-user-URL and select a funding source within "Manage Server" or edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source if you set adminUI=TRUE in the .env. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory by```ls -a```
 
 You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 
@@ -210,24 +210,15 @@ This wiki has a section about [switching funding sources](https://github.com/lnb
 
 <details><summary>Difference between admin and superuser</summary>
 
-The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env the settings are initialized and saved to the database and will be used (as long the UI is enabled). **From there on the according settings from the database instead those of the .env file are used.** 
-
-On restart of LNbits you will find the link to the superuser-AdminUI in your terminal resp. in your logs. Save if good and never share it. When the AdminUI is opened we can move on.
-First lfets unterstand what each user can / not do.
-
-For bundle-nodes please find a description on [how to activate the admin-ui here](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions)
+The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env, the settings are initialized and will be used. **From there on the according settings from the database instead those of the .env file are used.** 
 
 ***
 **Super User**
 
-With the Admin UI we introduced the super user, which is initially created by the Admin UI and a success message in the server logs. The super user has access to the server so can change settings that may crash the server or make it unresponsive via frontend and api, like e.g changing the funding source.
-The super user is only stored inside the settings table of the database. After the settings are "reset to defaults" and restarted
-a new super user is created.
-We also added a decorator for the API routes to check for the existance of a super user.
+With the Admin UI we introduced the super user which has access to the server so can change settings that may crash the server or make it unresponsive via frontend and api, like e.g changing the funding source.
+The super user is only stored inside the settings table of the database. After the settings are "reset to defaults" and restarted a new super user is created. We also added a decorator for the API routes to check for the existance of a super user. Its ID is never sent over the api and the frontend and only receives a bool (yes/no) if you are super user or not.
 
-Its ID is never sent over the api and the frontend and only receives a bool (yes/no) if you are super user or not.
-
-Only the super user is allowed to brrrr satoshis to different wallets, see ff.
+Only the super user is allowed to brrrr satoshis to different wallets via the "Top Up" section.
 
 You can as well post the super user via webhook to another service when it is created. 
 More info here https://github.com/lnbits/lnbits/blob/main/lnbits/settings.py `class SaaSSettings`
@@ -537,8 +528,7 @@ Let´s try a few of the most possible problems and their solutions. First choose
 
 <details><summary>Prevent others from generating wallets on my lnbits</summary>
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
->Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Extensions">more info about the superuser and the admin in the Additional Guides</a></li>
-  <p>Please note that all entries in the .env file will not be taken into account anylonger once you activated the admin extension.</p>
+>Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. This only works if you use the setting adminUI=FALSE in the .env, otherwise you need to do that in the Manage Server section -> Users -> Allowed Users. Everyone else will not be allowed afterwards.
 </details>
 
 </details>

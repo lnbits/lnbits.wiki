@@ -20,9 +20,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LNBits Rust API](https://github.com/0xtlt/lnbits_rust) -  An ergonomic LNBits API Client for Rust.
 - [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNBits server w/ CLI and API. 
 - [Satdress](https://github.com/fiatjaf/satdress) - Federated Lightning Address Server 
-- [Tunnel ⚡️ Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers 
+- [Tunnel Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers 
 - [Lightsats](https://lightsats.com/) - Onboarding newbies to bitcoin using tips (custodian)
-- [LN ⚡️ VPN](https://lnvpn.net) - A simple LN only VPN provider. No registration, accountless
+- [LN VPN](https://lnvpn.net) - A simple LN only VPN provider. No registration, accountless
 - [Rayito app](https://rayito.app/) - A simple LNbits wallet app. No registration, accountless. 
 - [LNURL PoS app](https://twitter.com/bitrequest/status/1566779663518662661) - LNURL point of sale app by [Bitrequest.io](https://bitrequest.io)
 - [Tatacoa](https://www.tatacoabitcoin.com/) - Custodian LN services in Colombia
@@ -70,7 +70,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 #### Cocktailtap 🍸
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)
 
-#### 🕯️ BeerTap 🍻 
+#### 🕯️ BeerTap 
 - [Adopting Bitcoin 2021](https://twitter.com/MichaelRihani/status/1490891558224564226), El Salvador 
 - [Adopting Bitcoin 2022](https://twitter.com/BenGWeeks/status/1592744604901998592), El Salvador 
 - [Bitcoin Amsterdam](https://twitter.com/CoinCornerMatt/status/1580172192981008387), The Netherlands
@@ -85,7 +85,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Oslo Freedom Forum](https://twitter.com/stephanlivera/status/1529579038427209729), Norway
 - [TabConf Atlanta](https://twitter.com/satsie/status/1580974937749135360), USA
 
-### NFC Terminals, Cards, Rings & Vouchers 💳
+### NFC Terminals, Cards, Rings & Vouchers 
 - [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
 - [HCPP2021 Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge) - Enabling Lightning payments with NFC Badges
 - [BoltCard PoS App](https://play.google.com/store/apps/details?id=org.boltcard.boltcardpos) - Android only PoS app that can handle boltcards and be connected to a LNbits wallet through LNDhub 

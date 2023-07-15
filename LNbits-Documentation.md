@@ -178,7 +178,7 @@ We do also run a SaaS LNbits cloud solution, see Installation ☝️
 
 If you want to add funds to an existing empty LNbits account or just want to refill it with funds from the same LN node linked to your Lnbits, now there's an option in the adminUI ("manage server") section.
 
-If you already activated the adminUI extension with the Super User URI (see the previous section [Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation/#additional-guides) or [this guide from Calle](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f), you can login using the super user URI account (not the regular user account URI).
+If you already activated the adminUI extension with the Super User URI (see the previous section [Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#install-lnbits) or [this guide from Calle](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f), you can login using the super user URI account (not the regular user account URI).
 
 ![lnbits-topup.jpg](https://i.postimg.cc/SNcCfW1h/lnbits-topup.jpg)
 
@@ -537,8 +537,8 @@ Let´s try a few of the most possible problems and their solutions. First choose
 
 <details><summary>Prevent others from generating wallets on my lnbits</summary>
   <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
->Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Extensions">more info about the superuser and the admin in Installation->Additional Guides</a></li>
-  <p>Please note that all entries in the .env file will not be the taken into account anylonger once you activated the admin extension.</p>
+>Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. You can find <a href="https://github.com/lnbits/lnbits/wiki/LNbits-Extensions">more info about the superuser and the admin in the Additional Guides</a></li>
+  <p>Please note that all entries in the .env file will not be taken into account anylonger once you activated the admin extension.</p>
 </details>
 
 </details>

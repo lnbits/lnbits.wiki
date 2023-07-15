@@ -85,7 +85,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Oslo Freedom Forum](https://twitter.com/stephanlivera/status/1529579038427209729), Norway
 - [TabConf Atlanta](https://twitter.com/satsie/status/1580974937749135360), USA
 
-### NFC Terminals, Cards, Rings & Vouchers 
+### NFC Devices and Tools
 - [PlebTag](https://plebtag.com/) - Customized NFC cards and badges
 - [HCPP2021 Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge) - Enabling Lightning payments with NFC Badges
 - [BoltCard PoS App](https://play.google.com/store/apps/details?id=org.boltcard.boltcardpos) - Android only PoS app that can handle boltcards and be connected to a LNbits wallet through LNDhub 
@@ -105,7 +105,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 ### Nostr Signing Device
 - [German Video](https://www.youtube.com/watch?v=pt31XJQuGIE&feature=youtu.be) - LNbits Nostr Signing Device. See more in Tooling Section
 
-### Offline POS - paying to POS Terminals 🔢
+### Offline POS 🔢
 - [12 Plebs paying at a Spar Market](https://www.youtube.com/watch?v=S_T9a6oll4k), Arnhem, Netherlands
 - [BurgerTruck](https://twitter.com/friecast/status/1555983298240856068), Germany
 - [Barbershop](https://twitter.com/DrShift3/status/1585019957607542784), Germany
@@ -114,7 +114,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Cheese Deli](https://twitter.com/DrShift3/status/1587067907556646912), Switzerland
 - [Bakery](https://twitter.com/lila82bw/status/1622443014642696192), Germany
 
-### NOSTR Market Stalls
+### NOSTR Markets
 To consult / shop from these NOSTR stalls, you could open your own LNbits instance (even a local instance) or use the [LNbits demo page](https://legend.lnbits.com/nostrmarket/market) and add the merchant pubkey into the market menu listing.
 - PlebTag NFC cards & tags: pubkey - 9a83779e75080556c656d4d418d02a4d7edbe288a2f9e6dd2b48799ec935184c
 - Junk Wax Bombs Collectibles: pubkey - 27c3d086c54a1862d38bf4f0ffb7c4f1be21a037b8ce3a964b8ed34bb340914f

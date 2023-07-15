@@ -10,14 +10,14 @@ Have a look at this video walk-through on how to [set yourself up as a merchant]
 
 You can also find the LNbits [tools available for a small restaurant as well as a hotel described here by DarthCoin](https://darthcoin.substack.com/p/lnbits-for-small-merchants)
 
-### NEW! LNbits flyer for merchants & builders
+### NEW! LNbits flyer 
 
 Want to hand over some basic info to a merchant or a building friend of yours ? 
 We are very happy to announce our [flyer for everyone to use](https://github.com/lnbits/lnbits/wiki#new-lnbits-flyer-for-merchants--builders)
 
 *** 
 
-## LNbits as an eduction tool in schools
+## LNbits in schools
 
 There is a [beautiful student workbook](https://drive.google.com/file/d/1EPOIlq9wECGIpoOjD_Y4rCMDtFMlauLX/view?usp=drive_link) from [MiPrimer Bitcoin](https://twitter.com/MyfirstBitcoin_) that can be used to teach bitcoin theory. 
 
@@ -25,7 +25,7 @@ The practical part could be the second part of your course. You can use the [Pow
 
 *** 
 
-## Swapping LN BTC to a BTC address
+## Swap LN BTC to BTC
 
 LNbits has two swap extensions integrated: [Boltz](https://github.com/lnbits/boltz-extension) and [Deezy](https://github.com/lnbits/deezy)
 
@@ -38,7 +38,7 @@ A tip: Send your LN to a wallet that has the Boltz Extension installed. When the
 
 *** 
 
-## Split / forward your funds to another ⚡️LN wallet (Prisms)
+## Split / forward funds (Prisms)
 
 If you are using one wallet for your shop but would like your funds to end up in another LN wallet you
 can forward those all with the [scrub extension](https://github.com/lnbits/scrub) automatically.
@@ -80,7 +80,7 @@ Using ```lnbits.com/?lightning="LNURL-withdraw``` will trigger a withdraw that b
 
 *** 
 
-## NFC Cards, Badges, Rings etc
+## NFC Cards, Rings etc
 
 **Creating a NFC card for a wallet**
 To generate links for your cards you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.

@@ -34,13 +34,13 @@ To use LNbits as a demo server for your education courses in schools and for wor
 
 ***
 
-## NEW! LNbits flyer for merchants & builders
+## LNbits flyer 
 
 Want to hand over some basic info to a merchant or a building friend of yours ? 
 We are very happy to announce our first flyer for everyone to use.
 The size is a globally typical flyerformat with 6 pages (2 folds) and a width of 3508 and a height of 2480px.
 
-### LNbits for merchants
+**LNbits for merchants**
 
 ![LNbits for merchants - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/2501165d-4230-48d8-904f-7589f9f2e56d) ![LNbits for merchants - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/6f811a67-6a10-4876-b79a-07698086c1bd)
 
@@ -50,7 +50,7 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 * 🇵🇱 [POLISH VERSION](https://drive.google.com/file/d/1oBkvbYSGsCrtZ047G2ZQdWoHVoFC7ZM3/view?usp=drive_link)
 * 🇪🇸 [SPANISH VERSION](https://drive.google.com/file/d/1F-h40rbiO71eXrQYL0Paq6XCC698rrSj/view?usp=drive_link)
 
-### LNbits for builders
+**LNbits for builders**
 
 ![LNbits for builders - UK - outside](https://github.com/lnbits/lnbits/assets/63317640/0c5a333c-96c6-4710-8606-270f5b0a7b3a) ![LNbits for builders - UK - inside](https://github.com/lnbits/lnbits/assets/63317640/9ce17f37-e546-4b62-a658-a31ca514675c)
 
@@ -59,12 +59,9 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 * 🇮🇹 [ITALIAN VERSION](https://drive.google.com/file/d/1v4lgMlxqpYI20r9HFCCqF2y5DloHCQPA/view?usp=drive_link)
 * 🇵🇱 [POLISH VERSION](https://drive.google.com/file/d/14DW_flBccWT3-Up5SJTs9Yrh4R9WgqxV/view?usp=drive_link)
 
-⚡️ Thank you ⚡️
-
 These printables have been made possible so far thanks to the very much appreciated support of 
 
-🇩🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Yvette](https://github.com/arbadacarbaYK), 🇮🇹 [Milano Trustless](https://milanotrustless.com), 🇵🇱 [Şelale Malkoçoğlu](https://twitter.com/AZA_21M), 🇪🇸 [Alberto](https://snort.social/p/npub1322q93cnsnws5wra8hh5swu039eklhlzd0pgyan8rqs2l9pveflqfcspw0), 🎨 [MoonEpic](https://github.com/moonepic/), 📸 [SatoshiSamourai](https://t.me/SatoshiSamourai), 🧐 [Calle](https://github.com/callebtc), 📸 [Ben](https://github.com/arcbtc/),  
-📸 [Axel](https://github.com/AxelHamburch), 📸  [BitMaker](https://github.com/BitMaker-hub/NerdMiner_v2), 📸 [Plebtap](https://plebtap.de/), 📸 [Djuri](https://github.com/dsbaars), 📸 [BTCmap](https://btcmap.org/)
+🇩🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Yvette](https://github.com/arbadacarbaYK), 🇮🇹 [Milano Trustless](https://milanotrustless.com), 🇵🇱 [Şelale Malkoçoğlu](https://twitter.com/AZA_21M), 🇪🇸 [Alberto](https://snort.social/p/npub1322q93cnsnws5wra8hh5swu039eklhlzd0pgyan8rqs2l9pveflqfcspw0), [MoonEpic](https://github.com/moonepic/), [SatoshiSamourai](https://t.me/SatoshiSamourai), [Calle](https://github.com/callebtc), [Ben](https://github.com/arcbtc/), [Axel](https://github.com/AxelHamburch)
 
 Please let us know if you can [help to translate them to other languages](https://t.me/arbadacarba).
 

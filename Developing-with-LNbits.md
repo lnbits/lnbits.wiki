@@ -1,5 +1,3 @@
-## Developing with LNbits
-
 General help on the LNURL-specification and a [list of services, libraries and development tools for LNURL can be found here](https://github.com/fiatjaf/lnurl-rfc#services). The [Open Swagger API docs page](https://legend.lnbits.com/docs) shows how LNbits adresses these as well as [hints on using it](https://github.com/lnbits/lnbits/blob/main/docs/guide/fastapi_transition.md)
 
 As a funding source for tests you can use the void (fake) wallet. 

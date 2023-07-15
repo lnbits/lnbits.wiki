@@ -195,8 +195,7 @@ Further info see 👇 Resources.
 
 [Link to the Github Repo](https://github.com/lnbits/bitcoinSwitch)
 
-![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-switch.png)
-
+![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-sw-itch.png)
 
 NOTE: Make sure to read the important section ☝️ at the beginning of this page. 
 

@@ -107,6 +107,3 @@ Do not, we repeat, do NOT delete your card/.json file or even the complete walle
  [Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge)
  [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 
-***
-
-[Home](https://github.com/lnbits/lnbits/wiki/Home/) | [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides) | UseCases of LNbits(https://github.com/lnbits/lnbits/wiki/Use-Cases-of-LNbits) | [Developing with LNbits](https://github.com/lnbits/lnbits/wiki/Developing-with-LNbits)

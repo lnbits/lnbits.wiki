@@ -309,7 +309,7 @@ What you need
 
 Watch a [video of the BTClock in action](https://www.youtube.com/watch?v=rNEV0o21Tiw).
 
-Djuris codebase can be found [here](https://github.com/dsbaars/btclock). Tick, Tock, next Clock 🕰️
+Djuris codebase and guide can be found [here](https://github.com/dsbaars/btclock_v2/wiki). Tick, Tock, next Clock 🕰️
 
 
 ### LoRa 

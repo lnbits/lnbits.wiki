@@ -39,6 +39,9 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [LN Watchbot](https://t.me/lightningwatchbot) - Bot on TG that informs you about your node status
 - [Jukebox Telegram Bot](https://t.me/NoderunnersRadio) - NodrunnersFM Jukebox
 
+### Cashu
+- [Roleplay AI Bot](https://chatnut.netlify.app/) - Talk to a predefined AI role or define one yourself (Parental Advisory)
+
 ### Wordpress
 - [LNbits – Bitcoin Onchain and Lightning Payment Gateway](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/) - Official LNbits Woocommerce plugin
 - [Bitcoin/Lightning Payment Gateway – LNBits](https://wordpress.org/plugins/lightning-payment-gateway-lnbits/) - by Phaedrus Woocommerce plugin

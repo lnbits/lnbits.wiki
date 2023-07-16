@@ -100,10 +100,10 @@ Do not, we repeat, do NOT delete your card/.json file or even the complete walle
 
 ** Resources - NFC & LNbits **
 
- [FOSS Boltcard](https://www.boltcard.org)
- [PlebTag (infos, Lasercards, Badges)](https://www.plebtag.com)
- [Lasercards](https://www.lasereyes.cards)
- [Bitcoin Ring](https://www.bitcoin-ring.com)
- [Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge)
- [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
+* [FOSS Boltcard](https://www.boltcard.org)
+* [PlebTag (infos, Lasercards, Badges)](https://www.plebtag.com)
+* [Lasercards](https://www.lasereyes.cards)
+* [Bitcoin Ring](https://www.bitcoin-ring.com)
+* [Badge](https://github.com/taxmeifyoucan/HCPP2021-Badge)
+* [Powered by LNbits examples](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits)
 

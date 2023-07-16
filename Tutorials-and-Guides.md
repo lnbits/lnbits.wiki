@@ -27,8 +27,3 @@ Various guides and tutorials, built by LNbits community, to help new users throu
 - [How To Make A NFC BoltCard & Properly Format/Erase/Delete It with LNbits](https://youtu.be/Pe0YXHawHvQ) | Youtube tutorial
 - [How To Make A NFC BoltCard & Properly Format/Erase/Delete It with LNbits](https://www.youtube.com/shorts/WSeXi-F2n5I) | Youtube tutorial in korean
 
-***
-
-[Home](https://github.com/lnbits/lnbits/wiki/Home/) | [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides) | UseCases of LNbits(https://github.com/lnbits/lnbits/wiki/Use-Cases-of-LNbits) | [Developing with LNbits](https://github.com/lnbits/lnbits/wiki/Developing-with-LNbits)
-
-

@@ -191,6 +191,3 @@ You can also find a [webhook-library / examples here](https://github.com/blakeja
 
     mark_webhook_sent(): This function updates the webhook status of a payment in the database.
 
-***
-
-[Home](https://github.com/lnbits/lnbits/wiki/Home/) | [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides) | [UseCases of LNbits](https://github.com/lnbits/lnbits/wiki/Use-Cases-of-LNbits) | [Developing with LNbits](https://github.com/lnbits/lnbits/wiki/Developing-with-LNbits)

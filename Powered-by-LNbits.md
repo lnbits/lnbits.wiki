@@ -122,7 +122,5 @@ To consult / shop from these NOSTR stalls, you could open your own LNbits instan
 - PlebTag NFC cards & tags: pubkey - 9a83779e75080556c656d4d418d02a4d7edbe288a2f9e6dd2b48799ec935184c
 - Junk Wax Bombs Collectibles: pubkey - 27c3d086c54a1862d38bf4f0ffb7c4f1be21a037b8ce3a964b8ed34bb340914f
 
-***
 
-[Home](https://github.com/lnbits/lnbits/wiki/Home/) | [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides) | UseCases of LNbits(https://github.com/lnbits/lnbits/wiki/Use-Cases-of-LNbits) | [Developing with LNbits](https://github.com/lnbits/lnbits/wiki/Developing-with-LNbits)
 

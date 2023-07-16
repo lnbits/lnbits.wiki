@@ -58,6 +58,7 @@ The size is a globally typical flyerformat with 6 pages (2 folds) and a width of
 * 🇩🇪 [GERMAN VERSION](https://drive.google.com/file/d/1zW0JqHhcfBKZ_x4Vy3hJVzTiD2ecav1m/view?usp=drive_link)
 * 🇮🇹 [ITALIAN VERSION](https://drive.google.com/file/d/1v4lgMlxqpYI20r9HFCCqF2y5DloHCQPA/view?usp=drive_link)
 * 🇵🇱 [POLISH VERSION](https://drive.google.com/file/d/14DW_flBccWT3-Up5SJTs9Yrh4R9WgqxV/view?usp=drive_link)
+* 🇪🇸 [SPANISH VERSION](https://drive.google.com/file/d/1t7-m-AWt9awiBH_HqVxbJ_gGjv_VKqq2/view?usp=drive_link)
 
 These printables have been made possible so far thanks to the very much appreciated support of 
 

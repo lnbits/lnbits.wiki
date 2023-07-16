@@ -429,7 +429,3 @@ If you have checked this docu and your problem is not handled in the links given
 
 ![photo_2023-04-08_14-25-23](https://user-images.githubusercontent.com/63317640/230720965-32db310e-c008-43d1-a80a-da91272d0088.jpg)
 
-***
-
-[Home](https://github.com/lnbits/lnbits/wiki/Home/) | [LNbits Documentation](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation) | [LNbits Extensions](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) | [Building with LNbits](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits) | [Powered by LNbits](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) | [Tutorials and Guides](https://github.com/lnbits/lnbits/wiki/Tutorials-and-Guides) | UseCases of LNbits(https://github.com/lnbits/lnbits/wiki/Use-Cases-of-LNbits) | [Developing with LNbits](https://github.com/lnbits/lnbits/wiki/Developing-with-LNbits)
-

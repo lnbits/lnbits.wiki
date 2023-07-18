@@ -1,10 +1,14 @@
 ## LNbits for merchants
 
-LNbits is a powerful solution for merchants, due to the easy setup with various extensions, that can be used for many scenarios.If you run a webshop you might want to install the [Woocommerce Plugin](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/). Please note that you also need the SatsPay Server extension installed in the wallet you connect your webshop to. If you would -next to bitcoin via lightning- also like to take onchain btc as a payment method you have to also add the onchain extension. 
+LNbits is a powerful solution for merchants, due to the easy setup with a [SaaS-LNbits](https://lnbits.com) or your own installation and our various extensions, that can be used for many scenarios.
+If you run a webshop you might want to install the [LNbist Woocommerce Plugin](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/) now to also accept bitcoin via lightning. 
+You will need the SatsPay Server extension installed in the wallet you connect your webshop. If you would -next to bitcoin via lightning- also like to take onchain btc as a payment method, you have to also add the onchain extension.  
 
-Your waiters could be provided with the link to the TPOS Extension which will just let them take but not spend funds from this wallet.
+If you run a bar or cafe your waiters could be provided with the link to the TPOS Extension which will just let them take but not spend funds from this wallet.
+
 Please find all extension repos and their setup guides/repos in the extensions section.
-The wallet can e.g. be imported to an app like Zeus or BlueWallet by scanning the invoice or admin QR from the LNDhub extension to see what is happening as you go or save the url to to the LNbits wallet your mobile homescreen. 
+
+You, as the main receipient and spender of the wallet can import it to an app like Zeus or BlueWallet by scanning the invoice or admin QR from the LNDhub extension to see what is happening as you go. Save the url to to the LNbits wallet on your mobile homescreen to always be able to access is fast and easy. 
 
 Have a look at this video walk-through on how to [set yourself up as a merchant](https://www.youtube.com/watch?v=nzSizjXli1U).
 

@@ -8,7 +8,7 @@ If you run a bar or cafe your waiters could be provided with the link to the TPO
 
 Please find all extension repos and their setup guides/repos in the extensions section.
 
-You, as the main receipient and spender of the wallet can import it to an app like Zeus or BlueWallet by scanning the invoice or admin QR from the LNDhub extension to see what is happening as you go. Save the url to to the LNbits wallet on your mobile homescreen to always be able to access is fast and easy. 
+You, as the main receipient and spender of the wallet can import it to an app like Zeus or BlueWallet by scanning the invoice or admin QR from the LNDhub extension to see what is happening as you go. Save the url to the LNbits wallet on your mobile homescreen to always be able to access is fast and easy. 
 
 Have a look at this video walk-through on how to [set yourself up as a merchant](https://www.youtube.com/watch?v=nzSizjXli1U).
 

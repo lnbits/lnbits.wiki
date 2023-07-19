@@ -87,17 +87,19 @@ Using ```lnbits.com/?lightning="LNURL-withdraw``` will trigger a withdraw that b
 ## NFC Cards, Rings etc
 
 **Creating a NFC card for a wallet**
-To generate links for your cards you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.
+To generate links for your cards you will need 
 
-Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/lightning-wallets-comparison?s=r) do also [support boltcard NFC](https://www.boltcard.org/).
+* an [LNbits](https://legend.lnbits.com/) instance [in clearnet](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation)* 
+* opened on chrome browser
+* the [boltcard extension](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) installed for your LNbits wallet
+* [Boltcard NFC Card Creator App](https://github.com/boltcard/bolt-nfc-android-app) from the [Apple-](https://apps.apple.com/us/app/boltcard-nfc-programmer/id6450968873) or [Play-Store](https://play.google.com/store/search?q=bolt+card+nfc+card+creator&c=apps) to write your keys to the tags once they were generated on LNbits
+
+Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/lightning-wallets-comparison?s=r) are also [wallets that support boltcard NFC](https://www.boltcard.org/).
+
+<a class="text-secondary" href="https://www.youtube.com/watch?v=wJ7QLFTRjK0">Video Tutorial</a>
 
 On top to just printing voucher for your wallet you can also [write these LNURLw to a simple NFC card from on NTAG216](https://youtu.be/CQz1ILcK0PY) by not clicking the printer but the NFC symbol on android/chrome and tapping your card against the device. This will enable the cardholder to directly spend those sats at a TPOS, POS or wallet-app another one uses that can handle lightning payments via NFC.
-
-If you run an event and want to hand out bigger amounts of cards with simple voucher links on consider this [NFC-brrr batch tool](https://nfc-brrr.com/) as well as using NTAG424 cards, so that your customers can rewrite them later with an own wallet and the boltcard service (see ff).
-
-For bigger amounts the Boltcard-Extension should be used. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
-
-[Set up your own Boltcard Hub Server](https://www.youtube.com/watch?v=Q5Iw7d6xVGA) to run your Boltcards
+For bigger amounts the Boltcard-Extension should be used only on an own instance or Boltcard Hub. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
 
 **VERY IMPORTANT **
 Do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.

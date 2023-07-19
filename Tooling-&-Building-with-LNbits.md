@@ -316,7 +316,7 @@ Lora and Mesh Networking also is a very interesting topic. Have a look at the fo
 
 ![lora1](https://user-images.githubusercontent.com/63317640/236645549-7b9fc8b5-c8ef-451f-bb76-c5d85a811ef7.jpg)
 
-
+* [Video about btc and ham radio](https://www.youtube.com/watch?v=cFhHD64w2wM) - from 2019 but a very good introduction
 * [Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
 * [Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
 * [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp

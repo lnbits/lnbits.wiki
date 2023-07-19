@@ -354,7 +354,7 @@ Code
 * [Beertap on an esp32](https://codeberg.org/btchans/LN-Beertap) - no NFC, in Micropython from [Hannes](https://t.me/btc_hans)
 * [Beertap on an esp32](https://github.com/pieterjm/BliksemBier/) - no NFC, Base Code for a Beertap from [Hero](https://t.me/Herovk)
 * [Fork of Hero´s Code for the PlebTab](https://github.com/pieterjm/btap) - no NFC, [PlebTab](https://plebtap.de/) Beertap Code
-* [Switch for a coffee machine](https://github.com/danielcharrua/Satoffee/tree/main/satoffee) - Satoffee
+* [Switch for a coffee machine](https://github.com/danielcharrua/Satoffee/tree/main/satoffee) - Satoffee and its [guide](https://danielpcostas.dev/satoffee-lightning-coffee/)
 
 
 Libraries

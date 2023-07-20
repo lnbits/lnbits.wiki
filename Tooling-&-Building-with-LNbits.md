@@ -107,7 +107,7 @@ The user can pick up the Satoshis via QR code (LNURL-withdraw) on a mobile phone
 
 
 It was originally made to use LNTXBOT (which does not exist anylonger) and nobody ever got how to adapt it to BTCpay. 
-So heres a guide on [how to connect the Pocket ATM to a LNbits wallet](https://github.com/AxelHamburch/LightningATM/blob/doc_lnbits_funding/docs/guide/we_need_your_help.md) or check [the ATM-Telegram Group](https://t.me/lightningatm_building/10115).
+So heres a guide on [how to connect the Pocket ATM to a LNbits wallet](https://github.com/AxelHamburch/LightningATM/blob/doc_lnbits_funding/docs/guide/we_need_your_help.md) or check [the ATM-Telegram Group](https://t.me/lightningatm_building).
 
 
 

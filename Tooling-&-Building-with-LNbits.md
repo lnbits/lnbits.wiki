@@ -191,7 +191,7 @@ Turn things on with bitcoin!
 Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits). 
 Further info see 👇 Resources.
 
-Link to the [Bitcoin Switch Github Repo](https://github.com/lnbits/bitcoinSwitch) and the most detailed guide around from Axel(https://ereignishorizont.xyz/bitcoinswitch).
+Link to the [Bitcoin Switch Github Repo](https://github.com/lnbits/bitcoinSwitch) and the most detailed guide around from [Axel](https://ereignishorizont.xyz/bitcoinswitch).
 
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-sw-itch.png)
 

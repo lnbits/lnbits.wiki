@@ -191,14 +191,14 @@ Turn things on with bitcoin!
 Candy dispenser, vending machines (online), grabbing machines, jukeboxes, bandits and [all sorts of other things have already been build with LNbits tools](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits). 
 Further info see 👇 Resources.
 
-[Link to the Github Repo](https://github.com/lnbits/bitcoinSwitch)
+Link to the [Bitcoin Switch Github Repo](https://github.com/lnbits/bitcoinSwitch) and the most detailed guide around from Axel(https://ereignishorizont.xyz/bitcoinswitch).
 
 ![lnbits-btc-switch.png](https://i.postimg.cc/G37g2pdf/lnbits-btc-sw-itch.png)
 
 NOTE: Make sure to read the important section ☝️ at the beginning of this page. 
 
 Some notes on building a NFC capable switch: 
-Since the esp32 does support LNURLw so plain NFC links but doesnt support boltcard NFC yet we suggest setting up your beertap on a raspberry pi (see code-variations of the switch in 👇 Resources.
+Since the esp32 does support LNURLw so plain NFC links but does not support boltcard NFC yet we suggest setting up your beertap on a raspberry pi if you want to accept payments via NFC (see code-variations of the switch in 👇 Resources.
 In the resources you will also find a (micropython version of a) bitcoin switch from [Hannes](https://t.me/btc_hans), that reacts not on a paid LNURLp but on the withdrawal of a LNURLw (voucher, NFC Cards). [See this version in action](https://twitter.com/AxelHamburch/status/1643313227768397824) 
 
 

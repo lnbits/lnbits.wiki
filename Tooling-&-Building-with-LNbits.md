@@ -134,7 +134,9 @@ Leigh has made this fun ATM and is working on it as you read this.
 
 ## LNPoS Terminal
 
-There are a few devices for this section. Let´s start with the offline terminal. The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery and WLAN. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or build it from your own hardware. 
+There are a few devices for this section. Let´s start with the offline terminal. The LNpos is a self-sufficient point of sale terminal which allows offline onchain payments and an offline Lightning ATM for withdrawals. Free and open source software, free from intermediaries, with integrated battery and WLAN. You can get the 3D print as well as the whole kit from [the LNbits shop](https://shop.lnbits.com/product/lnbits-bitcoin-hardware-wallet) or [build the LNpos from your own hardware](https://lnbits.github.io/lnpos/installer/). 
+If this doesnt work right away check this [guide on each single step](https://ereignishorizont.xyz/lnpos/en/).
+
 It allows:
 * LNPoS Online interactive Lightning payments
 * LNURLPoS Offline Lightning Payments. Passive interaction, sharing a secret as evidence

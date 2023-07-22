@@ -85,56 +85,8 @@ Please also include the api-request parameters at least in your readme, especial
 
 DO NOT ADD NEW DEPENDENCIES. Try to use the dependencies that are availabe in `pyproject.toml`. Getting the LNbits project to accept a new dependency is time consuming and uncertain, and may result in your extension NOT being made available to others. 
 
-If for some reason your extensions must have a new python package to work, and its nees are not met in `pyproject.toml`, you can add a new package using `venv`, or `poerty`:
+If for some reason your extensions must have a new python package to work, and its nees are not met in `pyproject.toml`, you can add a new package using `venv`, or `poerty`.
 
-```
-$ poetry add <package>
-# or
-$ ./venv/bin/pip install <package>
-```
-
-**But we need an extra step to make sure LNbits doesn't break in production.**
-Dependencies need to be added to `pyproject.toml` and `requirements.txt`, then tested by running on `venv` and `poetry` compatability can be tested with `nix build .#checks.x86_64-linux.vmTest`.
-
-**SQLite to PostgreSQL migration**
-
-LNbits currently supports SQLite and PostgreSQL databases. There is a migration script `tools/conv.py` that helps users migrate from SQLite to PostgreSQL. This script also copies all extension databases to the new backend.
-
-**Adding mock data to `mock_data.zip`**
-
-
-**Running migration locally**
-
-You will need a running postgres database.
-
-**Create lnbits user for migration database**
-
-```
-console
-sudo su - postgres -c "psql -c 'CREATE ROLE lnbits LOGIN PASSWORD 'lnbits';'"
-```
-
-**Create migration database**
-
-```
-console
-sudo su - postgres -c "psql -c 'CREATE DATABASE migration;'"
-```
-
-**Run the migration**
-
-```
-console
-make test-migration
-sudo su - postgres -c "psql -c 'CREATE ROLE lnbits LOGIN PASSWORD 'lnbits';'"
-````
-
-**Clean migration database afterwards, fails if you try again**
-
-```
-console
-sudo su - postgres -c "psql -c 'DROP DATABASE IF EXISTS migration;'"
-```
 ***
 
 ## Websockets

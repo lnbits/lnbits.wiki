@@ -195,8 +195,8 @@ Enjoy!
 
 <details><summary>The Killswitch 🚨</summary>
 
-There have been so many dangerous bugs lately in the whole space but also in LNbits that we decided to do something about it.
-You can now opt-in for warnings and/or to take direct action. when a vulnerability or a bug that could lead to the loss of funds occurs again.
+There have been so many dangerous bugs lately not only in the whole space but also in LNbits that we decided to do something about it.
+You can now opt-in for warnings and/or to take direct action, when a vulnerability or a bug that could lead to the loss of funds occurs again.
 
 <img width="981" alt="Bildschirmfoto 2023-07-05 um 20 53 39" src="https://github.com/lnbits/lnbits/assets/63317640/0b696d4c-872e-4ca1-8f6b-2bfea5f4ae6b">
 

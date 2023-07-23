@@ -87,6 +87,7 @@ Using ```lnbits.com/?lightning="LNURL-withdraw``` will trigger a withdraw that b
 ## NFC Cards, Rings etc
 
 **Creating a NFC card for a wallet**
+
 To generate links for your cards you will need 
 
 * an [LNbits](https://legend.lnbits.com/) instance [in clearnet](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation)* 
@@ -102,11 +103,12 @@ On top to just printing voucher for your wallet you can also [write these LNURLw
 For bigger amounts the Boltcard-Extension should be used only on an own instance or Boltcard Hub. It will generate a link that sends a new invoice every time it is used for payments and keeps track too if the allowed card-ID is redeeming funds. Hence the setup of Boltcards is a bit safer but it needs some additional tools. You can find [further infos on creating or updating boltcards here](https://plebtag.com/write-tags/)
 
 **VERY IMPORTANT **
+
 Do not, we repeat, do NOT delete your card/.json file or even the complete wallet with the keys unless your card is either physically destroyed or already overwritten!! You will need those keys to rewrite the card. If you lose them your card would be fixed to that forever.
 
-** Resources - NFC & LNbits **
+### Resources - NFC & LNbits 
 
-* [FOSS Boltcard](https://www.boltcard.org)
+* [Boltcard](https://www.boltcard.org)
 * [PlebTag (infos, Lasercards, Badges)](https://www.plebtag.com)
 * [Lasercards](https://www.lasereyes.cards)
 * [Bitcoin Ring](https://www.bitcoin-ring.com)

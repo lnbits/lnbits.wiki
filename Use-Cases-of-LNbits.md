@@ -70,9 +70,10 @@ See this guide for a long description on how [Lightning Prisms](https://bitkarro
 
 To generate voucher you will need LNbits to be available in clearnet. Please consider running your own LNbits instance for this.
 
-LNURL-w are strings that represent a faucet-link to a wallet. By scanning it, everyone will be able to withdraw sats from it. A LNURL-w can be either a QR that leads to a static link or to one that responds with new invoices every time it is scanned (click "no assmilking"). You can create these QR by adding the LNURLw extension and generate the voucher type you need.
+LNURLw are strings that represent a faucet-link to a wallet. By scanning it, everyone will be able to withdraw sats from it. A LNURLw can be either a QR that leads to a static link or to one that responds with new invoices every time it is scanned (click "no assmilking"). 
+You can create these QR by adding the LNURLw extension and generate the voucher type you need.
 
-Voucher can as well be printed directly from LNbits. After you created it, click the "eye" next to the link. By pressing the printer-button you print the plain QR but you could as well integrate it into a nice tipping card or voucher template by choosing "Advanced voucher" -> "Use custom voucher design". We collected some designs as well as templates to make your own ones under [this LNbits voucher video-guide](https://youtu.be/c5EV9UNgVqk). You will be able to create and print as much voucher as you like with it. Happy orange pilling!
+Voucher can as well be printed directly from LNbits. After you created it, click the "eye" next to the link. By pressing the printer-button you print the plain QR but you could as well integrate it into a nice tipping card or voucher template by choosing "Advanced voucher" -> "Use custom voucher design". Yvette collected some designs as well as templates to make your own ones under [this LNbits voucher video-guide](https://youtu.be/c5EV9UNgVqk). You will be able to create and print as much voucher as you like with it. Happy orange pilling!
 
 Note that your LNbits needs to be reachable in clearnet to offer vouchers to others.
 
@@ -80,15 +81,18 @@ LNURL has a fallback scheme, so if scanned by a regular QR code reader it can de
 
 ![68747470733a2f2f692e696d6775722e636f6d2f4350424b4849762e706e67](https://user-images.githubusercontent.com/63317640/232842916-7ad1b818-7de8-4423-b338-b4be268ead13.png)
 
-Using ```lnbits.com/?lightning="LNURL-withdraw``` will trigger a withdraw that builds an LNbits wallet. Example use would be an ATM, which utilises LNURL, if the user scans the QR with a regular QR code scanner app, they will still be able to access the funds.
+Using ```yourlnbitsdomain.de/?lightning="LNURL-withdraw``` will trigger a withdraw link that builds an LNbits wallet. Example use would be an ATM, which utilises LNURL, if the user scans the QR with a regular QR code scanner app, they will still be able to access the funds.
 
 *** 
 
 ## NFC Cards, Rings etc
 
-**Creating a NFC card for a wallet**
+Above mentioned voucher can be written to NFC Cards as well. Since a LNURLw is usually a static link this is quite risky for bigger amounts. If you just want to set up a voucher / tipping card / small gift this is still a nice tool. To do so open your LNURLw and press the "NFC Swirl Button" within chrome browser while holding the card to your Android phone. 
+For bigger amounts we suggest another solution:
 
-To generate links for your cards you will need 
+**Creating a Boltcard NFC card**
+
+To generate keys resp. a lnk to write on your card you will need 
 
 * an [LNbits](https://legend.lnbits.com/) instance [in clearnet](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation)* 
 * opened on chrome browser

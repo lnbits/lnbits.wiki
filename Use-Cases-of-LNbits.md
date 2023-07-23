@@ -87,13 +87,14 @@ Using ```yourlnbitsdomain.de/?lightning="LNURL-withdraw``` will trigger a withdr
 
 ## NFC Cards, Rings etc
 
-Above mentioned voucher can be written to NFC Cards as well. Since a LNURLw is usually a static link this is quite risky for bigger amounts. If you just want to set up a voucher / tipping card / small gift this is still a nice tool. To do so open your LNURLw and press the "NFC Swirl Button" within chrome browser while holding the card to your Android phone. 
-For bigger amounts we suggest another solution:
+Above mentioned voucher can be written to NFC Cards as well. Since a LNURLw is usually a static link this is quite risky for bigger amounts. If you just want to set up a voucher / tipping card / small gift this is still a nice tool. To do so open your LNURLw and press the "NFC Swirl Button" within chrome browser while holding the card to your Android phone. Plain LNURLw work on cards from NTAG215 up to NTAG424.
+For bigger amounts we suggest another solution with advanced security features:
 
 **Creating a Boltcard NFC card**
 
 To generate keys resp. a lnk to write on your card you will need 
 
+* Card with NTAG424
 * an [LNbits](https://legend.lnbits.com/) instance [in clearnet](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation)* 
 * opened on chrome browser
 * the [boltcard extension](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) installed for your LNbits wallet

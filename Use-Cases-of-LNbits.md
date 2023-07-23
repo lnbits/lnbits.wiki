@@ -92,7 +92,7 @@ For bigger amounts we suggest another solution with advanced security features:
 
 **Creating a Boltcard NFC card**
 
-To generate keys resp. a lnk to write on your card you will need 
+To generate keys resp. a lnk to write to your card you will need 
 
 * Card with NTAG424
 * an [LNbits](https://legend.lnbits.com/) instance [in clearnet](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation)* 

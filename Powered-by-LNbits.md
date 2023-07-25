@@ -41,6 +41,11 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 
 ### Cashu
 - [Roleplay AI Bot](https://chatnut.netlify.app/) - Talk to a predefined AI role or define one yourself (Parental Advisory)
+- [Nutstash Wallet](https://wallet.nutstash.app/)
+- [Cashu.me Wallet](https://wallet.cashu.me)
+- [eNuts Wallet](https://github.com/cashubtc/eNuts)
+- [Minibits Wallet](https://github.com/minibits-cash/minibits_wallet)
+
 
 ### Wordpress
 - [LNbits – Bitcoin Onchain and Lightning Payment Gateway](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/) - Official LNbits Woocommerce plugin

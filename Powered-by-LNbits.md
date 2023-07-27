@@ -37,7 +37,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [BitcoinVoucherBot](https://t.me/BitcoinVoucherBot) - A service for purchasing LN Vouchers in Telegram
 - [Laisee bot](https://github.com/bitkarrot/laiseebot) - Little red envelopes with money
 - [LN Watchbot](https://t.me/lightningwatchbot) - Bot on TG that informs you about your node status
-- [Jukebox Telegram Bot](https://t.me/NoderunnersRadio) - NodrunnersFM Jukebox
+- [Jukebox Telegram Bot](https://t.me/jukebox_lightning_bot) - A telegram Jukebox bot. This bot is used by NoderunnersFM. (https://t.me/NoderunnersRadio)
 
 ### Cashu
 - [Roleplay AI Bot](https://chatnut.netlify.app/) - Talk to a predefined AI role or define one yourself (Parental Advisory)

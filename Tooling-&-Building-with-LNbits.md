@@ -405,7 +405,7 @@ Web-Page needed and no plan ?
 * [FOSS WYSIWYG Web Builder](https://www.ambiera.com/rocketcake/de/download.html) - RocketCake
 * [Hocoos Page-Builder](https://hocoos.com/) - AI WYSIWYG tool
 
-Grafical QR Codes 
+Graphical QR Codes 
 * [Nicer QR-Code](https://twitter.com/brandonstlucas/status/1670224050860195841) - generated with AI, payable with bicoin via LN
 
 Bitcoin Sounds

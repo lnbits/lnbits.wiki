@@ -115,7 +115,7 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 
 ***
 
-Not vetted exte4nsions by the community
+## Not vetted exte4nsions by the community
 
 - [Pegging](https://github.com/lnbits/pegging) - Pegged Assets (Standard Sats Team maintains this extension)
 - [Bookie](https://github.com/oren-z0/bookie) - Bets for sats

@@ -8,8 +8,6 @@ Like WordPress, we will maintain a vetted collection of extensions, but each use
 Each extension is from now on pulled from its own repo when you install them explicitely (rather than all being packaged into LNbits core), for a slim and more secure LNbits. [All vetted extensions](https://github.com/lnbits/lnbits-extensions) are verified by a hash checksum.
 To understand the differences between the SuperUser, Admin-Users and plain Pleb accounts we made a whole [chapter about them here](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#additional-guides). 
 
-Please note, that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
-
 ***
 
 
@@ -116,6 +114,8 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 ***
 
 ## Unvetted extensions by the community
+
+Please note, that any other extension you find on the wild west of the internet might not only not work but could also include malicious content as well. Dont trust - verify! Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 
 - [Pegging](https://github.com/lnbits/pegging) - Pegged Assets (Standard Sats Team maintains this extension)
 - [Bookie](https://github.com/oren-z0/bookie) - Bets for sats

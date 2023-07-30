@@ -30,6 +30,7 @@ We are very happy to announce our [flyer for everyone to use](https://github.com
 * Make sure to not use a USB-Hub with other devices attached. This _can_ lead to weird effects that are hard to debug (e.g. not starting or stopping).
 * To realize esp projects with a MacOS you will need an **UART Bridge Driver**. If you have problems with the driver on Mac or Linux systems, you can find help [here](https://ereignishorizont.xyz/bitcoinswitch/en/#76_Note_on_setting_up_and_checking_the_driver).
 When you use the CP210x Driver, make sure to [download the OLD version 11.1.0](https://ereignishorizont.xyz/wp-content/uploads/2023/02/CP210x_Universal_Windows_Driver-v.11.1.0.zip) because the newer one is not working!
+You can also find a [serial here](https://www.serialterminal.com)
 * Though it is way more comfortable to use Platform.io (e.g. dependencies are installed automatically) we recommend using Arduino for everyone new to building.
 * TT-Go Display S3: The colour of the tab of the screen protector film tells you which controller exactly (ST7735_redtab, ST7735_blacktag, ST7735_greetab, greentab128, ..) has been used to build it. Keep it to be able to debug if you programm yourself and the screen does not display graphics correctly, e.g. colours wrong, mirrored images, or stray pixels at the edges. If you ever need to do this, there is an epic guide on [adjusting for different displays](https://github.com/lnbits/fossa/tree/main/libraries/TFT_eSPI)
 * Always use lowercase ```lnurl239xx``` instead of ```LNURLl239xx```

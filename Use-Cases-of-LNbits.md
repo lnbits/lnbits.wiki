@@ -51,6 +51,8 @@ This is very powerful combined with the [split extension](https://github.com/lnb
 Lets say a group of waiters get V4V tips to a common wallet, these payments can be splitted immediately (to a wallet-id, LNURLp, LNaddress or invoice-key) when they enter the wallet to separate wallets . From there each could install the scrub extension and auto-forward their part immediately to another wallet (LNURLp or LNaddress). 
 Also you could forward it with the Deezy or Boltz extension as onchain btc to e.g. a hardware-wallet, when a certain amount is met, see bulletpoint before this one. Boltz even lets you set a threshold, when this swap should be done.
 
+Another application would be to share revenues for content for tips/zaps on videos, podcasts, music on a radiostation and such. Noderunners Radio for example is a [telegram group](https://t.me/NoderunnersRadio) where group members can wish for songs that a then played after payment above a background playlist. DJs can book sessions and will then get a % of the revenue.
+
 IMPORTANT: 
 - If you split to a LNURLp or LNaddress through the LNURLp extension make sure your receipients allow comments ! Split&Scrub add a comment >30 to your transaction - and if it is not allowed, the split/scrub will not take place. So set them to at least 100
 - Make sure the LNURLp / LNaddress of the receipient has its min-Sats very low (1 sat). If the wallet does not belong to you you can [check with a Decoder](https://lightningdecoder.com/), if that is the case already.

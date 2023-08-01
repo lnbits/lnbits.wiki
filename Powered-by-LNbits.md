@@ -44,7 +44,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Nutstash Wallet](https://wallet.nutstash.app/)
 - [Cashu.me Wallet](https://wallet.cashu.me)
 - [eNuts Wallet](https://github.com/cashubtc/eNuts)
-- [Minibits Wallet](https://github.com/minibits-cash/minibits_wallet)
+- [Minibits Wallet](https://github.com/minibits-cash/minibits_wallet) resp the [website](https://minibits.cash)
 
 
 ### Wordpress

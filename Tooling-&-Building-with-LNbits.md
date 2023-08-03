@@ -339,7 +339,7 @@ Lora and Mesh Networking also is a very interesting topic. Have a look at the fo
 * [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
 * [LoraCaster](https://github.com/valerio-vaccaro/LoraCaster) - Lora Caster github
 * [APRS](http://www.aprs.org/) - Automatic Packet Reporting System
-* [Article on mesh-netsh](ttps://bitcoinmagazine.com/technical/making-bitcoin-unstoppable-part-one-mesh-nets) - BitcoinMagazine
+* [Article on mesh-nets](https://bitcoinmagazine.com/technical/making-bitcoin-unstoppable-part-one-mesh-nets) - BitcoinMagazine
 * [Sharing PSBTs](https://github.com/brh28/btc-mesh) - BTC mesh
 * [Holepunch](https://holepunch.to/) - Javascript Code as an app without servers
 * [Arduino-Nostr library](https://github.com/lnbits/arduino-nostr) + [Meshtastic](https://meshtastic.org/)

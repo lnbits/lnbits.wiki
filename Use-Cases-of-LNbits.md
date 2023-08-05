@@ -27,6 +27,8 @@ There is a [beautiful student workbook](https://drive.google.com/file/d/1EPOIlq9
 
 The practical part could be the second part of your course. You can use the [Powered by LNbits section](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits) to get inspired and also have a look at the [Tooling & Building Section](https://github.com/lnbits/lnbits/wiki/Tooling-&-Building-with-LNbits).
 
+[Here is also a use case scenario guide](https://darthcoin.substack.com/p/lnbits-saas-a-solution-for-schools) using LNbits Saas (or local instance) for a school project.
+
 *** 
 
 ## Swap LN BTC to BTC

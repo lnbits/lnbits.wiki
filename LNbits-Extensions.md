@@ -122,7 +122,7 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 Important: All unvetted extensions are written by somebody from the LNbits community and not by official LNbits developers. 
 Please install with the needed care and awareness. 
 
-To install extensions from other repos you need to visit it and look for the manifest.json, open it on github and click on "Raw" which will show you the plain file. Copy the url and insert it into Manage-Server -> Server -> Extension Sources and click save. It will then be available to be installed within the extensions section either as a separate new one or within an existing one a new parallel version, depending on their type.
+To install extensions from other repos you need to visit it and look for the manifest.json, open it on github and click on "Raw" which will show you the plain file. Copy the url and insert it into Manage-Server -> Server -> Extension Sources and click save. It will then be available to be installed within the extensions section either as a separate new one or within an existing one as a new parallel version, depending on their type.
  
 Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experience smth suspicious.
 

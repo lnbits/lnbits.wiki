@@ -44,7 +44,7 @@ If you need ports or look for folders mentioned here that you cannot find please
 
 ### Funding sources
 
-LNbits is not a node management software but a LN only accounting system on top of a funding source.
+LNbits is not a node management software but a LN focused accounting system on top of a LND or CLN funding source.
 After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source go to your super-user-URL and select a funding source within "Manage Server" or edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source if you set adminUI=TRUE in the .env. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory by```ls -a```
 
 You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.

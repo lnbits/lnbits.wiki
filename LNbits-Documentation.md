@@ -28,7 +28,7 @@ For everyone new to this, you will also find a step-by-step guide for getting yo
 
 ### LNbits SaaS 
 
-When you´re not into the technical stuff and neither want to host your funding source nor your lnbits yourself there is a [LNbits as Software-as-a-service](https://lnbits.com/#) you can use. It is basically like LNbits in a cloud but you can define the funding source (e.g. your Node, a LNbits wallet, the LNtipbot, fakewallet etc) and environmnent variables yourself - which mostly is not the case on other cloud-solutions.
+When you´re not into the technical stuff and neither want to host your funding source nor your lnbits yourself there is a [LNbits SaaS version (Software-as-a-service)](https://lnbits.com/#) you can use. It is basically like LNbits in a cloud but you can define the funding source (e.g. your Node, a LNbits wallet, the LNtipbot, fakewallet etc) and environmnent variables yourself - which mostly is not the case on other cloud-solutions.
 
 
 If you need ports or look for folders mentioned here that you cannot find please visit the dedicated channel of your implementation

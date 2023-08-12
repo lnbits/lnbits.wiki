@@ -2,7 +2,7 @@
 
 LNbits is a powerful solution for merchants, due to the easy setup with a [SaaS-LNbits](https://lnbits.com) or your own installation and our various extensions, that can be used for many scenarios.
 If you run a webshop you might want to install the [LNbits Woocommerce Plugin](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/) now to also accept bitcoin via lightning. 
-You will need the SatsPay Server extension installed in the wallet you connect your webshop. If you would -next to bitcoin via lightning- also like to take onchain btc as a payment method, you have to also add the onchain extension.  
+You will need the SatsPay Server extension installed in the wallet you want to connect to your webshop. If you would -next to bitcoin via lightning- also like to take onchain btc as a payment method, you have to also add the onchain extension to define the btc wallet.  
 
 If you run a bar or cafe your waiters could be provided with the link to the TPOS Extension which will just let them take but not spend funds from this wallet.
 

@@ -129,5 +129,6 @@ Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experie
 - [Pegging](https://github.com/lnbits/pegging) - Pegged Assets (Standard Sats Team maintains this extension)
 - [Bookie](https://github.com/oren-z0/bookie) - Bets for sats
 - [BliksemBier](https://github.com/pieterjm/BliksemBier) - Extension and device firmware for touchscreen beertaps.
-- [DeviceTimer](https://github.com/pieterjm/DeviceTimer) - LNURLdevice extension for switches with configurable opening times.   
+- [DeviceTimer](https://github.com/pieterjm/DeviceTimer) - LNURLdevice extension for switches with configurable opening times.
+- [DFX Exchange](https://github.com/DFXswiss/lnbits-extensions/tree/main/dfxswiss)   
  

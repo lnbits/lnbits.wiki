@@ -25,7 +25,7 @@ If you have problems installing LNbits using [these instructions](https://github
 
 For everyone new to this, you will also find a step-by-step guide for getting your LNbits into Clearnet [here in a detailed guide](https://ereignishorizont.xyz/lnbits-server/en/) that [Axel](https://twitter.com/AxelHamburch) made or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits).
 
-If you would like to install LNbits dockerized on a VPS with LightningTipBot as a funding source using nginx there also is [this guide](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/).
+If you would like to install LNbits dockerized on a VPS with PostgreSQL and LightningTipBot as a funding source using nginx there also is [this guide](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/).
 
 ### LNbits SaaS 
 

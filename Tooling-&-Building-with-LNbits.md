@@ -135,8 +135,13 @@ https://github.com/lnbits/lnbits/assets/63317640/a05e7cc7-be30-4d2c-bd99-cd979c9
 
 
 ### The Bat-ATM 🦇
-Not ready yet, but [check this out](https://twitter.com/cutthepretence/status/1656982319067013123)
-Leigh has made this fun ATM and is working on it as you read this.
+
+[Check this out](https://github.com/cos-it-is/TheBAT)
+
+The wonderful [Leigh](https://twitter.com/cutthepretence) has made this fun ATM. You can [support the development here](https://geyser.fund/project/thebatlightningatm).
+
+![F3kXTUXW0AAtS1c](https://github.com/lnbits/lnbits/assets/63317640/aab46ac2-ed97-4661-a519-8560c4823a50)
+
 
 ## LNPoS Terminal
 

@@ -46,7 +46,7 @@ If you need ports or look for folders mentioned here that you cannot find please
 ### Funding sources
 
 LNbits is not a node management software but a LN focused accounting system on top of a LND or CLN funding source.
-After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source go to your super-user-URL and select a funding source within "Manage Server" or edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source if you set adminUI=TRUE in the .env. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory by```ls -a```
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source go to your super-user-URL and select a funding source within "Manage Server" or edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source if you set adminUI=TRUE in the .env. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory by ```ls -a```
 
 You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 
@@ -460,22 +460,22 @@ Please refer to [this very detailed guide about the backup & restore process](ht
 Sometimes you just want to start over from scratch. 
 To not need a full blockchain scan again, you can save The blockchains, chainstats and index folders to another hard drive, format your ssd, set up the new install, restore 24 seed or generate a new seed. First lets copy your folders to your local downloads folder. 
 
-''' 
+```
 scp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/blocks /path/to/local/Downloads
 scp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/chainstate /path/to/local/Downloads
 scp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/indexes /path/to/local/Downloads
-''' 
+``` 
 
 or if you have putty installed
 
-''' 
+``` 
 pscp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/blocks C:\Users\<YourUsername>\Downloads
 pscp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/chainstate C:\Users\<YourUsername>\Downloads
 pscp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/indexes C:\Users\<YourUsername>\Downloads
-''' 
+``` 
 
 so e.g. to copy the blockchain from a citadel node to this folder would translate to
-scp -r citadel@citadel:~/citadel/bitcoin/indexes /Users/yourusername/Downloads
+```scp -r citadel@citadel:~/citadel/bitcoin/indexes /Users/yourusername/Downloads```
 
 Please note that formatting a drive on which your operating system is running will result in the loss of all data. 
 Make sure you've backed up your important data before proceeding. This could also mean a backup of your LNbits database which you can do from the Manage-Server section with the "Backup Database" Button on the top. Copy this also to your local folder before you proceed formatting it within the new install process.
@@ -488,11 +488,11 @@ bitcoin/indexes
 
 You would then want to copy the 100% synced blockchain folders over to this place in the opposite direction as before.
 
-'''
+```
 scp -r /path/to/local/Downloads/blocks <username>@<raspberry_pi_ip>:/path/to/bitcoin/
 scp -r /path/to/local/Downloads/chainstate <username>@<raspberry_pi_ip>:/path/to/bitcoin/
 scp -r /path/to/local/Downloads/indexes <username>@<raspberry_pi_ip>:/path/to/bitcoin/
-'''
+```
 and accordingly for putty.
 Wait for this copy to finish and only then reboot your node. 
 After a short indexing period you should see it downloading just the missing blocks from the moment you saved it before on your old installation. 
@@ -502,7 +502,7 @@ The advanced mode would be to sync the blockchain to another ssd all the time au
 For tor nodes this has the potential to make things way faster if your node has local access to this peer.
 To automaticall sync you will need a tool like rsync
 
-'''
+```
 sudo apt-get install rsync
 #!/bin/bash
 rsync -av --delete /path/to/source/bitcoin/blocks /path/to/destination/bitcoin/
@@ -512,21 +512,21 @@ rsync -av --delete /path/to/source/bitcoin/indexes /path/to/destination/bitcoin/
 Replace /path/to/source with the path where your blockchain folders are located (e.g., /home/username) and /path/to/destination with the path of the destination directory where you want to sync the blockchain folders.
 Then make the script executable
 
-'''
+```
 chmod +x sync_bitcoin.sh
-'''
+```
 
 To automate and set the frequency you now want to open the crontab, where recurring jobs are stored
 
-'''
+```
 crontab -e
-'''
+```
 
 Add a line to schedule the script. For example, to run the script every day at midnight
 
-'''
+```
 0 0 * * * /path/to/sync_bitcoin.sh
-'''
+```
 
 This small script will sync the blocks, chainstate, and indexes folders from the source directory to your destination directory, automatically keeping them in sync.
 

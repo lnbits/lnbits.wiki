@@ -482,9 +482,9 @@ Make sure you've backed up your important data before proceeding. This could als
 
 After you have done this let your new node sync a little bit. 
 Then stop it and delete these 3 folders 
-bitcoin/blocks
-bitcoin/chainstate
-bitcoin/indexes
+* bitcoin/blocks
+* bitcoin/chainstate
+* bitcoin/indexes
 
 You would then want to copy the 100% synced blockchain folders over to this place in the opposite direction as before.
 

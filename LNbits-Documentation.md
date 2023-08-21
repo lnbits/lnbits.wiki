@@ -447,11 +447,10 @@ Example:
 
 </details>
 
+
 <details><summary>Backup and restore of the database</summary>
 
 Please refer to [this very detailed guide about the backup & restore process](https://ereignishorizont.xyz/lnbits-server/en/#94_LNbits_-_Databases_Backup_Restore)
-
-</details>
 
 </details>
 
@@ -468,7 +467,7 @@ scp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/indexes /path/to/local/Down
 
 or if you have putty installed
 
-``` 
+```
 pscp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/blocks C:\Users\<YourUsername>\Downloads
 pscp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/chainstate C:\Users\<YourUsername>\Downloads
 pscp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/indexes C:\Users\<YourUsername>\Downloads
@@ -488,11 +487,13 @@ Then stop it and delete these 3 folders
 
 You would then want to copy the 100% synced blockchain folders over to this place in the opposite direction as before.
 
+
 ```
 scp -r /path/to/local/Downloads/blocks <username>@<raspberry_pi_ip>:/path/to/bitcoin/
 scp -r /path/to/local/Downloads/chainstate <username>@<raspberry_pi_ip>:/path/to/bitcoin/
 scp -r /path/to/local/Downloads/indexes <username>@<raspberry_pi_ip>:/path/to/bitcoin/
 ```
+
 and accordingly for putty.
 Wait for this copy to finish and only then reboot your node. 
 After a short indexing period you should see it downloading just the missing blocks from the moment you saved it before on your old installation. 
@@ -508,6 +509,8 @@ sudo apt-get install rsync
 rsync -av --delete /path/to/source/bitcoin/blocks /path/to/destination/bitcoin/
 rsync -av --delete /path/to/source/bitcoin/chainstate /path/to/destination/bitcoin/
 rsync -av --delete /path/to/source/bitcoin/indexes /path/to/destination/bitcoin/
+```
+
 
 Replace /path/to/source with the path where your blockchain folders are located (e.g., /home/username) and /path/to/destination with the path of the destination directory where you want to sync the blockchain folders.
 Then make the script executable
@@ -529,6 +532,7 @@ Add a line to schedule the script. For example, to run the script every day at m
 ```
 
 This small script will sync the blocks, chainstate, and indexes folders from the source directory to your destination directory, automatically keeping them in sync.
+
 
 </details>
 

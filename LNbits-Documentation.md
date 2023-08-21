@@ -457,7 +457,7 @@ Please refer to [this very detailed guide about the backup & restore process](ht
 <details><summary>Backup and restore of blockchain data</summary>
 
 Sometimes you just want to start over from scratch. 
-To not need a full blockchain scan again, you can save The blockchains, chainstats and index folders to another hard drive, format your ssd, set up the new install, restore 24 seed or generate a new seed. First lets copy your folders to your local downloads folder. 
+To not need a full blockchain scan again, you can save the blockchain, chainstats and index folders to another hard drive, format your ssd, set up the new install, restore 24 seed or generate a new seed. First lets copy your folders to your local downloads folder. 
 
 ```
 scp -r <username>@<raspberry_pi_ip>:/path/to/bitcoin/blocks /path/to/local/Downloads

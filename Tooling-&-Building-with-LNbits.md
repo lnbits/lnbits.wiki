@@ -238,6 +238,11 @@ A few links where you can buy such
 
 These do not use LNbits but the same hardware that we use and are incredibly interesting. If you wonder, if you can use another esp-type please check this [comparison table of different esps](https://gist.github.com/sekcompsci/2bf39e715d5fe47579fa184fa819f421)
 
+### A watch - but cooler
+An open source watch based on an esp32 sounds fun to you?
+There is an [open sourced version called watchy](https://watchy.sqfmi.com/) you can also buy readymade. It also has an open source [SDK Kits](https://github.com/LeeHolmes/watchysim) to develop own watch faces.
+You can find another watch [here](https://github.com/dmcarrington/bitwatch) that actually is a stealth hardware wallet.
+
 ### Bolty 
 
 A Boltcard Provisioning Device!

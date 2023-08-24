@@ -11,6 +11,7 @@ Before you install LNbits make sure to have read and understood the following ge
 * [Generate your first wallet on LNbits](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack post
 * [Private Banks on the Lightning Network](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack post
 * [Run custodian wallets for your friends & family](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack post
+* [Run a watchtower](https://docs.lightning.engineering/lightning-network-tools/lnd/watchtower) | Very important! 
 
 LNbits works based on the LNURL protocol which means that requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits up to clearnet (https). 
 

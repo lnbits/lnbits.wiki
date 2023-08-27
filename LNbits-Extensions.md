@@ -130,5 +130,5 @@ Please report to the [LNbits Telegram Group](https://t.me/lnbits) if you experie
 - [Bookie](https://github.com/oren-z0/bookie) - Bets for sats
 - [BliksemBier](https://github.com/pieterjm/BliksemBier) - Extension and device firmware for touchscreen beertaps.
 - [DeviceTimer](https://github.com/pieterjm/DeviceTimer) - LNURLdevice extension for switches with configurable opening times.
-- [DFX Exchange](https://github.com/DFXswiss/lnbits-extensions/tree/main/dfxswiss)   
+- [DFX Exchange](https://github.com/DFXswiss/lnbits-extensions/tree/main/dfxswiss) - Swap Fiat to LN vice versa (custodian service)
  

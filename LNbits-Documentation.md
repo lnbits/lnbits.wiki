@@ -24,7 +24,7 @@ You can choose between the most common package managers like `poetry` and `nix`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load.
 If you have problems installing LNbits using [these instructions](https://github.com/lnbits/lnbits/blob/main/docs/guide/installation.md) that belong to the LNbits installation.
 
-For everyone new to this, you will also find a step-by-step guide for getting your LNbits into Clearnet [here in a detailed guide](https://ereignishorizont.xyz/lnbits-server/en/) from [Axel](https://twitter.com/AxelHamburch) or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits) or [this one from Leo](https://www.nodeacademy.org/lnbits) guide if you want to use cloudflare.
+For everyone new to this, you will also find a step-by-step guide for getting your LNbits into Clearnet [here in a detailed guide](https://ereignishorizont.xyz/lnbits-server/en/) from [Axel](https://twitter.com/AxelHamburch) or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits) or [this one from Leo](https://www.nodeacademy.org/lnbits) if you want to use cloudflare.
 
 If you would like to install LNbits dockerized on a VPS with PostgreSQL and LightningTipBot as a funding source using nginx there also is [this guide](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/).
 

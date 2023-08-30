@@ -22,11 +22,12 @@ LNbits works based on the LNURL protocol which means that requests are valid in 
 
 You can choose between the most common package managers like `poetry` and `nix`.
 By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load.
-If you have problems installing LNbits using [these instructions](https://github.com/lnbits/lnbits/blob/main/docs/guide/installation.md) that belong to the LNbits installation.
 
-For everyone new to this, you will also find a step-by-step guide for getting your LNbits into Clearnet [here in a detailed guide](https://ereignishorizont.xyz/lnbits-server/en/) from [Axel](https://twitter.com/AxelHamburch) or the one from [Hannes](https://github.com/trezorHannes/) on [how to set up LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits) or [this one from Leo](https://www.nodeacademy.org/lnbits) if you want to use cloudflare.
+Basic [installation guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/installation.md).
 
-If you would like to install LNbits dockerized on a VPS with PostgreSQL and LightningTipBot as a funding source using nginx there also is [this guide](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/).
+For everyone new to this, you will find more detailed step-by-step guides for getting your LNbits into Clearnet [here](https://ereignishorizont.xyz/lnbits-server/en/) from [Axel](https://twitter.com/AxelHamburch) or in the one from [Hannes](https://github.com/trezorHannes/) specifically about setting up  [LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits) or [this one from Leo](https://www.nodeacademy.org/lnbits) if you want to use cloudflare.
+
+You can also find a video on the [dockerised Setup on a VPS with PostgreSQ, LightningTipBot as a funding source using nginx](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/).
 
 ### LNbits SaaS 
 

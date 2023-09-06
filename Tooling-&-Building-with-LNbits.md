@@ -383,7 +383,9 @@ Code
 
 Libraries
 
-* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard (from the Bolty, pls see the chapter for the Bolty for hints on how to use it because it is otherwise hard to install, the esp32 and NTAG424/Boltcard are no good friends. 
+* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/bitcoin-ring/Adafruit-PN532-NTAG424) - esp32 NFC library for NTAG424 aka Boltcard (also used in the Bolty, pls see the chapter for the Bolty for hints on how to use it because it is otherwise hard to install) 
+* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/pieterjm/Adafruit-PN532-NTAG424) - by Hero
+* [Arduino Library for the esp32 & NFC Module PN532](https://github.com/MichaelAntonFischer/NDEF) - by MichaelAntonFischer
 * [Arduino Nostr library](https://github.com/lnbits/arduino-nostr) - interact with Nostr relays with an Arduino microcontroller, also see 👇🏼
 * [Nostrmesh](https://github.com/lnbits/nostrmesh) - Ben started a Nostr+Meshtastic merge library for Nostr
 

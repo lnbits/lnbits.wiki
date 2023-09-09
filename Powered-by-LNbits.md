@@ -71,7 +71,6 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Plebtab Beertap Solutions](https://twitter.com/BitcoinNewsCom/status/1650205236961615873) - Adapter for 5l netal keks
 - [LNFeed.me](https://lnfeed.me/) - Candy dispenser in online mode
 - [Tanglesheep](https://www.tanglesheep.com/) - Feeding sheep via LN
-- [Feeding Birds](https://www.youtube.com/live/a-6y4feM4mM) - Rooftop installation
 - [Memebox](https://youtube.com/shorts/WnGgTNs6b8E?feature=share4) - vocal memes and light on payments 
 - [Satoffee](https://danielpcostas.dev/satoffee-lightning-coffee/) - Coffee for sats
 - [Nespresso for Sats](https://twitter.com/danielpcostas/status/1689345718593445889) - Coffee for sats

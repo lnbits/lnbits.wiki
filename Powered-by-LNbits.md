@@ -31,6 +31,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [BTC Map](https://btcmap.org/) - Places where you can spend bitcoin, open street map
 - [Coinpages Map](coinpages.io/) - Places where you can spend bitcoin, website
 - [Bar & Catering](https://twitter.com/friecast/status/1633948169879863296?t=5N3Hm1WFhJnrtZ18k2DQtw&s=19) -  Bringing Bitcoin to a whole football stadion
+- [Professional textile clensing](https://twitter.com/BitcoinBridge21/status/1671428073240010752?t=HgevZXtZX-hA3prLzevj9g&s=35) - Cleaning for Lighting
 
 ### Lightning Bots
 - [LightningTipBot](https://github.com/LightningTipBot/LightningTipBot) - A tip bot and Lightning wallet on Telegram
@@ -109,7 +110,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [BoltCards @ CoinCorner](https://www.coincorner.com/BuyTheBoltCard) - Large selection of NTAG424 Bolt cards
 - [BoltCards @ LaserEyes](https://lasereyes.cards/buy-now) - Large selection of NTAG424 Bolt cards
 - [Stickers for BoltCards @ ShopNFC](https://www.shopnfc.com/en/search?controller=search&s=ntag+424#/dfclassic/query=ntag%20424&filter%5Bcategories%5D%5B0%5D=NTAG%20DNA&session_id=a95e10ebbbb0fd81c30159b920abc431&query_name=match_and) - NFC Stickers NTAG424 for BoltCards
-- [Professional textile clensing](https://twitter.com/BitcoinBridge21/status/1671428073240010752?t=HgevZXtZX-hA3prLzevj9g&s=35) - Cleaning for Lighting
+
 ### Nostr Signing Device
 - [German Video](https://www.youtube.com/watch?v=pt31XJQuGIE&feature=youtu.be) - LNbits Nostr Signing Device. See more in Tooling Section
 

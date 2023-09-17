@@ -339,6 +339,7 @@ Lora and Mesh Networking also is a very interesting topic. Have a look at the fo
 * [Video about btc and ham radio](https://www.youtube.com/watch?v=cFhHD64w2wM) - from 2019 but a very good introduction
 * [Introduction to LoRa](https://youtube.com/watch?v=loHFSRbiaGM&feature=share) - Bandwith and Transmission
 * [Range experiments](https://www.youtube.com/watch?v=yCLb2eItDyE) - Transmission up to 10km
+* [Setting up meshtastic](https://www.youtube.com/watch?v=EAQI2ZSmxPU) - How to make it work
 * [Reticulum](https://github.com/markqvist/Reticulum) - FOSS Hardware and Software Solution on esp
 * [LoraCaster](https://github.com/valerio-vaccaro/LoraCaster) - Lora Caster github
 * [APRS](http://www.aprs.org/) - Automatic Packet Reporting System

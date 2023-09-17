@@ -655,7 +655,7 @@ To quit sqlite3 put in
 
 <details><summary>LNURL for a lightning-address vice versa</summary>
 
-Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com)
+Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com). It should state HTTPS NOT HTTP. 
 
 </details>
 

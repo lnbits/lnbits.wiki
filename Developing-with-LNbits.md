@@ -12,7 +12,10 @@ If you need help you can contact the LNbits dev team via the LNbits [Telegram gr
 
 ## Testing
 
-This project has unit tests that help prevent regressions. Before you can run the tests, you must install a few dependencies:
+For testing webhooks[this page](https://webhook.site/) is really handy.
+
+For general development the LNbits project offers unit tests, that help prevent regressions. 
+Before you can run the tests, you have to install a few dependencies:
 
 ```
 bash

@@ -35,6 +35,7 @@ You can also find a [serial terminal here to check your connection](https://www.
 * Always use lowercase ```lnurl239xx``` instead of ```LNURLl239xx```
 * Adding ```lightning:```lnurl1234xyz will create a QR that requests to open the users wallet for this invoice on scan (last installed lightning app on iOS, setting in Android)
 * If you are [flashing an esp32 via web will only work with these browsers](https://caniuse.com/web-serial) (TL:DR Chrome, Edge & Opera).
+* Please note this [PIN-OUT reference](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/) for the esp 
 * When you use FOSSoftware or FOSGuides pls always link the author. Everyone loves to watch their baby grow and it also initiates a building chain that is quite awesome to watch :)
 
 

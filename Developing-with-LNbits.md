@@ -1,6 +1,6 @@
 General help on the LNURL-specification and a list of [services, libraries and development tools can be found here](https://github.com/fiatjaf/lnurl-rfc#services) in a repo of fiatjaf. 
 
-The [Open Swagger API docs page](https://legend.lnbits.com/docs) shows how LNbits adresses these as well as [these hints on using it](https://github.com/lnbits/lnbits/blob/main/docs/guide/fastapi_transition.md) and also these [readymade function examples](https://github.com/jimasuen/lnbits-api-library-php/blob/main/lnbits-api-library.php) from Judy.
+The [Open Swagger API docs page](https://legend.lnbits.com/docs) shows how LNbits adresses these as well as [these hints on using it](https://github.com/lnbits/lnbits/blob/main/docs/guide/fastapi_transition.md) and also these [readymade function examples](https://github.com/jimasuen/lnbits-lightning-lnurl) from Judy.
 
 As a funding source for tests you can use the void (fake) wallet. 
 

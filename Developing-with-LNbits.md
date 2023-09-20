@@ -5,6 +5,7 @@ The [Open Swagger API docs page](https://legend.lnbits.com/docs) shows how LNbit
 As a start, here´s an example how to crawl with a python script for all comments that have been received to payments, 
 that [Hannes](https://github.com/trezorHannes/) made
 
+
 ```
 import requests
 import json
@@ -24,6 +25,8 @@ for x in content:
     if ("tag" in x["extra"]) and (x["extra"]["tag"] == "lnurlp"):
     print("Payment with comment: %s and amount: %s msats" % (x["extra"]["comment"][0], x["amount"]))
 ```
+
+You can also find a [webhook-library / examples here](https://github.com/blakejakopovic/lightning_rs_webhook/tree/master/examples/lnbits) which are similar to the api-calls.
 
 
 
@@ -155,7 +158,6 @@ initWs: async function () {
 },
 ```
 
-You can also find a [webhook-library / examples here](https://github.com/blakejakopovic/lightning_rs_webhook/tree/master/examples/lnbits)
 
     register_killswitch() and unregister_killswitch(): These functions are responsible for starting and stopping a background task called killswitch_task(). The task periodically checks the LNbits status manifest for a killswitch signal and switches to the VoidWallet if the killswitch is triggered.
 

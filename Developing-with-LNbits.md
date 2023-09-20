@@ -22,7 +22,7 @@ headers["X-Api-Key"] = LNBITS_APIKEY
 content = json.loads(requests.get(url, headers=headers).content)
 for x in content:
     if ("tag" in x["extra"]) and (x["extra"]["tag"] == "lnurlp"):
-        print(x["memo"])
+    print("Payment with comment: %s and amount: %s msats" % (x["extra"]["comment"][0], x["amount"]))
 ```
 
 

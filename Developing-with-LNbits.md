@@ -1,8 +1,6 @@
-General help on the LNURL-specification and a list of [services, libraries and development tools can be found here](https://github.com/fiatjaf/lnurl-rfc#services) in a repo of fiatjaf. 
+General help on the LNURL-specification and a list of services, libraries and development tools [can be found here](https://github.com/fiatjaf/lnurl-rfc#services) in a repo of fiatjaf. 
 
 The [Open Swagger API docs page](https://legend.lnbits.com/docs) shows how LNbits adresses these as well as [these hints on using it](https://github.com/lnbits/lnbits/blob/main/docs/guide/fastapi_transition.md) and also these [readymade function examples](https://github.com/jimasuen/lnbits-lightning-lnurl) from Judy.
-
-As an example here is a call to get all comments within certain payments
 
 As a start, here´s an example how to crawl with a python script for all comments that have been received to payments, 
 that [Hannes](https://github.com/trezorHannes/) made

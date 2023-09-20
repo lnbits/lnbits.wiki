@@ -23,7 +23,6 @@ content = json.loads(requests.get(url, headers=headers).content)
 for x in content:
     if ("tag" in x["extra"]) and (x["extra"]["tag"] == "lnurlp"):
         print(x["memo"])
-
 ```
 
 

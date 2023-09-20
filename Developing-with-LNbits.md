@@ -2,6 +2,34 @@ General help on the LNURL-specification and a list of [services, libraries and d
 
 The [Open Swagger API docs page](https://legend.lnbits.com/docs) shows how LNbits adresses these as well as [these hints on using it](https://github.com/lnbits/lnbits/blob/main/docs/guide/fastapi_transition.md) and also these [readymade function examples](https://github.com/jimasuen/lnbits-lightning-lnurl) from Judy.
 
+As an example here is a call to get all comments within certain payments
+
+As a start, here´s an example how to crawl with a python script for all comments that have been received to payments, 
+that [Hannes](https://github.com/trezorHannes/) made
+
+```
+import requests
+import json
+from requests.structures import CaseInsensitiveDict
+
+# API Call
+LNBITS_URL = "https://legend.lnbits.com"
+LNBITS_APIKEY = "cd6c5702242e42de818055f5c9602556"
+
+url = LNBITS_URL + "/api/v1/payments/"
+headers = CaseInsensitiveDict()
+headers["Content-Type"] = "application/json"
+headers["X-Api-Key"] = LNBITS_APIKEY    
+
+content = json.loads(requests.get(url, headers=headers).content)
+for x in content:
+    if ("tag" in x["extra"]) and (x["extra"]["tag"] == "lnurlp"):
+        print(x["memo"])
+
+```
+
+
+
 As a funding source for tests you can use the void (fake) wallet. 
 
 ![proxy-image](https://user-images.githubusercontent.com/63317640/230721765-4a738783-e241-4f1b-9104-02f2bd0222f3.jpg)

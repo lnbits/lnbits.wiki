@@ -105,6 +105,7 @@ To generate keys resp. a lnk to write to your card you will need
 * opened on Android in chrome browser
 * the [boltcard extension](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions) installed for your LNbits wallet
 * [Boltcard NFC Card Creator App](https://github.com/boltcard/bolt-nfc-android-app) from the [Apple-](https://apps.apple.com/us/app/boltcard-nfc-programmer/id6450968873) or [Play-Store](https://play.google.com/store/search?q=bolt+card+nfc+card+creator&c=apps) to write your keys to the tags once they were generated on LNbits
+* [Virtual Boltcard](https://github.com/bitcoin-ring/VirtualBoltcardApp) - a Boltcard in your phone wallet
 
 Note that not [all wallets, that support NFC](https://darthcoin.substack.com/p/lightning-wallets-comparison?s=r) are also [wallets that support boltcard NFC](https://www.boltcard.org/).
 

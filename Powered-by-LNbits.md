@@ -124,9 +124,10 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Bakery](https://twitter.com/lila82bw/status/1622443014642696192), Germany
 
 ### NOSTR Markets
-To consult / shop from these NOSTR stalls, you could open your own LNbits instance (even a local instance) or use the [LNbits demo page](https://legend.lnbits.com/nostrmarket/market) and add the merchant pubkey into the market menu listing.
-- PlebTag NFC cards & tags: pubkey - 9a83779e75080556c656d4d418d02a4d7edbe288a2f9e6dd2b48799ec935184c
-- Junk Wax Bombs Collectibles: pubkey - 27c3d086c54a1862d38bf4f0ffb7c4f1be21a037b8ce3a964b8ed34bb340914f
 
+Nostr Market is FOSS. Merchants can be imported or generated in your [NostrMarket LNbits extension](https://github.com/lnbits/nostrmarket)
 
-
+Nostr Market clients:
+- https://market.nostr.com/#/ (official)
+- https://legend.lnbits.com/nostrmarket/market#/ (same UI hosted by LNbits, it works the same if you have your own LNbits instance)
+- https://github.com/lnbits/nostr-market-app is the GitHub repository of the app

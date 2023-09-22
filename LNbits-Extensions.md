@@ -92,8 +92,7 @@ LNbits works based on the Lightning Network and is a big driver of the LNURL pro
 - [LNtickets](https://github.com/lnbits/lnticket) - Pay-per-word tickets
 - [LNURLDevice](https://github.com/lnbits/lnurldevice) - For offline LNURL devices
 - [LNURLp](https://github.com/lnbits/lnurlp) - Fixed Links to pay to static LN payment QR codes, etc)
-- [Marketplace](https://github.com/lnbits/market) - Build your own shop stall on a virtual marketplace with LNbits
-- [NOSTR Market](https://github.com/lnbits/nostrmarket) - Build your own merchant shop stall on a virtual NOSTR marketplace with LNbits
+- [NOSTR Market](https://github.com/lnbits/nostrmarket) - Build your own merchant shop stall on a virtual NOSTR marketplace with LNbits. List of clients can be found [here](https://github.com/lnbits/lnbits/wiki/Powered-by-LNbits#nostr-markets).
 - [NOSTR Client](https://github.com/lnbits/nostrclient) - an always-on extension that can open multiple connections to nostr relays and act as a multiplexer for other clients (required for NOSTR Market)
 - [NOSTR-NIP5](https://github.com/lnbits/nostrnip5) - Allows users to sell NIP-05 verification to other nostr users on a domain they control.
 - [NOSTR-RELAY](https://github.com/lnbits/nostr-relay-extension) - NOT READY YET - set up a free or paid Nostr Relay on LNbits

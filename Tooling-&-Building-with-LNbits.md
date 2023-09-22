@@ -222,6 +222,7 @@ NOTE: Make sure to read the important section ☝️ at the beginning of this pa
 ## Vending machine 
 
 This code works similar to the LNpos (offline). Note that the [setup-video for the vending machine](https://www.youtube.com/watch?v=Fg0UuuzsYXc&t=762s) misses the new way of installing it via the new LNURL device extension. The [vending machine project code resides on github](https://github.com/arcbtc/LNURLVend).
+A more up-to-date version would be [this one from Axel](https://ereignishorizont.xyz/offlinelnswitch/en/).
 
 <img width="750" alt="Bildschirm­foto 2023-02-16 um 15 38 00" src="https://user-images.githubusercontent.com/63317640/219394902-49e56280-4bb8-487b-a110-595fad102d83.png">
 
@@ -230,6 +231,7 @@ A few links where you can buy such
 - https://www.alibaba.com/product-detail/Mini-Hotel-Vending-Machine-Vending-Dispenser_10000001920125.html?fromMSite=true
 - https://www.alibaba.com/product-detail/QR-code-wall-mounted-vending-machine_1600449178118.html?fromMSite=true
 - https://www.alibaba.com/product-detail/24-Hours-Service-Smart-No-Cash_1600260275661.html?fromMSite=true
+
 
 
 ***

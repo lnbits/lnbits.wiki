@@ -293,7 +293,7 @@ NOTES:
 
 <img width="443" alt="Bildschirm­foto 2023-05-06 um 00 27 49" src="https://user-images.githubusercontent.com/63317640/236578723-8684b0e9-df94-426a-aa52-693917a91b1a.png">
 
-[Be creative with the casing](https://twitter.com/BitMaker_/status/1652685642768302080) :) 
+Be creative with the casing and check [this](https://twitter.com/BitMaker_/status/1652685642768302080) or [that one](https://twitter.com/Silexperience/status/1704955176002494694) for inspiration :) There also are some cases ready for print on [Thingiverse](https://www.thingiverse.com/search?q=nerdminer&page=1&type=things&sort=relevant).
 
 Expect to find a block within 1 Trillion Years !
 

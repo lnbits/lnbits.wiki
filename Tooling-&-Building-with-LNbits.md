@@ -193,7 +193,7 @@ If you set up a boltcard for this do not, we repeat, do NOT delete your card/.js
 
 ![Bildschirmfoto 2023-07-30 um 19 55 59](https://github.com/lnbits/lnbits/assets/63317640/2e73150f-d919-41f3-a30b-e0a3ec541fc8)
 
-The [Lightning Piggy](https://github.com/LightningPiggy/) helps your kid saving. 
+The [Lightning Piggy](https://github.com/LightningPiggy/lightning-piggy) helps your kid saving. 
 It comes with an own [webinstaller](https://www.lightningpiggy.com/build/) that just works on the browsers that are mentioned in the important section.
 
 

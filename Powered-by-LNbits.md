@@ -75,6 +75,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [Memebox](https://youtube.com/shorts/WnGgTNs6b8E?feature=share4) - vocal memes and light on payments 
 - [Satoffee](https://danielpcostas.dev/satoffee-lightning-coffee/) - Coffee for sats
 - [Nespresso for Sats](https://twitter.com/danielpcostas/status/1689345718593445889) - Coffee for sats
+- [Offline Switch](https://github.com/AxelHamburch/offlineLNSwitch) - offline payment functionality of bitcoinVend or LNPoS
 
 #### Cocktailtap 🍸
 - [Cocktailtap](https://github.com/bitcointurm/Satoshi24) - [talentpierre](https://t.me/talentpierre) built this for [Bitcoin im Turm](https://bitcoin-turm.de/)

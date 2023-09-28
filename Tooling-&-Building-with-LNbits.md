@@ -218,6 +218,7 @@ If you want to build a beertap see different sort of codes in 👇 Resources.
 
 NOTE: Make sure to read the important section ☝️ at the beginning of this page. 
 
+If you need an offline-version standing in the wild, see the next chapter.
     
 ## Vending machine 
 

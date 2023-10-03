@@ -538,6 +538,14 @@ This small script will sync the blocks, chainstate, and indexes folders from the
 
 </details>
 
+<details><summary>Connect LNbits via GnuCash to LN-FinTS</summary>
+
+[This tutorial](https://medium.com/@martin.berger/a-tutorial-to-connect-gnucash-to-ln-fints-of-your-bitcoin-lightning-node-50ee803e9101) explains how to configure and connect [GnuCash](https://www.gnucash.org/index.phtml?lang=en_US) (Version: 3.8 or Version 4.8) to the [LN-FinTS](https://github.com/drmartinberger/FueliFinTS/) Server of your Bitcoin Lightning node. It assumes that you already have successfully installed LN-FinTS to your Bitcoin Lightning node and that LNbits is used.
+
+Especially, this open source accounting software supports to import financial transactions and account balances via the German [FinTS/HBCI protocol](https://www.hbci-zka.de/) — FinTS stands for Financial Transaction Services, HBCI stands for Homebanking Computer Interface. The FinTS in version 3.0 protocols is used since many years by individuals and small businesses to connect accounting software to authorized German bank accounts in order to import account balances and account transactions.
+
+</details>
+
 ***
 
 ## Troubleshooting

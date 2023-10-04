@@ -66,9 +66,7 @@ Build your own lightning powered arcade console games machine using the LNbits [
 
 ## zap-lamp
 
-Get a visual Zap! when someone zaps your or anyone on Nostr.
-
-<img width="299" alt="Bildschirm­foto 2023-03-17 um 21 20 04" src="https://github.com/lnbits/nostr-zap-lamp/raw/main/img/lamp.jpg">
+Get a visual Zap when someone zaps you.
 
 * Show a signal when a zap is sent to one or all nostr npubs
 * Background brightness control

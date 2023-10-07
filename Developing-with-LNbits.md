@@ -27,6 +27,8 @@ for x in content:
     print("Payment with comment: %s and amount: %s msats" % (x["extra"]["comment"][0], x["amount"]))
 ```
 
+Bitkarrot made [a pylib with examples](https://github.com/lightningames/pylnbits/tree/main) for the most common api reuests.
+
 You can also find a [webhook-library / examples here](https://github.com/blakejakopovic/lightning_rs_webhook/tree/master/examples/lnbits) which are similar to the api-calls.
 
 

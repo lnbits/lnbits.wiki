@@ -1,37 +1,37 @@
 ## Some Basics
 
-Before you install CambodiaCryptowallet make sure to have read and understood the following general guides about what CambodiaCryptowallet is and which possibilities it unleashes for you.
+Before you install LNbits make sure to have read and understood the following general guides about what LNbits is and which possibilities it unleashes for you.
 
-* [CBDW Guide](https://docs.lightning.engineering/) | Installing CBDW
-* [CBDW Config Example](https://github.com/lightningnetwork/lnd/blob/master/sample-lnd.conf) | CBDW Settings
-* [CCBDW Guide](https://docs.corelightning.org/docs/installation) | Installing CBDW
-* [CBDWUDs](https://github.com/lnurl/luds) | CBDWURL Spec
+* [LND Guide](https://docs.lightning.engineering/) | Installing LND
+* [LND Config Example](https://github.com/lightningnetwork/lnd/blob/master/sample-lnd.conf) | LND Settings
+* [CLN Guide](https://docs.corelightning.org/docs/installation) | Installing CLN
+* [LUDs](https://github.com/lnurl/luds) | LNURL Spec
 * [NIPs](https://github.com/nostr-protocol/nips) | Nostr Spec
-* [ToDos for your safety with Cambodia Crypto Wallet](https://youtu.be/i5FQf96e6zg) | Youtube Video
-* [Generate your first wallet on CambodiaCryptowallet](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack
-* [Private Banks on CCBDW](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack
+* [ToDos for your safety with LNbits](https://youtu.be/i5FQf96e6zg) | Youtube Video
+* [Generate your first wallet on LNbits](https://kuroba.substack.com/p/how-to-receive-bitcoin-lightning) | Substack
+* [Private Banks on LN](https://darthcoin.substack.com/p/bitcoin-private-banks-over-lightning) | Substack
 * [Run custodian wallets for your friends & family](https://darthcoin.substack.com/p/the-bank-of-lnbits) | Substack
 * [Run a watchtower](https://docs.lightning.engineering/lightning-network-tools/lnd/watchtower) | Very important! 
 
-CambodiaCryptowallet works based on the CBDWURL protocol which means that requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer CambodiaCryptowalletits services like CBDWURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open CambodiaCryptowallet up to clearnet (https). 
+LNbits works based on the LNURL protocol which means that requests are valid in two forms: either as https:// clearnet link (no self-signed certificates allowed) or as http:// v2/v3 onion link. To offer LNbits services like LNURLp/w QR codes or NFC Cards, that can be used in the wild, you will need to open LNbits up to clearnet (https). 
 
 ***
 
 
-## Install CambodiaCryptowallet
+## Install LNbits
 
 You can choose between the most common package managers like `poetry` and `nix`.
-By default, CambodiaCryptowallet will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load.
+By default, LNbits will use SQLite as its database. You can also use PostgreSQL which is recommended for applications with a high load.
 
-Basic [installation guide](https://github.com/cambodiacryptowallet/lnbits/blob/main/docs/guide/installation.md).
+Basic [installation guide](https://github.com/lnbits/lnbits/blob/main/docs/guide/installation.md).
 
-For everyone new to this, you will find more detailed step-by-step guides for getting your CambodiaCryptowallet into Clearnet [here](https://ereignishorizont.xyz/lnbits-server/en/) from [Axel](https://twitter.com/AxelHamburch) or in the one from [Hannes](https://github.com/trezorHannes/) specifically about setting up  [CambodiaCryptowallet on a VPS](https://github.com/TrezorHannes/vps-lnbits) or [this one from Leo](https://www.nodeacademy.org/lnbits) if you want to use cloudflare.
+For everyone new to this, you will find more detailed step-by-step guides for getting your LNbits into Clearnet [here](https://ereignishorizont.xyz/lnbits-server/en/) from [Axel](https://twitter.com/AxelHamburch) or in the one from [Hannes](https://github.com/trezorHannes/) specifically about setting up  [LNbits on a VPS](https://github.com/TrezorHannes/vps-lnbits) or [this one from Leo](https://www.nodeacademy.org/lnbits) if you want to use cloudflare.
 
 You can also find a video on the [dockerised Setup on a VPS with PostgreSQ, LightningTipBot as a funding source using nginx](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/).
 
-### CambodiaCryptowallet SaaS 
+### LNbits SaaS 
 
-When you´re not into the technical stuff and neither want to host your funding source nor your cambodiacryptowallet yourself there is a [CambodiaCryptowallet SaaS version (Software-as-a-service)](https://lnbits.com/#) you can use. It is basically like CambodiaCryptowallet in a cloud but you can define the funding source (e.g. your Node, a CambodiaCryptowallet wallet, the CBDWtipbot, truetestwallet etc) and environmnent variables yourself - which mostly is not the case on other cloud-solutions.
+When you´re not into the technical stuff and neither want to host your funding source nor your lnbits yourself there is a [LNbits SaaS version (Software-as-a-service)](https://lnbits.com/#) you can use. It is basically like LNbits in a cloud but you can define the funding source (e.g. your Node, a LNbits wallet, the LNtipbot, fakewallet etc) and environmnent variables yourself - which mostly is not the case on other cloud-solutions.
 
 
 If you need ports or look for folders mentioned here that you cannot find please visit the dedicated channel of your implementation
@@ -47,16 +47,16 @@ If you need ports or look for folders mentioned here that you cannot find please
 
 ### Funding sources
 
-CambodiaCryptowallet is not a node management software but a CBDW focused accounting system on top of a CBDWD or CCBDW funding source.
-After the first installation you can visit your CambodiaCryptowallet at http://localhost:5000/. To modify the funding source go to your super-user-URL and select a funding source within "Manage Server" or edit the `.env` file by modifying `CAMBODIACRYPTOWALLET_BACKEND_WALLET_CLASS` to your needed source if you set adminUI=TRUE in the .env. You will find the .env file within your cambodiacryptowallet/ or lnbits/apps/data folder by extending the command to list files in your directory by ```ls -a```
+LNbits is not a node management software but a LN focused accounting system on top of a LND or CLN funding source.
+After the first installation you can visit your LNbits at http://localhost:5000/. To modify the funding source go to your super-user-URL and select a funding source within "Manage Server" or edit the `.env` file by modifying `LNBITS_BACKEND_WALLET_CLASS` to your needed source if you set adminUI=TRUE in the .env. You will find the .env file within your lnbits/ or lnbits/apps/data folder by extending the command to list files in your directory by ```ls -a```
 
 You might also need to install additional packages or perform additional setup steps, selecting the desired funding source. After a restart your new setup will be active.
 
-<details><summary>Which funding sources can I use for CambodiaCryptowallet?</summary>
-CambodiaCryptowallet can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, CBDW, CambodiaCryptowallet, CBDWPay, OpenNode, with more being added regularly.
-It is important to choose a source that has a good liquidity and good peers connected. If you use CambodiaCryptowallet for public services your users payments can only then flow happily in both directions.
+<details><summary>Which funding sources can I use for LNbits?</summary>
+LNbits can run on top of many lightning-network funding sources. Currently there is support for CoreLightning, LND, LNbits, LNPay, OpenNode, with more being added regularly.
+It is important to choose a source that has a good liquidity and good peers connected. If you use LNbits for public services your users payments can only then flow happily in both directions.
 
-A backend wallet (funding source) can be configured using the following CambodiaCryptowallet environment variables in the `.env` file or within your superuser account under Manage-Server section. 
+A backend wallet (funding source) can be configured using the following LNbits environment variables in the `.env` file or within your superuser account under Manage-Server section. 
 If you would like to use the .env version you can find the parameters here
 <ul>
 <details><summary>CoreLightning</summary>
@@ -67,7 +67,7 @@ CLN
 
 Spark (c-lightning)
 
-- `CAMBODIACRYPTOWALLET_BACKEND_WALLET_CLASS`: **SparkWallet**
+- `LNBITS_BACKEND_WALLET_CLASS`: **SparkWallet**
 - `SPARK_URL`: http://10.147.17.230:9737/rpc
 - `SPARK_TOKEN`: secret_access_key
 
@@ -75,55 +75,55 @@ Spark (c-lightning)
 
 <details><summary>Lightning Network Daemon</summary>
 
-CBDWD (REST)
+LND (REST)
 
-- `CAMBODIACRYPTOWALLET_BACKEND_WALLET_CLASS`: **CambodiaCryptowallet**
-- `CBDWD_REST_ENDPOINT`: http://10.147.17.230:8080/
-- `CBDWD_REST_CERT`: /file/path/tls.cert
-- `CBDW_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+- `LNBITS_BACKEND_WALLET_CLASS`: **LndRestWallet**
+- `LND_REST_ENDPOINT`: http://10.147.17.230:8080/
+- `LND_REST_CERT`: /file/path/tls.cert
+- `LND_REST_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
 
 or
 
-- `CBDWD_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+- `LND_REST_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
 
-CBDWD (gRPC)
+LND (gRPC)
 
-- `LNBITS_BACKEND_WALLET_CLASS`: **CambodiaCryptowallet**
-- `CBDWD_GRPC_ENDPOINT`: ip_address
-- `CBDWD_GRPC_PORT`: port
-- `CBDWD_GRPC_CERT`: /file/path/tls.cert
-- `CBDWD_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
+- `LNBITS_BACKEND_WALLET_CLASS`: **LndWallet**
+- `LND_GRPC_ENDPOINT`: ip_address
+- `LND_GRPC_PORT`: port
+- `LND_GRPC_CERT`: /file/path/tls.cert
+- `LND_GRPC_MACAROON`: /file/path/admin.macaroon or Bech64/Hex
 
 You can also use an AES-encrypted macaroon (more info) instead by using
 
-- `CBDWD_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
+- `LND_GRPC_MACAROON_ENCRYPTED`: eNcRyPtEdMaCaRoOn
 
 To encrypt your macaroon, run `./venv/bin/python lnbits/wallets/macaroon/macaroon.py`.
 
 </details>
 
-<details><summary>CambodiaCryptowallet (another CambodiaCryptowallet instance)</summary>
+<details><summary>LNbits (another LNbits instance)</summary>
 
-CambodiaCryptowallet instance hosted on a cloud server or your own home server
-- `CAMBODIACRYPTOWALLETS_BACKEND_WALLET_CLASS`: **CambodiaCryptowallet**
+LNbits instance hosted on a cloud server or your own home server
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
 - `LNBITS_ENDPOINT`: https://lnbits.mydomain.com
-- `CAMBODIACRYPTOWALLET_KEY`: my-lnbits-AdminKey
+- `LNBITS_KEY`: my-lnbits-AdminKey
 
-CambodiaCryptowallet Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
-- `CAMBODIACRYPTOWALLETS_BACKEND_WALLET_CLASS`: **CambodiaCryptowallet**
+LNbits Legend Demo Server (!! Do NOT use this one for production / commercial purposes, only for testing !!)
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNbitsWallet**
 - `LNBITS_ENDPOINT`: https://legend.lnbits.com
-- `LNBITS_KEY`: legend-cambodiacryptowallet-AdminKey
+- `LNBITS_KEY`: legend-lnbits-AdminKey
 
 </details>
 
 <details><summary>Lightning TipBot</summary>
 
 To connect your Lightning Tipbot you will need to set the following parameter
-- `LNBITS_BACKEND_WALLET_CLASS`: **CambodiaCryptowallet**
-- `CAMBODIACRYPTOWALLET_ENDPOINT`: https://ln.tips
-- `CAMBODIACRYPTOWALLET_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
+- `LNBITS_BACKEND_WALLET_CLASS`: **LnTipsWallet**
+- `LNBITS_ENDPOINT`: https://ln.tips
+- `LNBITS_KEY`: To get the Key you will need to run /api in a private chat with the LightningTipbot on Telegram once.
 
-Also see this tutorial how to install [CambodiaCryptowallet with LightningTipBot via vps](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/)
+Also see this tutorial how to install [LNbits with LightningTipBot via vps](https://www.massmux.com/howto-complete-lightningtipbot-lnbits-setup-vps/)
 
 </details>
 
@@ -135,22 +135,22 @@ More info see [IBEX API-Documentation](https://ibexpay-api.readme.io/reference/g
 </details>
 
 
-<details><summary>CBDWPay</summary>
+<details><summary>LNPay</summary>
 
-For the invoice listener to work you have a publicly accessible URL in your CambodiaCryptowallet and have to set up a [CBDWPay webhook](https://dashboard.lnpay.co/webhook/) pointing to `<your CambodiaCryptowallet host>/wallet/webhook` with the "Wallet Receive" event and no secret given. The setting  `https://myCambodiaCryptowallet/wallet/webhook` will be the endpoint url that gets notified about any payment.
+For the invoice listener to work you have a publicly accessible URL in your LNbits and have to set up a [LNPay webhook](https://dashboard.lnpay.co/webhook/) pointing to `<your LNbits host>/wallet/webhook` with the "Wallet Receive" event and no secret given. The setting  `https://mylnbits/wallet/webhook` will be the endpoint url that gets notified about any payment.
 
-- `CAMBODIACRYPTOWALLET_BACKEND_WALLET_CLASS`: **CBD@PayWallet**
+- `LNBITS_BACKEND_WALLET_CLASS`: **LNPayWallet**
 - `LNPAY_API_ENDPOINT`: https://api.lnpay.co/v1/
-- `CBDWPAY_API_KEY`: sak_apiKey
-- `CBD@PAY_WALLET_KEY`: waka_apiKey
+- `LNPAY_API_KEY`: sak_apiKey
+- `LNPAY_WALLET_KEY`: waka_apiKey
 
 </details>
 
 <details><summary>OpenNode</summary>
 
-For the invoice to work, you need to have a publicly accessible URL in your CambodiaCryptowallet. The webhook setting is optional.
+For the invoice to work, you need to have a publicly accessible URL in your LNbits. The webhook setting is optional.
 
-- `CAMBODIACRYPTOWALLET_BACKEND_WALLET_CLASS`: **OpenNodeWallet**
+- `LNBITS_BACKEND_WALLET_CLASS`: **OpenNodeWallet**
 - `OPENNODE_API_ENDPOINT`: https://api.opennode.com/
 - `OPENNODE_KEY`: opennodeAdminApiKey
 
@@ -171,19 +171,19 @@ Client for Lightning-compatible Lite Channels aka "Hosted". [More details here](
 
 This means that you might not have access to some files which would allow certain administrative functions. E.g. on [Voltage](https://voltage.cloud/) config-files like lnd.conf or the .env cannot be edited. 
 
-Payments from your node to CambodiaCryptowallet wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->CambodiaCryptowallet wallet (only) for the initial funding of the wallet.
+Payments from your node to LNbits wallets can therefore not be configured in this case atm so you will need to take an extra wallet to send from funding source->wallet x->LNbits wallet (only) for the initial funding of the wallet.
 
-We do also run a SaaS CambodiaCryptowallet cloud solution, see Installation ☝️
+We do also run a SaaS LNbits cloud solution, see Installation ☝️
 
 </details>
 
-<details><summary>HOW TO topup an existing CambodiaCryptowallet account</summary>
+<details><summary>HOW TO topup an existing LNbits account</summary>
 
-If you want to add funds to an existing empty CambodiaCryptowallet account or just want to refill it with funds from the same LN node linked to your CambodiaCryptowallet, now there's an option in the adminUI ("manage server") section.
+If you want to add funds to an existing empty LNbits account or just want to refill it with funds from the same LN node linked to your Lnbits, now there's an option in the adminUI ("manage server") section.
 
 If you already activated the adminUI extension with the Super User URI (see the previous section [Additional guides](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#install-lnbits) or [this guide from Calle](https://gist.github.com/callebtc/61417cce47ff00a8ed4d19c45f1ff10f), you can login using the super user URI account (not the regular user account URI).
 
-![CambodiaCryptowallet-topup.jpg](https://i.postimg.cc/SNcCfW1h/CambodiaCryptowallet-topup.jpg)
+![lnbits-topup.jpg](https://i.postimg.cc/SNcCfW1h/lnbits-topup.jpg)
 
 Go to All Extensions and enable the "userManager" extension. Look for the walletID you want to refill and copy it.
 Go to "Manage server" - click on "topup" button, paste the walletID into the window and define the amount you want to top the wallet up with - save by pressing "Topup". 
@@ -198,22 +198,22 @@ Enjoy!
 
 <details><summary>The Killswitch 🚨</summary>
 
-There have been so many dangerous bugs lately not only in the whole space but also in CambodiaCryptowallet that we decided to do something about it.
+There have been so many dangerous bugs lately not only in the whole space but also in LNbits that we decided to do something about it.
 You can now opt-in for warnings and/or to take direct action, when a vulnerability or a bug that could lead to the loss of funds occurs again.
 
 <img width="981" alt="Bildschirmfoto 2023-07-05 um 20 53 39" src="https://github.com/lnbits/lnbits/assets/63317640/0b696d4c-872e-4ca1-8f6b-2bfea5f4ae6b">
 
-If switched to void-wallet all usertypes on the instance will see a yellow banner where you would normally find the "CambodiaCryptowallet is in Beta" notice next to the theme/language area up to the right - and is the most obvious hint, that something happend. Have a look at your new server-tab highlighted in green in the left part of the window.
+If switched to void-wallet all usertypes on the instance will see a yellow banner where you would normally find the "LNbits is in Beta" notice next to the theme/language area up to the right - and is the most obvious hint, that something happend. Have a look at your new server-tab highlighted in green in the left part of the window.
 
 How does it work ? 
-When the killswitch is enabled, a secret github repository only available to the CambodiaCryptowallet core team will be checked at an interval of X minutes (which can be specified). If a vulnerable bug is published in this repository, it serves as a signal that triggers the killswitch on all installations that subscribed and transitions your CambodiaCryptowallet instance to use the void wallet. If the clouds have cleared and you have installed the security update you can set your funding source to your node, wallet or whatever you are using again also via the Manage Server section.
+When the killswitch is enabled, a secret github repository only available to the LNbits core team will be checked at an interval of X minutes (which can be specified). If a vulnerable bug is published in this repository, it serves as a signal that triggers the killswitch on all installations that subscribed and transitions your lnbits instance to use the void wallet. If the clouds have cleared and you have installed the security update you can set your funding source to your node, wallet or whatever you are using again also via the Manage Server section.
 This wiki has a section about [switching funding sources](https://github.com/lnbits/lnbits/wiki/LNbits-Documentation#funding-sources) if you do not know what to configure.
 
 </details>
 
 <details><summary>Difference between admin and superuser</summary>
 
-The CambodiaCryptowallet Admin UI lets you change CambodiaCryptowallet settings via the CambodiaCryptowallet frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env, the settings are initialized and will be used. **From there on the according settings from the database instead those of the .env file are used.** 
+The LNbits Admin UI lets you change LNbits settings via the LNbits frontend. It is disabled by default and the first time you set the enviroment variable LNBITS_ADMIN_UI=true in the .env, the settings are initialized and will be used. **From there on the according settings from the database instead those of the .env file are used.** 
 
 ***
 **Super User**
@@ -231,14 +231,14 @@ In the frontend you will also find the possibility to change the shop-image that
 ***
 **Admin Users**
 
-Enviroment variable: CBDW_ADMIN_USERS, comma-seperated list of user IDs.
-Admin Users can change settings in the admin ui - with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extensions dedicaated to them in CBDW_ADMIN_EXTENSIONS.
+Enviroment variable: LNBITS_ADMIN_USERS, comma-seperated list of user IDs.
+Admin Users can change settings in the admin ui - with the exception of funding source settings, because this would require a server restart and could potentially make the server inaccessable. Also they have access to all the extensions dedicaated to them in LNBITS_ADMIN_EXTENSIONS.
 
 ***
 **Allowed Users**
 
-Enviroment variable: CBDW_ALLOWED_USERS, comma-seperated list of user IDs.
-By defining these users CambodiaCryptowallet will no longer be useable by the public. Only defined users and admins can then access the CambodiaCryptowallet frontend.
+Enviroment variable: LNBITS_ALLOWED_USERS, comma-seperated list of user IDs.
+By defining these users LNbits will no longer be useable by the public. Only defined users and admins can then access the LNbits frontend.
 
 ***
 
@@ -246,52 +246,52 @@ By defining these users CambodiaCryptowallet will no longer be useable by the pu
 
 
 
-<details><summary>Update CambodiaCryptowallet</summary>
+<details><summary>Update LNbits</summary>
 
 ```
-cd CambodiaCryptowallet
-## Stop CambodiaCryptowallet with `ctrl + x`
+cd lnbits
+## Stop LNbits with `ctrl + x`
 git pull
 ## Keep your poetry install up to date, this can be done with
 poetry self update
 poetry install --only main
 ## or
 git checkout main && git pull && poetry install
-## Start CambodiaCryptowallet with
-poetry run CambodiaCryptowallet
+## Start LNbits with
+poetry run lnbits
 ```
 
 
 If you run Raspiblitz or MyNode you might additionally need a
 
 ``` 
-sudo systemctl restart CambodiaCryptowallet
+sudo systemctl restart lnbits
 ```
-at the end, because it runs CambodiaCryptowallet as a service.
+at the end, because it runs LNbits as a service.
 
 
 On Umbrel/Citadel the commands would be
 
 ``` 
-cd ~/apps/CambodiaCryptowallet
+cd ~/apps/lnbits
 git pull upstream main
-sudo ~/scripts/app start CambodiaCryptowallet
+sudo ~/scripts/app start lnbits
 ``` 
 
 </details>
 
 <details><summary>SQLite to PostgreSQL migration</summary>
 
-If you already have CambodiaCryptowallet installed and running on an SQLite database we **highly** recommend to migrate to postgres if you are planning to run CambodiaCryptowallet on scale.
+If you already have LNbits installed and running on an SQLite database we **highly** recommend to migrate to postgres if you are planning to run LNbits on scale.
 
-There's a script included that can do the migration easyly. You need to have Postgres already installed and there should be a password for the user (see Postgres install guide above). Additionally, your CambodiaCryptowallet instance needs to run once on postgres to implement the database schema before the migration can work:
+There's a script included that can do the migration easyly. You need to have Postgres already installed and there should be a password for the user (see Postgres install guide above). Additionally, your LNbits instance needs to run once on postgres to implement the database schema before the migration can work:
 
 ```
-# STOP CambodiaCryptowallet
+# STOP LNbits
 
 # add the database connection string to .env 'nano .env' LNBITS_DATABASE_URL=
 # postgres://<user>:<password>@<host>/<database> - alter line bellow with your user, password and db name
-LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost/CambodiaCryptowallet"
+LNBITS_DATABASE_URL="postgres://postgres:postgres@localhost/lnbits"
 # save and exit
 
 # START LNbits
@@ -538,7 +538,7 @@ This small script will sync the blocks, chainstate, and indexes folders from the
 
 </details>
 
-<details><summary>Connect CambodiaCryptowallet via GnuCash to CBDW-FinTS</summary>
+<details><summary>Connect LNbits via GnuCash to LN-FinTS</summary>
 
 [This tutorial](https://medium.com/@martin.berger/a-tutorial-to-connect-gnucash-to-ln-fints-of-your-bitcoin-lightning-node-50ee803e9101) explains how to configure and connect [GnuCash](https://www.gnucash.org/index.phtml?lang=en_US) (Version: 3.8 or Version 4.8) to the [LN-FinTS](https://github.com/drmartinberger/FueliFinTS/) Server of your Bitcoin Lightning node. It assumes that you already have successfully installed LN-FinTS to your Bitcoin Lightning node and that LNbits is used.
 
@@ -550,9 +550,9 @@ Especially, this open source accounting software supports to import financial tr
 
 ## Troubleshooting
 
-<details><summary>Funding my CambodiaCryptowallet wallet from my node doesn't work</summary>
+<details><summary>Funding my LNbits wallet from my node doesn't work</summary>
 
-If you want to send sats from the same node that is the funding source of your CambodiaCryptowallet, you will need to edit the lnd.conf file. The parameters to be included are:
+If you want to send sats from the same node that is the funding source of your LNbits, you will need to edit the lnd.conf file. The parameters to be included are:
 
 ```
 allow-circular-route=1
@@ -560,13 +560,13 @@ allow-circular-route=1
 
 Please do so in the section Application options of your lnd.conf. On some bundle node the start of LND could fail otherwise.
 
-NOTE: It is recommended to instead use the new adminUI extension with the "TopUp" option to add funds to a CambodiaCryptowallet account. This ☝️ is only an option to check for, if something does not work as expected. More info on this in the [extensions section](https://github.com/lnbits/lnbits/wiki/CambodiaCryptowallet-Extensions).
+NOTE: It is recommended to instead use the new adminUI extension with the "TopUp" option to add funds to a LNbits account. This ☝️ is only an option to check for, if something does not work as expected. More info on this in the [extensions section](https://github.com/lnbits/lnbits/wiki/LNbits-Extensions).
 
 </details>
 
 <details><summary>I got the error: "lnurl needs to be delivered over publically accessible https domain or tor. 426 upgrade required"</summary>
-This error usually is because your CambodiaCryptowallet behind a ngnix tunnel is not forwarding the LNURL address correct.
-Stop your CambodiaCryptowallet and edit the .env file adding this line:
+This error usually is because your LNbits behind a ngnix tunnel is not forwarding the LNURL address correct.
+Stop your LNbits and edit the .env file adding this line:
 
 ```
 FORWARDED_ALLOW_IPS=*
@@ -584,21 +584,21 @@ RequestHeader set "X-Forwarded-SSL" expr=%{HTTPS}
 <details><summary>"https error", network error" or others when scanning a QR</summary>
 
 Bad news, this is a routing error that might have quite a lot of reasons. 
-First check the QR´s CBDWURL with the [Lightning Decoder](https://lightningdecoder.com/) if you can find something weird in there.
+First check the QR´s LNURL with the [Lightning Decoder](https://lightningdecoder.com/) if you can find something weird in there.
 
 Let´s try a few of the most possible problems and their solutions. First choose your setup:
 
-<details><summary>CambodiaCryptowallet is running via Tor only, you can't open it on a public domain like lnbits.yourdomain.com</summary>
+<details><summary>LNbits is running via Tor only, you can't open it on a public domain like lnbits.yourdomain.com</summary>
 
-* Given that you want your setup to stay like this open your CambodiaCryptowallet wallet using the .onion URI and create it again. In this way the QR is generated to be accessible via this .onion URI so via tor only. Do not generate that QR from a .local URI, because it will not be reachable via internet - only from within your home-LAN.
-* Open your LN wallet app that you used to scan that QR and this time by using tor (see wallet app settings). If the app doesn't offer tor, you can use Orbot (Android) instead. See installation section for detailed instructions on how to open your CambodiaCryptowallet for clearnet/https.
-
-</details>
+* Given that you want your setup to stay like this open your LNbits wallet using the .onion URI and create it again. In this way the QR is generated to be accessible via this .onion URI so via tor only. Do not generate that QR from a .local URI, because it will not be reachable via internet - only from within your home-LAN.
+* Open your LN wallet app that you used to scan that QR and this time by using tor (see wallet app settings). If the app doesn't offer tor, you can use Orbot (Android) instead. See installation section for detailed instructions on how to open your LNbits for clearnet/https.
 
 </details>
 
-<details><summary>Prevent others from generating wallets on my CambodiaCryptowallet</summary>
-  <p>When you run your CambodiaCryptowallet in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
+</details>
+
+<details><summary>Prevent others from generating wallets on my lnbits</summary>
+  <p>When you run your LNbits in clearnet basically everyone can generate a wallet on it. Since the funds of your node are bound to these wallets you might want to prevent that. There are two ways to do so:</p>
 >Configure allowed users and extensions <a href="https://github.com/lnbits/lnbits/blob/main/.env.example">in the .env file</a>. This only works if you use the setting adminUI=FALSE in the .env, otherwise you need to do that in the Manage Server section -> Users -> Allowed Users. Everyone else will not be allowed afterwards.
 </details>
 
@@ -618,20 +618,20 @@ You can set LIGHTNING_INVOICE_EXPIRY in your .env file or use the AdminUI to cha
     <ul>
       <li>
         <details><summary>Wallet on demo server legend.lnbits</summary>
-        <p>Always save a copy of your wallet-URL, Export2phone-QR or CBDWDhub for your own wallets in a safe place. CambodiaCryptowallet CANNOT help you to recover them when lost.</p>
+        <p>Always save a copy of your wallet-URL, Export2phone-QR or LNDhub for your own wallets in a safe place. LNbits CANNOT help you to recover them when lost.</p>
         </details>
       </li>
       <li>
         <details><summary>Wallet on your own funding source/node</summary>
-        <p>Always save a copy of your wallet-URL, Export2phone-QR or CBD@Dhub for your own wallets in a safe place. 
-           You can find all CambodiaCryptowallet users and wallet-IDs in your CambodiaCryptowallet user manager extension or in your sqlite database. 
-           To edit or read the CambodiaCryptowallet database, go to the CambodiaCryptowallet /data folder and look for the file called sqlite.db. 
+        <p>Always save a copy of your wallet-URL, Export2phone-QR or LNDhub for your own wallets in a safe place. 
+           You can find all LNbits users and wallet-IDs in your LNbits user manager extension or in your sqlite database. 
+           To edit or read the LNbits database, go to the LNbits /data folder and look for the file called sqlite.db. 
            You can open and edit it with excel or with a dedicated SQL-Editor like <a href="https://sqlitebrowser.org/">SQLite browser</a>.
 
 Also you can dump the wallets via cli and view every wallet within your database.
 
 ```
-cd ~/app-data/cambodiacryptowallet/data
+cd ~/app-data/lnbits/data
 sqlite3 database.sqlite3
 .dump wallets
 ```
@@ -663,53 +663,53 @@ To quit sqlite3 put in
 
 <details><summary>LNURL for a lightning-address vice versa</summary>
 
-Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an CBDWURLp you can as well use [CBDWurlpay](https://wwww.lnurlpay.com). It should state HTTPS NOT HTTP. 
+Try this [encoder](https://lnurl-codec.netlify.app/) from fiatjaf or [this one](https://lightningdecoder.com/). For to pay or check an LNURLp you can as well use [LNurlpay](https://wwww.lnurlpay.com). It should state HTTPS NOT HTTP. 
 
 </details>
 
-<details><summary>Configure a comment that people see when paying to my CBDWURLp QR</summary>
-  <p>When you create a CBDWURL-p, by default the comment box is not filled. That means comments are not allowed to be attached to payments.<p>
+<details><summary>Configure a comment that people see when paying to my LNURLp QR</summary>
+  <p>When you create a LNURL-p, by default the comment box is not filled. That means comments are not allowed to be attached to payments.<p>
   <p>In order to allow comments, add the characters lenght of the box, from 1 to 250. Once you put a number there, 
-     the comment box will be displayed in the payment process. You can also edit a CBDWURL-p already created and add that number.</p>
+     the comment box will be displayed in the payment process. You can also edit a LNURL-p already created and add that number.</p>
 
 ![lnbits-lnurl-comment.png](https://i.postimg.cc/HkJQ9xKr/lnbits-lnurl-comment.png)
 
 </details>
 
-<details><summary>Deposit onchain BTC to CambodiaCryptowallet</summary>
+<details><summary>Deposit onchain BTC to LNbits</summary>
 
-There are multiple ways to exchange KHR from onchain btc to CBDW btc (resp. to CambodiaCryptowallet).
+There are multiple ways to exchange sats from onchain btc to LN btc (resp. to LNbits).
 
 <details><summary>A - Via an external swap service</summary>
 
-Other users that dont have access to your CambodiaCryptowallet can use a swap service like [Boltz](https://boltz.exchange/), [FixedFloat](https://fixedfloat.com/), [DiamondHands](https://swap.diamondhands.technology/) or [ZigZag](https://zigzag.io/).
-This is useful if you provide only CBD@URL/CBDW invoices from your CambodiaCryptowallet instance, but a payer only has onchain KHR so they will have to swap those KHR first on their side. 
+Other users that dont have access to your LNb its can use a swap service like [Boltz](https://boltz.exchange/), [FixedFloat](https://fixedfloat.com/), [DiamondHands](https://swap.diamondhands.technology/) or [ZigZag](https://zigzag.io/).
+This is useful if you provide only LNURL/LN invoices from your LNbits instance, but a payer only has onchain sats so they will have to swap those sats first on their side. 
 
-The procedure is simple: user sends onchain btc to the swap service and provides the CBDWURL / CBDW invoice from CambodiaCryptowallet as destination of the swap. 
+The procedure is simple: user sends onchain btc to the swap service and provides the LNURL / LN invoice from LNbits as destination of the swap. 
 
 </details>
 
-<details><summary>B - Using the Onchain and Boltz CambodiaCryptowallet extension</summary>
+<details><summary>B - Using the Onchain and Boltz LNbits extension</summary>
 
-Keep in mind that this is a separate wallet, not the CBDW btc one that is represented by CambodiaCryptowallet as "your wallet" upon your CBDW funding source. This onchain wallet can be used also to swap CBDW btc to (e.g. your hardwarewallet) by using the CambodiaCryptowallet Boltz or Deezy extension. If you run a webshop that is linked to your CambodiaCryptowallet for CBDW payments, it is very handy to regularily drain all the KHR from CBDW into onchain. This leads to more space in your CBDW channels to be able to receive new fresh KHR.
+Keep in mind that this is a separate wallet, not the LN btc one that is represented by LNbits as "your wallet" upon your LN funding source. This onchain wallet can be used also to swap LN btc to (e.g. your hardwarewallet) by using the LNbits Boltz or Deezy extension. If you run a webshop that is linked to your LNbits for LN payments, it is very handy to regularily drain all the sats from LN into onchain. This leads to more space in your LN channels to be able to receive new fresh sats.
 
 *Procedure for those without a bitcoin hardware wallet:**
 
-* Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a KHR place.
+* Use Electrum or Sparrow wallet to create a new onchain wallet and save the backup seed in a safe place.
 * Go to wallet information and copy the xpub.
-* Go to [CambodiaCryptowallet - Onchain extension and create a new watch-only wallet with that xpub.
-* Go to CambodiaCryptowallet - Tipjar extension and create a new Tipjar. Select also the onchain option besides the CBDW wallet.
-* Optional - Go to CambodiaCryptowallet - SatsPay extension and create a new charge for onchain btc. You can choose between onchain and CBDW or both. It will then create    an invoice that can be shared.
-* Optional - If you use your CambodiaCryptowallet linked to a Wordpress + Woocommerce page, once you create/link a watch-only wallet to your CBDW btc shop wallet, the customer will have both options to pay on the same screen.
+* Go to LNbits - Onchain extension and create a new watch-only wallet with that xpub.
+* Go to LNbits - Tipjar extension and create a new Tipjar. Select also the onchain option besides the LN wallet.
+* Optional - Go to LNbits - SatsPay extension and create a new charge for onchain btc. You can choose between onchain and LN or both. It will then create    an invoice that can be shared.
+* Optional - If you use your LNbits linked to a Wordpress + Woocommerce page, once you create/link a watch-only wallet to your LN btc shop wallet, the customer will have both options to pay on the same screen.
 
 </details>
 
 </details>
    
 <details><summary>Payment details</summary>
-When you receive a payment in CambodiaCryptowallet, the transaction log will display only a resumed type of the transaction. 
+When you receive a payment in LNbits, the transaction log will display only a resumed type of the transaction. 
 
-![cambodiacryptowallet-tx-log](https://i.postimg.cc/gk2FMFG9/cambodiacryptowallet-tx-log.png)
+![lnbits-tx-log](https://i.postimg.cc/gk2FMFG9/lnbits-tx-log.png)
 
 In your transaction overview you will find a little green arrow for received and a red arrow for the funds that are sent.
 
@@ -719,35 +719,35 @@ If you click on those arrows, a details popup shows attached messages as well as
  
 <details><summary>Configure a name to appear within payments</summary>
 
-In CambodiaCryptowallet this is currently not possible to do - but to receive. This is only possible if the sender's CBDW wallet supports [LUD-18](https://github.com/lnurl/luds) (nameDesc) like e.g. [Open Bitcion Wallet - OBW](https://darthcoin.substack.com/p/obw-open-bitcoin-wallet) or [Blixt node](https://darthcoin.substack.com/p/getting-started-with-blixt-mobile) does. 
+In LNbits this is currently not possible to do - but to receive. This is only possible if the sender's LN wallet supports [LUD-18](https://github.com/lnurl/luds) (nameDesc) like e.g. [Open Bitcion Wallet - OBW](https://darthcoin.substack.com/p/obw-open-bitcoin-wallet) or [Blixt node](https://darthcoin.substack.com/p/getting-started-with-blixt-mobile) does. 
 
-You will then see an alias/pseudonym in the details section of your CambodiaCryptowallet transactions (click the arrows). Note that you can give any name there and it might not be related to the real sender´s name if your receive such.
+You will then see an alias/pseudonym in the details section of your LNbits transactions (click the arrows). Note that you can give any name there and it might not be related to the real sender´s name if your receive such.
 
 ![lnbits-tx-details.png](https://i.postimg.cc/yYnvyK4w/lnbits-tx-details.png)
 
 </details>
 
 
-<details><summary>Import your CambodiaCryptowallet wallet in an app</summary>
+<details><summary>Import your LNbits wallet in an app</summary>
 
-Open your CambodiaCryptowallet with the account / wallet you want to use, go to "manage extensions" and activate the CBDWDHUB extension.
-Open the CBDWDHUB extension, choose the wallet you want to use and scan either the "admin" or "invoice only" QR, depending on the security level you want for that wallet.
+Open your LNbits with the account / wallet you want to use, go to "manage extensions" and activate the LNDHUB extension.
+Open the LNDHUB extension, choose the wallet you want to use and scan either the "admin" or "invoice only" QR, depending on the security level you want for that wallet.
 
-You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a cbdwdhub account whereby BW supports more than one such wallet. 
+You can use <a href="https://zeusln.app">Zeus</a> or <a href="https://bluewallet.io">Bluewallet</a> as wallet apps for a lndhub account whereby BW supports more than one such wallet. 
 
-When doing this we recommend to as well set the CBDW network URI to the one of your own node. 
-If your CambodiaCryptowallet instance is Tor only, you also have to use theose apps with Tor activated. Also in this case you need to open the Cambodiacryptowallet page through your Tor .onion address.
+When doing this we recommend to as well set the LN network URI to the one of your own node. 
+If your LNbits instance is Tor only, you also have to use theose apps with Tor activated. Also in this case you need to open the LNbits page through your Tor .onion address.
 
 </details>
 
 <details><summary>Error "unsupported hash type" when using a ypub in On-chain extension</summary>
 
-If your Cambodiacryptowallet instance is using python 3.10 it could be affected by [this issue](https://stackoverflow.com/questions/72409563/unsupported-hash-type-ripemd160-with-hashlib-in-python). Edit the `openssl.cnf` like described in the stackoverflow answer and restart your Cambodiacryptowallet.
+If your LNbits instance is using python 3.10 it could be affected by [this issue](https://stackoverflow.com/questions/72409563/unsupported-hash-type-ripemd160-with-hashlib-in-python). Edit the `openssl.cnf` like described in the stackoverflow answer and restart your LNbits.
 
 </details>
 
 
 ***
 
-CambodiaCryptowallet is beta, for responsible disclosure of any concerns please contact [lnbits@pm.me](mailto:lnbits@pm.me)
-[cbdw@pm.me](mailto:lnbits@pm.me)
+LNbits is beta, for responsible disclosure of any concerns please contact [lnbits@pm.me](mailto:lnbits@pm.me)
+

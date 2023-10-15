@@ -1,6 +1,6 @@
 ## Some Basics
 
-Before you install LNbits make sure to have read and understood the following general guides about what LNbits is and which possibilities it unleashes for you.
+Before you install LNbits make sure to have read and understood the following general guides about what LNbits is and which possibilities it unleashes for you. 
 
 * [LND Guide](https://docs.lightning.engineering/) | Installing LND
 * [LND Config Example](https://github.com/lightningnetwork/lnd/blob/master/sample-lnd.conf) | LND Settings

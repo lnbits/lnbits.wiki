@@ -15,10 +15,10 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 - [ChargedMail](https://github.com/shocknet/chargedMail) - anti-spam Paywall for emails
 - [getbitcoin.org](https://www.getbitcoin.org/) - Human Rights Foundation website, bitcoin education
 - [LNbits Link](https://github.com/bitcoincoretech/lnbits-link) - Browser extension for LNbits
-- [LNBits JS API](https://github.com/MiguelMedeiros/lnbits-js) - Add LNBits API to your JS application
-- [LNBits Python API](https://github.com/lightningames/pylnbits) -  asyncio/aiohttp python library for LNBits API
-- [LNBits Rust API](https://github.com/0xtlt/lnbits_rust) -  An ergonomic LNBits API Client for Rust.
-- [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNBits server w/ CLI and API. 
+- [LNbits JS API](https://github.com/MiguelMedeiros/lnbits-js) - Add LNbits API to your JS application
+- [LNbits Python API](https://github.com/lightningames/pylnbits) -  asyncio/aiohttp python library for LNbits API
+- [LNbits Rust API](https://github.com/0xtlt/lnbits_rust) -  An ergonomic LNbits API Client for Rust.
+- [lnurl-node](https://github.com/chill117/lnurl-node) - Node.js implementation of an LNbits server w/ CLI and API. 
 - [Satdress](https://github.com/fiatjaf/satdress) - Federated Lightning Address Server 
 - [Tunnel Sats](https://tunnelsats.com/) & [Tor-Link](http://tunnelpasz3fpxhuw6obb5tpuqkxmcmvqh7asx5vkqfwe7ix74ry22ad.onion) - hybrid clearnet & Tor connectivity for paid VPN servers 
 - [Lightsats](https://lightsats.com/) - Onboarding newbies to bitcoin using tips (custodian)
@@ -50,7 +50,7 @@ See section [Tooling & Building](https://github.com/lnbits/lnbits/wiki/Tooling-&
 
 ### Wordpress
 - [LNbits – Bitcoin Onchain and Lightning Payment Gateway](https://wordpress.org/plugins/lnbits-bitcoin-onchain-and-lightning-payment-gateway/) - Official LNbits Woocommerce plugin
-- [Bitcoin/Lightning Payment Gateway – LNBits](https://wordpress.org/plugins/lightning-payment-gateway-lnbits/) - by Phaedrus Woocommerce plugin
+- [Bitcoin/Lightning Payment Gateway – LNbits](https://wordpress.org/plugins/lightning-payment-gateway-lnbits/) - by Phaedrus Woocommerce plugin
 - [Pay-to-read-more](https://github.com/schulterklopfer/ptrm) - Plugin for paywalled content
 - [Pay to Comment with Lightning](https://wordpress.org/plugins/wp-lightning-comments/) - Paywalled comment section on your website
 - [Bitcoin Lightning Publisher](https://wordpress.org/plugins/bitcoin-lightning-publisher/) -  A Paywall, Donation and Value 4 Value plugin to accept instant Bitcoin Lightning payments. [Demo](https://twitter.com/LNCheckout/status/1579047324260904960)

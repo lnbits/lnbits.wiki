@@ -7,7 +7,10 @@ Testing the load on LNbits core. This does not include extension functionality.
 ## Test Scenarios
 Different test scenarios that cover the usual interaction of the users with the application
 
-### Scenario 01:
+### Scenario 01 (regular user flow):
+This is a regular user that sends and receive a moderate amount of payments (around 20 during the tests).
+The test starts a number of `XXX` users in parallel and analyzes how the system behaves (`XXX` can vary from 10 to 10 000).
+There is ramp-up period (users login at one second one after another. There also exists a `think time` (usually 1 sec) between different users actions. 
 
 Steps (set-up phase):
  - Register User
@@ -28,3 +31,6 @@ Steps (test phase):
     - [user] Search Payments (across all wallets - Payments page)
     - [user] Get All Extensions
  - Logout
+
+### Scenario 2 (heavy user)
+This user has a many wallets and many payments in each wallet.

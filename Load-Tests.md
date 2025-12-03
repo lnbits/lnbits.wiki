@@ -99,9 +99,7 @@ Results for different test runs.
 
 | Setup Response Time | User Run Response Time | Aggregate Times |
 |---------------------|------------------------|-----------------|
-|<img  alt="image" src="https://github.com/user-attachments/assets/3b1431b5-66ed-4d5a-a5d1-9483d17e0d62" />|
-<img alt="image" src="https://github.com/user-attachments/assets/8ee649d0-4a5e-4214-a43c-504026115ca3" />|
-<img alt="image" src="https://github.com/user-attachments/assets/537cbf6c-73f6-4ad1-aac9-f6068b417126" />|
+|<img  alt="image" src="https://github.com/user-attachments/assets/3b1431b5-66ed-4d5a-a5d1-9483d17e0d62" />|<img alt="image" src="https://github.com/user-attachments/assets/8ee649d0-4a5e-4214-a43c-504026115ca3" />|<img alt="image" src="https://github.com/user-attachments/assets/537cbf6c-73f6-4ad1-aac9-f6068b417126" />|
 
 | Label                         | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max   | Error % | Throughput | Received KB/sec | Sent KB/sec |
 |-------------------------------|-----------|---------|--------|----------|----------|----------|-----|-------|---------|------------|-----------------|-------------|

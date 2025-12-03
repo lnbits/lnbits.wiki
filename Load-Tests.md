@@ -17,4 +17,14 @@ Steps (set-up phase):
  
 Steps (test phase):
  - Login User
- -
+ - Get User details
+ - Create New Wallet
+ - Repeat XXX times:
+    - [user] Get Enabled Extensions
+    - [user] Get BTC Price 
+    - [user] Create Invoice
+    - [user] Pay Invoice
+    - [user] Search Payments (in one wallet)
+    - [user] Search Payments (across all wallets - Payments page)
+    - [user] Get All Extensions
+ - Logout

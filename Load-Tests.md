@@ -54,7 +54,7 @@ Results for different test runs.
 |--------------------------------------|-------------------|---------|---------|---------------------|-----------------------------|-------------------------------|------------------------|
 |[0001](#test-run-0001): all good| 1.4.0             | SQLite  | Macbook | 10                  | 0                           | 0                             | 1                      |
 |[0002](#test-run-0002): all good| 1.4.0             | SQLite  | Macbook | 100                 | 0                           | 0                             | 1                      |
-|[0003](#test-run-0003)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
+|[0003](#test-run-0003) `Pay Invoice` is too slow| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
 |[0004](#test-run-0004)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
 
 ## Results

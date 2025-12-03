@@ -54,13 +54,15 @@ Results for different test runs.
 |--------------------------------------|-------------------|---------|---------|---------------------|-----------------------------|-------------------------------|------------------------|
 |[0001](#test-run-0001): all good| 1.4.0             | SQLite  | Macbook | 10                  | 0                           | 0                             | 1                      |
 |[0002](#test-run-0002): all good| 1.4.0             | SQLite  | Macbook | 100                 | 0                           | 0                             | 1                      |
-|[all good](#test-run-0003)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
+|[0003](#test-run-0003)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
+|[0004](#test-run-0004)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
 
 ## Results
 ### Test Run 0001
 
+| Label                         | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max | Error % | Throughput | Received KB/sec | Sent KB/sec |
+|-------------------------------|-------|------|------|------|------|------|-----|------|--------|----------|-------|-------|
 | [user] Login                  | 10   | 241 | 238 | 252 | 252 | 256  | 228 | 256  | 0.000% | 1.08178  | 1.10  | 0.00 |
-|-------------------------------|------|-----|-----|-----|-----|------|-----|------|--------|----------|-------|------|
 | [user] Get User Details       | 10   | 11  | 10  | 16  | 16  | 19   | 7   | 19   | 0.000% | 1.11037  | 0.92  | 0.00 |
 | [user] New Wallet             | 210  | 82  | 13  | 31  | 36  | 3033 | 8   | 3594 | 0.000% | 1.79779  | 1.25  | 0.00 |
 | [user] Get Enabled Extensions | 200  | 14  | 10  | 24  | 38  | 67   | 5   | 115  | 0.000% | 1.80727  | 0.34  | 1.43 |
@@ -79,8 +81,9 @@ Results for different test runs.
 |---------------------|------------------------|-----------------|
 |<img  alt="image" src="https://github.com/user-attachments/assets/9eb91730-635d-49e6-969a-b9aa7e5f01c0" />|<img  alt="image" src="https://github.com/user-attachments/assets/6f8b065c-6891-4b48-831b-09879bf54744" /> |<img  alt="image" src="https://github.com/user-attachments/assets/d6d140cf-4a88-47f4-8d4f-00f5e346c004" />|
 
-| [user] Login                  | 100   | 393  | 328  | 567  | 705  | 1346 | 222 | 2014 | 0.000% | 1.00430  | 1.02  | 0.00  |
+| Label                         | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max | Error % | Throughput | Received KB/sec | Sent KB/sec |
 |-------------------------------|-------|------|------|------|------|------|-----|------|--------|----------|-------|-------|
+| [user] Login                  | 100   | 393  | 328  | 567  | 705  | 1346 | 222 | 2014 | 0.000% | 1.00430  | 1.02  | 0.00  |
 | [user] Get User Details       | 100   | 399  | 232  | 1082 | 1227 | 1375 | 8   | 2351 | 0.000% | .99352   | 0.82  | 0.00  |
 | [user] New Wallet             | 2100  | 806  | 810  | 1318 | 1433 | 3200 | 8   | 3298 | 0.000% | 6.38453  | 4.43  | 0.00  |
 | [user] Get Enabled Extensions | 2000  | 409  | 394  | 662  | 796  | 1260 | 6   | 2637 | 0.000% | 6.20482  | 1.16  | 4.92  |
@@ -91,3 +94,14 @@ Results for different test runs.
 | [user] Search All Payments    | 2000  | 417  | 385  | 732  | 900  | 1995 | 7   | 2722 | 0.000% | 6.17950  | 13.81 | 5.19  |
 | [user] Logout                 | 100   | 2    | 2    | 4    | 4    | 5    | 2   | 11   | 0.000% | .71271   | 0.41  | 0.00  |
 | TOTAL                         | 14400 | 917  | 600  | 2383 | 2984 | 3864 | 1   | 5705 | 0.000% | 43.74294 | 50.16 | 20.28 |
+
+### Test Run 0003
+
+| Setup Response Time | User Run Response Time | Aggregate Times |
+|---------------------|------------------------|-----------------|
+
+### Test Run 0004
+
+| Setup Response Time | User Run Response Time | Aggregate Times |
+|---------------------|------------------------|-----------------|
+

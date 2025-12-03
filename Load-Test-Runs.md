@@ -1,4 +1,4 @@
-## Load Test Results
+## Load Test Runs
 
 Results for different test runs.
 

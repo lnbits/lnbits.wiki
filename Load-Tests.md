@@ -50,9 +50,12 @@ The parallel requests do not simulate real user actions, but are more similar to
 Results for different test runs.
 
 ### Scenario 01
-| Result                               | Number of Users | Existing Users Count | Existing Payments Count | Think Time (sec) | DB Type | System  |
-|--------------------------------------|-----------------|----------------------|-------------------------|------------------|---------|---------|
-|                                      | 10              | 0                    | 0                       | 1                | SQLite  | Macbook |
-|                                      | 100             | 0                    | 0                       | 1                | SQLite  | Macbook |
-|                                      | 200             |                      |                         |                  |         |         |
-|                                      |                 |                      |                         |                  |         |         |
+| Result                               | LNbits<br>version | DB Type | System  | Number <br>of Users | Existing <br>Users<br>Count | Existing<br>Payments<br>Count | Think<br>Time<br>(sec) |
+|--------------------------------------|-------------------|---------|---------|---------------------|-----------------------------|-------------------------------|------------------------|
+|                                      |                   | SQLite  | Macbook | 10                  | 0                           | 0                             | 1                      |
+|                                      |                   | SQLite  | Macbook | 100                 | 0                           | 0                             | 1                      |
+|                                      |                   |         |         | 200                 |                             |                               |                        |
+|                                      |                   |         |         |                     |                             |                               |                        |
+
+## Results
+

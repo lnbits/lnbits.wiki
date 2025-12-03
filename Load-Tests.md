@@ -50,12 +50,13 @@ The parallel requests do not simulate real user actions, but are more similar to
 Results for different test runs.
 
 ### Scenario 01
-| Result                               | LNbits<br>version | DB Type | System  | Number <br>of Users | Existing <br>Users<br>Count | Existing<br>Payments<br>Count | Think<br>Time<br>(sec) |
-|--------------------------------------|-------------------|---------|---------|---------------------|-----------------------------|-------------------------------|------------------------|
-|[0001](#test-run-0001): all good| 1.4.0             | SQLite  | Macbook | 10                  | 0                           | 0                             | 1                      |
-|[0002](#test-run-0002): all good| 1.4.0             | SQLite  | Macbook | 100                 | 0                           | 0                             | 1                      |
-|[0003](#test-run-0003) `Pay Invoice` is too slow| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
-|[0004](#test-run-0004)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0                             | 1                      |
+| Result                               | LNbits<br>version | DB Type | System  | Number <br>of Users | Existing <br>Users<br>Count | Existing<br>Payments<br>Count | Existing<br>Wallets<br>Count | Think<br>Time<br>(sec) |
+|--------------------------------------|-------------------|---------|---------|---------------------|-----------------------------|-------------------------------|------------------------|------------------------|
+|[0001](#test-run-0001): all good| 1.4.0             | SQLite  | Macbook | 10                  | 0                           | 0   | 0                            | 1                      |
+|[0002](#test-run-0002): all good| 1.4.0             | SQLite  | Macbook | 100                 | 0                           | 0    | 0                           | 1                      |
+|[0003](#test-run-0003) `Pay Invoice` is too slow| 1.4.0             | SQLite  | Macbook | 300                 | 0      | 0                       | 0                             | 1                      |
+|[0004](#test-run-0004)| 1.4.0             | SQLite  | Macbook | 100                 | 10.000                           | 50.000   | 10.000                            | 1                      |
+|[0004](#test-run-0004)| 1.4.0             | SQLite  | Macbook | 300                 | 0                           | 0       | 0                        | 1                      |
 
 ## Results
 ### Test Run 0001

@@ -120,4 +120,19 @@ Results for different test runs.
 
 | Setup Response Time | User Run Response Time | Aggregate Times |
 |---------------------|------------------------|-----------------|
+|<img  alt="image" src="https://github.com/user-attachments/assets/9f51466d-b488-40f2-be15-3f92e5b3852d" />| <img  alt="image" src="https://github.com/user-attachments/assets/6ee54026-0328-48fb-a16b-a9c58aadb2ae" /> |<img alt="image" src="https://github.com/user-attachments/assets/0b266fc8-5c5e-4c57-81d2-c2584c590761" />|
+
+| Label                         | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max   | Error % | Throughput | Received KB/sec | Sent KB/sec |
+|-------------------------------|-----------|---------|--------|----------|----------|----------|-----|-------|---------|------------|-----------------|-------------|
+| [user] Login                  | 100       | 1513    | 1618   | 2654     | 2848     | 3065     | 237 | 3365  | 0.000%  | .98241     | 1.00            | 0.00        |
+| [user] Get User Details       | 100       | 3425    | 2710   | 7371     | 7592     | 7940     | 57  | 8044  | 0.000%  | .92471     | 0.77            | 0.00        |
+| [user] New Wallet             | 2100      | 5686    | 5003   | 8999     | 9848     | 17002    | 58  | 17101 | 0.000%  | 1.78291    | 1.24            | 0.00        |
+| [user] Get Enabled Extensions | 2000      | 2927    | 2965   | 4887     | 6038     | 7335     | 14  | 8493  | 0.000%  | 1.72832    | 0.66            | 1.37        |
+| [user] Get BTC Price          | 2000      | 49      | 3      | 6        | 11       | 1776     | 2   | 3264  | 0.000%  | 1.72833    | 0.40            | 1.37        |
+| [user] Create Invoice         | 2000      | 9453    | 9552   | 11926    | 12903    | 14091    | 148 | 14265 | 0.000%  | 1.71850    | 1.53            | 0.00        |
+| [user] Pay Invoice            | 2000      | 16516   | 17278  | 20733    | 21693    | 22035    | 256 | 23440 | 0.000%  | 1.71090    | 1.54            | 0.00        |
+| [user] Search Wallet Payments | 2000      | 6348    | 6113   | 9865     | 10679    | 11680    | 223 | 17138 | 0.000%  | 1.70934    | 5.20            | 1.56        |
+| [user] Search All Payments    | 2000      | 3058    | 3055   | 5536     | 6280     | 9417     | 45  | 9976  | 0.000%  | 1.70970    | 3.94            | 1.44        |
+| [user] Logout                 | 100       | 2       | 3      | 3        | 4        | 5        | 2   | 18    | 0.000%  | .31491     | 0.18            | 0.00        |
+| TOTAL                         | 14400     | 6190    | 4704   | 15442    | 18332    | 21010    | 2   | 23440 | 0.000%  | 12.22250   | 14.62           | 5.67        |
 

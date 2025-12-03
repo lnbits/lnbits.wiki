@@ -52,7 +52,7 @@ Results for different test runs.
 ### Scenario 01
 | Result                               | LNbits<br>version | DB Type | System  | Number <br>of Users | Existing <br>Users<br>Count | Existing<br>Payments<br>Count | Think<br>Time<br>(sec) |
 |--------------------------------------|-------------------|---------|---------|---------------------|-----------------------------|-------------------------------|------------------------|
-|https://github.com/lnbits/lnbits/wiki/Load-Tests#test-run-0001| 1.4.0             | SQLite  | Macbook | 10                  | 0                           | 0                             | 1                      |
+|[all good](#test-run-0001)| 1.4.0             | SQLite  | Macbook | 10                  | 0                           | 0                             | 1                      |
 |                                      | 1.4.0             | SQLite  | Macbook | 100                 | 0                           | 0                             | 1                      |
 |                                      |                   |         |         | 200                 |                             |                               |                        |
 |                                      |                   |         |         |                     |                             |                               |                        |

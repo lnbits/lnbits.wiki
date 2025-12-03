@@ -43,6 +43,3 @@ The parallel requests do not simulate real user actions, but are more similar to
  - Login User
  - Get User details
  - Create New Wallet
- - Login User
- - Get User details
- - Create New Wallet

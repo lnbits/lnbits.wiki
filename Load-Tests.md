@@ -99,6 +99,23 @@ Results for different test runs.
 
 | Setup Response Time | User Run Response Time | Aggregate Times |
 |---------------------|------------------------|-----------------|
+|<img  alt="image" src="https://github.com/user-attachments/assets/3b1431b5-66ed-4d5a-a5d1-9483d17e0d62" />|
+<img alt="image" src="https://github.com/user-attachments/assets/8ee649d0-4a5e-4214-a43c-504026115ca3" />|
+<img alt="image" src="https://github.com/user-attachments/assets/537cbf6c-73f6-4ad1-aac9-f6068b417126" />|
+
+| Label                         | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max   | Error % | Throughput | Received KB/sec | Sent KB/sec |
+|-------------------------------|-----------|---------|--------|----------|----------|----------|-----|-------|---------|------------|-----------------|-------------|
+| [user] Login                  | 300       | 1222    | 1186   | 2418     | 2607     | 3218     | 224 | 3938  | 0.000%  | .99313     | 1.02            | 0.00        |
+| [user] Get User Details       | 300       | 3083    | 3134   | 6751     | 7104     | 8271     | 8   | 8576  | 0.000%  | .97669     | 0.81            | 0.00        |
+| [user] New Wallet             | 6300      | 5237    | 5512   | 8436     | 8827     | 9228     | 7   | 10119 | 0.000%  | 4.53714    | 3.15            | 0.00        |
+| [user] Get Enabled Extensions | 6000      | 3171    | 3270   | 4798     | 5429     | 7328     | 5   | 9740  | 0.000%  | 4.35499    | 0.82            | 3.46        |
+| [user] Get BTC Price          | 6000      | 9       | 3      | 6        | 8        | 24       | 1   | 3518  | 0.000%  | 4.35501    | 1.01            | 3.45        |
+| [user] Create Invoice         | 6000      | 8528    | 9606   | 11934    | 12255    | 12871    | 22  | 13213 | 0.000%  | 4.34382    | 3.88            | 0.00        |
+| [user] Pay Invoice            | 6000      | 18324   | 20932  | 24695    | 25317    | 26584    | 29  | 27008 | 0.000%  | 4.33771    | 3.92            | 0.00        |
+| [user] Search Wallet Payments | 6000      | 5415    | 5863   | 8385     | 8950     | 10519    | 4   | 11181 | 0.017%  | 4.33757    | 13.16           | 3.97        |
+| [user] Search All Payments    | 6000      | 3198    | 3209   | 4925     | 5674     | 8184     | 8   | 10586 | 0.000%  | 4.33747    | 9.98            | 3.65        |
+| [user] Logout                 | 300       | 4       | 3      | 5        | 6        | 15       | 2   | 167   | 0.000%  | .28341     | 0.16            | 0.00        |
+| TOTAL                         | 43200     | 6161    | 4071   | 17125    | 22811    | 24888    | 1   | 27008 | 0.002%  | 31.10624   | 36.31           | 14.45       |
 
 ### Test Run 0004
 
